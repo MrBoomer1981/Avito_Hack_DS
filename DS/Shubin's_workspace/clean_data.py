@@ -4,6 +4,7 @@ python3 clean_data.py
     Очистить пять CSV проекта. Дубли определяются по всем исходным полям.
     Восстановить слишком большие цены и цены 0–1 ₽ по событиям.
     Без подходящего события слишком большая цена помечается как anomaly.
+    Собрать deals.csv с полями объявления, счётчиками, ответом опроса, меткой сделки и перепиской.
 
 python3 clean_data.py --listings ПУТЬ_К_CSV [--events ПУТЬ_К_СОБЫТИЯМ] [--max-price 1000000]
     Очистить другой CSV объявлений внутри DS по имеющимся столбцам.
@@ -21,6 +22,7 @@ python3 clean_data.py --listings ПУТЬ_К_CSV [--events ПУТЬ_К_СОБЫ�
 
 import argparse
 import csv
+import json
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
@@ -322,6 +324,66 @@ def clean_csv(source, destination, price_updates=None, *, max_price, deduplicate
     return total, total - removed, removed, marked, swapped, early_events
 
 
+def write_deals_table(directory):
+    """Объединить поля объявления, опрос, метку сделки и переписку по listing_id."""
+    with (directory / "listings.csv").open(encoding="utf-8", newline="") as file:
+        listings = {}
+        for row in csv.DictReader(file):
+            listing_id = row["listing_id"]
+            if not listing_id or listing_id in listings:
+                raise ValueError(f"Пустой или повторяющийся listing_id в listings.csv: {listing_id!r}")
+            listings[listing_id] = row
+
+    survey_answers = {}
+    with (directory / "surveys.csv").open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            listing_id = row.pop("listing_id")
+            if listing_id not in listings:
+                raise ValueError(f"Неизвестный listing_id в surveys.csv: {listing_id!r}")
+            survey_answers.setdefault(listing_id, []).append(row)
+
+    messages = {}
+    with (directory / "messages.csv").open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            listing_id = row.pop("listing_id")
+            if listing_id not in listings:
+                raise ValueError(f"Неизвестный listing_id в messages.csv: {listing_id!r}")
+            messages.setdefault(listing_id, []).append(row)
+
+    verified_labels = {}
+    with (directory / "verified.csv").open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            listing_id = row["listing_id"]
+            if listing_id not in listings or listing_id in verified_labels:
+                raise ValueError(f"Неизвестный или повторяющийся listing_id в verified.csv: {listing_id!r}")
+            verified_labels[listing_id] = row["is_deal"]
+
+    listing_columns = (
+        "listing_id", "seller_id", "seller_type", "category", "close_type",
+        "views_total", "favorites_total", "phone_views_total", "chats_total", "messages_total",
+        "dates_swapped", "price_flag", "category_filled_from_title",
+    )
+    columns = (*listing_columns, "is_deal", "surveys_json", "messages_json")
+    destination = directory / "deals.csv"
+    with TemporaryDirectory(dir=directory) as staging_dir:
+        staged = Path(staging_dir) / destination.name
+        with staged.open("w", encoding="utf-8", newline="") as file:
+            writer = csv.DictWriter(file, fieldnames=columns)
+            writer.writeheader()
+            for listing_id, listing in listings.items():
+                row = {column: listing[column] for column in listing_columns}
+                row["is_deal"] = verified_labels.get(listing_id, "")
+                row["surveys_json"] = json.dumps(
+                    survey_answers.get(listing_id, []), ensure_ascii=False, separators=(",", ":")
+                )
+                log = messages.pop(listing_id, [])
+                log.sort(key=lambda message: message["sent_at"])
+                row["messages_json"] = json.dumps(log, ensure_ascii=False, separators=(",", ":"))
+                writer.writerow(row)
+        staged.replace(destination)
+    return destination, len(listings)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Очистка CSV с объявлениями Авито.")
     parser.add_argument("--listings", type=Path, help="Другая выборка CSV внутри DS.")
@@ -402,6 +464,11 @@ def main():
     print(f"Событий до публикации: {total_early}")
     print(f"Восстановлено значений current_price по событиям: {len(price_updates)}")
     print(f"Отмечено как anomaly в current_price: {total_marked}")
+    try:
+        deals_path, deals_count = write_deals_table(OUTPUT_DIR)
+    except ValueError as error:
+        parser.error(str(error))
+    print(f"Итоговая таблица: {deals_path} ({deals_count} объявлений)")
 
 
 if __name__ == "__main__":
