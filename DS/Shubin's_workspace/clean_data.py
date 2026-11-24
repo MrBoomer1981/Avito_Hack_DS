@@ -4,7 +4,8 @@ python3 clean_data.py
     Очистить пять CSV проекта. Дубли определяются по всем исходным полям.
     Восстановить слишком большие цены и цены 0–1 ₽ по событиям.
     Без подходящего события слишком большая цена помечается как anomaly.
-    Собрать deals.csv с полями объявления, счётчиками, ответом опроса, меткой сделки и перепиской.
+    Собрать deals.csv с полями объявления, ответом опроса, меткой сделки
+    и перепиской. В пяти столбцах счётчиков сохранить нормализованные значения.
 
 python3 clean_data.py --listings ПУТЬ_К_CSV [--events ПУТЬ_К_СОБЫТИЯМ] [--max-price 1000000]
     Очистить другой CSV объявлений внутри DS по имеющимся столбцам.
@@ -29,6 +30,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from city_reference import city_key, load_city_reference
+from normalize_activity import ACTIVITY_COLUMNS, fit_activity_scaler, transform_activity
 
 
 WORKSPACE = Path(__file__).resolve().parent
@@ -325,7 +327,7 @@ def clean_csv(source, destination, price_updates=None, *, max_price, deduplicate
 
 
 def write_deals_table(directory):
-    """Объединить поля объявления, опрос, метку сделки и переписку по listing_id."""
+    """Объединить данные по listing_id и заменить счётчики нормализованными."""
     with (directory / "listings.csv").open(encoding="utf-8", newline="") as file:
         listings = {}
         for row in csv.DictReader(file):
@@ -358,9 +360,12 @@ def write_deals_table(directory):
                 raise ValueError(f"Неизвестный или повторяющийся listing_id в verified.csv: {listing_id!r}")
             verified_labels[listing_id] = row["is_deal"]
 
+    # Эти параметры предназначены для финального прогноза. Для проверки модели
+    # нужно заново рассчитать их по обучающим объявлениям каждого фолда.
+    activity_scaler = fit_activity_scaler(listings[listing_id] for listing_id in verified_labels)
     listing_columns = (
         "listing_id", "seller_id", "seller_type", "category", "close_type",
-        "views_total", "favorites_total", "phone_views_total", "chats_total", "messages_total",
+        *ACTIVITY_COLUMNS,
         "dates_swapped", "price_flag", "category_filled_from_title",
     )
     columns = (*listing_columns, "is_deal", "surveys_json", "messages_json")
@@ -379,6 +384,7 @@ def write_deals_table(directory):
                 log = messages.pop(listing_id, [])
                 log.sort(key=lambda message: message["sent_at"])
                 row["messages_json"] = json.dumps(log, ensure_ascii=False, separators=(",", ":"))
+                row.update(transform_activity(listing, activity_scaler, columns=ACTIVITY_COLUMNS))
                 writer.writerow(row)
         staged.replace(destination)
     return destination, len(listings)
