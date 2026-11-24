@@ -1,8 +1,8 @@
 """Подготовить пять счётчиков активности для логистической регрессии.
 
 python3 clean_data.py
-    Записать нормализованные значения в существующие столбцы счётчиков
-    в cleaned_data/deals.csv. Параметры рассчитываются по объявлениям из verified.csv.
+    Записать нормализованные значения в cleaned_data/parquet/features.parquet.
+    Параметры рассчитываются по объявлениям из verified.csv.
 
 python3 normalize_activity.py --train-ids train.csv --output fold_activity.csv
     Для кросс-валидации вычислить параметры только по ID обучающей части.

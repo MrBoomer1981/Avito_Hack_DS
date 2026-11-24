@@ -4,8 +4,9 @@ python3 clean_data.py
     Очистить пять CSV проекта. Дубли определяются по всем исходным полям.
     Восстановить слишком большие цены и цены 0–1 ₽ по событиям.
     Без подходящего события слишком большая цена помечается как anomaly.
-    Собрать deals.csv с полями объявления, ответом опроса, меткой сделки
-    и перепиской. В пяти столбцах счётчиков сохранить нормализованные значения.
+    Собрать listings, chats, messages и features в cleaned_data/parquet (ZSTD).
+    Для старого ноутбука можно записать deals.csv с --legacy-deals-csv.
+    Готовые семантические признаки можно присоединить с --semantic-features.
 
 python3 clean_data.py --listings ПУТЬ_К_CSV [--events ПУТЬ_К_СОБЫТИЯМ] [--max-price 1000000]
     Очистить другой CSV объявлений внутри DS по имеющимся столбцам.
@@ -134,6 +135,59 @@ def before_publication_flag(event_time, published):
         return "1" if datetime.fromisoformat(event_time.strip()) < published else "0"
     except (ValueError, TypeError):
         return ""
+
+
+def parse_message_time(value):
+    try:
+        return datetime.fromisoformat((value or "").strip())
+    except ValueError:
+        return None
+
+
+def message_period(sent_at, period):
+    """Явно отметить реплики за границами периода или с неопределённым временем."""
+    if sent_at is None or period is None:
+        return "unknown"
+    published, closed, _ = period
+    try:
+        if sent_at < published:
+            return "before_publication"
+        if sent_at > closed:
+            return "after_closing"
+    except TypeError:
+        return "unknown"
+    return None
+
+
+def group_chats(log, period):
+    """Сгруппировать все реплики без изменения исходных полей."""
+    chats = {}
+    for index, message in enumerate(log):
+        chat_id = message["chat_id"]
+        # Без chat_id нельзя связать реплику с другими сообщениями.
+        chat_key = chat_id if chat_id and chat_id.strip() else index
+        sent_at = parse_message_time(message["sent_at"])
+        chats.setdefault(chat_key, []).append((sent_at, message))
+
+    def message_order(item):
+        sent_at, _ = item
+        # Сортируем сравнимые метки времени. Неизвестные оставляем в конце.
+        return sent_at is None, sent_at is not None and sent_at.tzinfo is not None, sent_at
+
+    grouped = []
+    for chat in chats.values():
+        chat.sort(key=message_order)
+        chat_id = chat[0][1]["chat_id"]
+        messages = []
+        for number, (sent_at, message) in enumerate(chat, start=1):
+            entry = {key: value for key, value in message.items() if key != "chat_id"}
+            entry["message_number"] = number
+            status = message_period(sent_at, period)
+            if status is not None:
+                entry["listing_period"] = status
+            messages.append(entry)
+        grouped.append({"chat_id": chat_id, "messages": messages})
+    return grouped
 
 
 def find_price_updates(max_price):
@@ -326,8 +380,8 @@ def clean_csv(source, destination, price_updates=None, *, max_price, deduplicate
     return total, total - removed, removed, marked, swapped, early_events
 
 
-def write_deals_table(directory):
-    """Объединить данные по listing_id и заменить счётчики нормализованными."""
+def load_deal_inputs(directory):
+    """Связать очищенные объявления, опросы, сообщения и метки по listing_id."""
     with (directory / "listings.csv").open(encoding="utf-8", newline="") as file:
         listings = {}
         for row in csv.DictReader(file):
@@ -346,7 +400,9 @@ def write_deals_table(directory):
 
     messages = {}
     with (directory / "messages.csv").open(encoding="utf-8", newline="") as file:
-        for row in csv.DictReader(file):
+        reader = csv.DictReader(file)
+        message_columns = tuple(reader.fieldnames or ())
+        for row in reader:
             listing_id = row.pop("listing_id")
             if listing_id not in listings:
                 raise ValueError(f"Неизвестный listing_id в messages.csv: {listing_id!r}")
@@ -360,15 +416,22 @@ def write_deals_table(directory):
                 raise ValueError(f"Неизвестный или повторяющийся listing_id в verified.csv: {listing_id!r}")
             verified_labels[listing_id] = row["is_deal"]
 
-    # Эти параметры предназначены для финального прогноза. Для проверки модели
-    # нужно заново рассчитать их по обучающим объявлениям каждого фолда.
-    activity_scaler = fit_activity_scaler(listings[listing_id] for listing_id in verified_labels)
+    return listings, survey_answers, messages, verified_labels, message_columns
+
+
+def compact_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def write_deals_table(directory, listings, survey_answers, messages, verified_labels, activity_scaler):
+    """Собрать совместимый CSV для ноутбуков, использующих messages_json."""
     listing_columns = (
         "listing_id", "seller_id", "seller_type", "category", "close_type",
         *ACTIVITY_COLUMNS,
         "dates_swapped", "price_flag", "category_filled_from_title",
+        "published_at", "closed_at",
     )
-    columns = (*listing_columns, "is_deal", "surveys_json", "messages_json")
+    columns = (*listing_columns, "is_deal", "surveys_json", "messages_json", "chats_json")
     destination = directory / "deals.csv"
     with TemporaryDirectory(dir=directory) as staging_dir:
         staged = Path(staging_dir) / destination.name
@@ -378,16 +441,28 @@ def write_deals_table(directory):
             for listing_id, listing in listings.items():
                 row = {column: listing[column] for column in listing_columns}
                 row["is_deal"] = verified_labels.get(listing_id, "")
-                row["surveys_json"] = json.dumps(
-                    survey_answers.get(listing_id, []), ensure_ascii=False, separators=(",", ":")
-                )
-                log = messages.pop(listing_id, [])
-                log.sort(key=lambda message: message["sent_at"])
-                row["messages_json"] = json.dumps(log, ensure_ascii=False, separators=(",", ":"))
+                row["surveys_json"] = compact_json(survey_answers.get(listing_id, []))
+                log = messages.get(listing_id, [])
+                period = ordered_listing_period(listing.get("published_at"), listing.get("closed_at"))
+                row["chats_json"] = compact_json(group_chats(log, period))
+                row["messages_json"] = compact_json(sorted(log, key=lambda message: message["sent_at"] or ""))
                 row.update(transform_activity(listing, activity_scaler, columns=ACTIVITY_COLUMNS))
                 writer.writerow(row)
         staged.replace(destination)
     return destination, len(listings)
+
+
+def model_chat_rows(listings, messages):
+    chat_rows = []
+    message_rows = []
+    for listing_id, listing in listings.items():
+        period = ordered_listing_period(listing.get("published_at"), listing.get("closed_at"))
+        chats = group_chats(messages.get(listing_id, []), period)
+        for number, chat in enumerate(chats, start=1):
+            chat_key = {"listing_id": listing_id, "chat_id": chat["chat_id"], "chat_number": number}
+            chat_rows.append({**chat_key, "chats_json": compact_json(chat)})
+            message_rows.extend({**message, **chat_key} for message in chat["messages"])
+    return chat_rows, message_rows
 
 
 def main():
@@ -396,11 +471,17 @@ def main():
     parser.add_argument("--events", type=Path, help="Журнал событий для проверки времени в другой выборке.")
     parser.add_argument("--max-price", type=int, default=DEFAULT_MAX_PRICE,
                         help="Максимальная допустимая цена в рублях (по умолчанию 1000000).")
+    parser.add_argument("--legacy-deals-csv", action="store_true",
+                        help="Дополнительно собрать deals.csv для старых ноутбуков.")
+    parser.add_argument("--semantic-features", type=Path,
+                        help="Готовый Parquet с семантическими признаками по listing_id.")
     args = parser.parse_args()
     if args.max_price <= 0:
         parser.error("--max-price должен быть больше нуля.")
     if args.events is not None and args.listings is None:
         parser.error("--events используется вместе с --listings.")
+    if args.listings is not None and (args.legacy_deals_csv or args.semantic_features is not None):
+        parser.error("Параметры выгрузки для модели используются при полной очистке.")
     if OUTPUT_DIR.resolve() != OUTPUT_DIR:
         parser.error("cleaned_data должна быть обычной папкой внутри рабочей папки.")
     OUTPUT_DIR.mkdir(exist_ok=True)
@@ -440,6 +521,15 @@ def main():
             print(f"Копия сохранена: {events_destination}")
         return
 
+    try:
+        from polars.exceptions import PolarsError
+
+        from parquet_dataset import write_model_tables
+    except ModuleNotFoundError as error:
+        if error.name != "polars":
+            raise
+        parser.error("Для сборки Parquet установите зависимости из requirements.txt.")
+
     price_updates = find_price_updates(args.max_price)
     total_removed = 0
     total_marked = 0
@@ -471,10 +561,31 @@ def main():
     print(f"Восстановлено значений current_price по событиям: {len(price_updates)}")
     print(f"Отмечено как anomaly в current_price: {total_marked}")
     try:
-        deals_path, deals_count = write_deals_table(OUTPUT_DIR)
-    except ValueError as error:
+        listings, survey_answers, messages, verified_labels, message_columns = load_deal_inputs(OUTPUT_DIR)
+        # Для кросс-валидации параметры пересчитываются внутри каждого фолда.
+        activity_scaler = fit_activity_scaler(listings[listing_id] for listing_id in verified_labels)
+        listing_columns = tuple(next(iter(listings.values())))
+        listing_rows = [
+            {
+                **listing,
+                "is_deal": int(label) if (label := verified_labels.get(listing_id)) else None,
+                "surveys_json": compact_json(survey_answers.get(listing_id, [])),
+            }
+            for listing_id, listing in listings.items()
+        ]
+        chat_rows, message_rows = model_chat_rows(listings, messages)
+        dataset, count = write_model_tables(
+            OUTPUT_DIR, listing_rows, chat_rows, message_rows, listing_columns,
+            message_columns, activity_scaler, args.semantic_features,
+        )
+        if args.legacy_deals_csv:
+            deals_path, _ = write_deals_table(
+                OUTPUT_DIR, listings, survey_answers, messages, verified_labels, activity_scaler,
+            )
+            print(f"CSV для совместимости: {deals_path}")
+    except (OSError, ValueError, PolarsError) as error:
         parser.error(str(error))
-    print(f"Итоговая таблица: {deals_path} ({deals_count} объявлений)")
+    print(f"Данные для модели: {dataset} ({count} объявлений)")
 
 
 if __name__ == "__main__":
