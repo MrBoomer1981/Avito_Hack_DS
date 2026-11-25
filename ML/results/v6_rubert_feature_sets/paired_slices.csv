@@ -1,0 +1,221 @@
+threshold_mode,source_variant,target_variant,segment,n,corrected,new_errors,deals_recovered,deals_lost
+fixed,v5_14__table_l1,team_23__table_l1,Все объявления,300,17,10,8,4
+fixed,v5_14__table_l1,team_23__table_l1,Без ответа опроса,185,12,6,6,2
+fixed,v5_14__table_l1,team_23__table_l1,Истёк срок,106,11,2,6,1
+fixed,v5_14__table_l1,team_23__table_l1,Намерение → отказ по правилу,28,4,0,1,0
+fixed,v5_14__table_l1,team_23__table_l1,Без текста,25,1,0,1,0
+fixed,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Все объявления,300,19,8,9,3
+fixed,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Без ответа опроса,185,14,6,8,3
+fixed,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Истёк срок,106,13,2,7,2
+fixed,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Намерение → отказ по правилу,28,4,1,1,0
+fixed,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Без текста,25,1,0,0,0
+fixed,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Все объявления,300,32,10,16,3
+fixed,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Без ответа опроса,185,24,6,12,2
+fixed,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Истёк срок,106,17,3,9,1
+fixed,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,8,0,2,0
+fixed,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Без текста,25,1,0,0,0
+fixed,v5_14__table_l2,team_23__table_l2,Все объявления,300,18,12,10,5
+fixed,v5_14__table_l2,team_23__table_l2,Без ответа опроса,185,11,6,6,1
+fixed,v5_14__table_l2,team_23__table_l2,Истёк срок,106,10,0,5,0
+fixed,v5_14__table_l2,team_23__table_l2,Намерение → отказ по правилу,28,5,2,2,1
+fixed,v5_14__table_l2,team_23__table_l2,Без текста,25,1,0,1,0
+fixed,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Все объявления,300,21,9,12,4
+fixed,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Без ответа опроса,185,14,6,9,2
+fixed,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Истёк срок,106,12,1,7,1
+fixed,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Намерение → отказ по правилу,28,5,2,2,1
+fixed,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Без текста,25,1,0,0,0
+fixed,v5_14__table_l1,team_24__table_l1,Все объявления,300,16,6,10,2
+fixed,v5_14__table_l1,team_24__table_l1,Без ответа опроса,185,10,4,7,2
+fixed,v5_14__table_l1,team_24__table_l1,Истёк срок,106,9,2,6,1
+fixed,v5_14__table_l1,team_24__table_l1,Намерение → отказ по правилу,28,3,1,1,0
+fixed,v5_14__table_l1,team_24__table_l1,Без текста,25,1,0,1,0
+fixed,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Все объявления,300,16,6,7,2
+fixed,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Без ответа опроса,185,12,4,7,2
+fixed,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Истёк срок,106,11,1,6,1
+fixed,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Намерение → отказ по правилу,28,4,0,1,0
+fixed,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Без текста,25,1,0,0,0
+fixed,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Все объявления,300,32,9,17,3
+fixed,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Без ответа опроса,185,24,5,13,2
+fixed,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Истёк срок,106,17,3,9,1
+fixed,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,8,0,2,0
+fixed,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Без текста,25,1,0,0,0
+fixed,v5_14__table_l2,team_24__table_l2,Все объявления,300,18,9,10,5
+fixed,v5_14__table_l2,team_24__table_l2,Без ответа опроса,185,11,3,7,1
+fixed,v5_14__table_l2,team_24__table_l2,Истёк срок,106,9,1,5,0
+fixed,v5_14__table_l2,team_24__table_l2,Намерение → отказ по правилу,28,4,2,1,1
+fixed,v5_14__table_l2,team_24__table_l2,Без текста,25,1,0,1,0
+fixed,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Все объявления,300,17,8,10,5
+fixed,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Без ответа опроса,185,11,5,8,3
+fixed,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Истёк срок,106,9,1,6,1
+fixed,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Намерение → отказ по правилу,28,3,1,1,1
+fixed,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Без текста,25,1,0,0,0
+fixed,v5_14__table_l1,v5_14__l1_plus_rubert,Все объявления,300,2,4,1,1
+fixed,v5_14__table_l1,v5_14__l1_plus_rubert,Без ответа опроса,185,1,2,0,0
+fixed,v5_14__table_l1,v5_14__l1_plus_rubert,Истёк срок,106,0,2,0,0
+fixed,v5_14__table_l1,v5_14__l1_plus_rubert,Намерение → отказ по правилу,28,0,0,0,0
+fixed,v5_14__table_l1,v5_14__l1_plus_rubert,Без текста,25,1,1,1,0
+fixed,v5_14__table_l1,v5_14__l1_rubert_without_rules,Все объявления,300,12,26,8,13
+fixed,v5_14__table_l1,v5_14__l1_rubert_without_rules,Без ответа опроса,185,7,20,5,10
+fixed,v5_14__table_l1,v5_14__l1_rubert_without_rules,Истёк срок,106,5,12,3,6
+fixed,v5_14__table_l1,v5_14__l1_rubert_without_rules,Намерение → отказ по правилу,28,3,5,3,0
+fixed,v5_14__table_l1,v5_14__l1_rubert_without_rules,Без текста,25,1,1,1,0
+fixed,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Все объявления,300,12,24,7,12
+fixed,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Без ответа опроса,185,8,20,5,10
+fixed,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Истёк срок,106,6,11,3,6
+fixed,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Намерение → отказ по правилу,28,3,5,3,0
+fixed,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,v5_14__table_l2,v5_14__l2_plus_rubert,Все объявления,300,5,3,3,2
+fixed,v5_14__table_l2,v5_14__l2_plus_rubert,Без ответа опроса,185,3,1,2,1
+fixed,v5_14__table_l2,v5_14__l2_plus_rubert,Истёк срок,106,2,1,2,1
+fixed,v5_14__table_l2,v5_14__l2_plus_rubert,Намерение → отказ по правилу,28,1,0,1,0
+fixed,v5_14__table_l2,v5_14__l2_plus_rubert,Без текста,25,1,1,1,0
+fixed,team_23__table_l1,team_23__l1_plus_rubert,Все объявления,300,5,3,3,1
+fixed,team_23__table_l1,team_23__l1_plus_rubert,Без ответа опроса,185,4,3,2,1
+fixed,team_23__table_l1,team_23__l1_plus_rubert,Истёк срок,106,1,1,1,1
+fixed,team_23__table_l1,team_23__l1_plus_rubert,Намерение → отказ по правилу,28,0,1,0,0
+fixed,team_23__table_l1,team_23__l1_plus_rubert,Без текста,25,0,0,0,0
+fixed,team_23__table_l1,team_23__l1_rubert_without_rules,Все объявления,300,12,11,9,5
+fixed,team_23__table_l1,team_23__l1_rubert_without_rules,Без ответа опроса,185,7,8,5,4
+fixed,team_23__table_l1,team_23__l1_rubert_without_rules,Истёк срок,106,3,5,3,3
+fixed,team_23__table_l1,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,4,2,4,0
+fixed,team_23__table_l1,team_23__l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Все объявления,300,9,10,7,5
+fixed,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Без ответа опроса,185,4,6,3,3
+fixed,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Истёк срок,106,2,4,2,2
+fixed,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,4,1,4,0
+fixed,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,team_23__table_l2,team_23__l2_plus_rubert,Все объявления,300,8,0,4,0
+fixed,team_23__table_l2,team_23__l2_plus_rubert,Без ответа опроса,185,5,0,3,0
+fixed,team_23__table_l2,team_23__l2_plus_rubert,Истёк срок,106,2,0,2,0
+fixed,team_23__table_l2,team_23__l2_plus_rubert,Намерение → отказ по правилу,28,1,0,1,0
+fixed,team_23__table_l2,team_23__l2_plus_rubert,Без текста,25,0,0,0,0
+fixed,team_24__table_l1,team_24__l1_plus_rubert,Все объявления,300,2,4,0,3
+fixed,team_24__table_l1,team_24__l1_plus_rubert,Без ответа опроса,185,2,1,0,0
+fixed,team_24__table_l1,team_24__l1_plus_rubert,Истёк срок,106,2,1,0,0
+fixed,team_24__table_l1,team_24__l1_plus_rubert,Намерение → отказ по правилу,28,2,0,0,0
+fixed,team_24__table_l1,team_24__l1_plus_rubert,Без текста,25,0,0,0,0
+fixed,team_24__table_l1,team_24__l1_rubert_without_rules,Все объявления,300,11,12,7,6
+fixed,team_24__table_l1,team_24__l1_rubert_without_rules,Без ответа опроса,185,8,8,5,4
+fixed,team_24__table_l1,team_24__l1_rubert_without_rules,Истёк срок,106,5,5,3,3
+fixed,team_24__table_l1,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,5,1,4,0
+fixed,team_24__table_l1,team_24__l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Все объявления,300,13,12,10,6
+fixed,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Без ответа опроса,185,7,8,5,4
+fixed,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Истёк срок,106,4,5,3,3
+fixed,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,4,2,4,0
+fixed,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,team_24__table_l2,team_24__l2_plus_rubert,Все объявления,300,4,2,2,1
+fixed,team_24__table_l2,team_24__l2_plus_rubert,Без ответа опроса,185,2,2,1,1
+fixed,team_24__table_l2,team_24__l2_plus_rubert,Истёк срок,106,2,1,1,0
+fixed,team_24__table_l2,team_24__l2_plus_rubert,Намерение → отказ по правилу,28,2,1,1,0
+fixed,team_24__table_l2,team_24__l2_plus_rubert,Без текста,25,0,0,0,0
+tuned,v5_14__table_l1,team_23__table_l1,Все объявления,300,18,9,9,5
+tuned,v5_14__table_l1,team_23__table_l1,Без ответа опроса,185,13,7,7,5
+tuned,v5_14__table_l1,team_23__table_l1,Истёк срок,106,13,3,7,3
+tuned,v5_14__table_l1,team_23__table_l1,Намерение → отказ по правилу,28,4,1,2,1
+tuned,v5_14__table_l1,team_23__table_l1,Без текста,25,1,0,0,0
+tuned,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Все объявления,300,25,11,8,8
+tuned,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Без ответа опроса,185,17,8,5,6
+tuned,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Истёк срок,106,16,3,5,3
+tuned,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Намерение → отказ по правилу,28,3,2,1,1
+tuned,v5_14__l1_plus_rubert,team_23__l1_plus_rubert,Без текста,25,2,0,0,0
+tuned,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Все объявления,300,34,13,16,4
+tuned,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Без ответа опроса,185,24,9,13,4
+tuned,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Истёк срок,106,17,4,9,1
+tuned,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,9,1,2,0
+tuned,v5_14__l1_rubert_without_rules,team_23__l1_rubert_without_rules,Без текста,25,1,0,0,0
+tuned,v5_14__table_l2,team_23__table_l2,Все объявления,300,19,9,7,5
+tuned,v5_14__table_l2,team_23__table_l2,Без ответа опроса,185,12,8,6,4
+tuned,v5_14__table_l2,team_23__table_l2,Истёк срок,106,10,2,5,2
+tuned,v5_14__table_l2,team_23__table_l2,Намерение → отказ по правилу,28,3,2,1,1
+tuned,v5_14__table_l2,team_23__table_l2,Без текста,25,1,0,0,0
+tuned,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Все объявления,300,24,18,7,13
+tuned,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Без ответа опроса,185,15,14,5,10
+tuned,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Истёк срок,106,12,7,4,6
+tuned,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Намерение → отказ по правилу,28,4,3,1,2
+tuned,v5_14__l2_plus_rubert,team_23__l2_plus_rubert,Без текста,25,2,1,0,0
+tuned,v5_14__table_l1,team_24__table_l1,Все объявления,300,20,10,11,4
+tuned,v5_14__table_l1,team_24__table_l1,Без ответа опроса,185,14,8,9,4
+tuned,v5_14__table_l1,team_24__table_l1,Истёк срок,106,12,4,7,3
+tuned,v5_14__table_l1,team_24__table_l1,Намерение → отказ по правилу,28,4,2,2,1
+tuned,v5_14__table_l1,team_24__table_l1,Без текста,25,1,0,0,0
+tuned,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Все объявления,300,24,10,9,5
+tuned,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Без ответа опроса,185,17,7,6,4
+tuned,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Истёк срок,106,15,2,5,1
+tuned,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Намерение → отказ по правилу,28,3,1,1,0
+tuned,v5_14__l1_plus_rubert,team_24__l1_plus_rubert,Без текста,25,1,0,0,0
+tuned,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Все объявления,300,32,10,17,3
+tuned,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Без ответа опроса,185,23,7,14,3
+tuned,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Истёк срок,106,17,3,10,1
+tuned,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,8,0,2,0
+tuned,v5_14__l1_rubert_without_rules,team_24__l1_rubert_without_rules,Без текста,25,0,0,0,0
+tuned,v5_14__table_l2,team_24__table_l2,Все объявления,300,19,6,8,1
+tuned,v5_14__table_l2,team_24__table_l2,Без ответа опроса,185,12,5,7,1
+tuned,v5_14__table_l2,team_24__table_l2,Истёк срок,106,9,1,5,0
+tuned,v5_14__table_l2,team_24__table_l2,Намерение → отказ по правилу,28,3,1,1,0
+tuned,v5_14__table_l2,team_24__table_l2,Без текста,25,1,1,0,0
+tuned,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Все объявления,300,23,14,7,7
+tuned,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Без ответа опроса,185,14,11,5,6
+tuned,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Истёк срок,106,11,5,4,3
+tuned,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Намерение → отказ по правилу,28,4,3,1,1
+tuned,v5_14__l2_plus_rubert,team_24__l2_plus_rubert,Без текста,25,2,1,0,0
+tuned,v5_14__table_l1,v5_14__l1_plus_rubert,Все объявления,300,5,11,4,3
+tuned,v5_14__table_l1,v5_14__l1_plus_rubert,Без ответа опроса,185,3,8,3,2
+tuned,v5_14__table_l1,v5_14__l1_plus_rubert,Истёк срок,106,2,7,2,2
+tuned,v5_14__table_l1,v5_14__l1_plus_rubert,Намерение → отказ по правилу,28,1,1,1,1
+tuned,v5_14__table_l1,v5_14__l1_plus_rubert,Без текста,25,0,1,0,0
+tuned,v5_14__table_l1,v5_14__l1_rubert_without_rules,Все объявления,300,13,29,5,16
+tuned,v5_14__table_l1,v5_14__l1_rubert_without_rules,Без ответа опроса,185,7,20,4,13
+tuned,v5_14__table_l1,v5_14__l1_rubert_without_rules,Истёк срок,106,5,11,2,8
+tuned,v5_14__table_l1,v5_14__l1_rubert_without_rules,Намерение → отказ по правилу,28,1,7,1,1
+tuned,v5_14__table_l1,v5_14__l1_rubert_without_rules,Без текста,25,1,1,0,0
+tuned,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Все объявления,300,13,23,2,14
+tuned,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Без ответа опроса,185,9,17,2,12
+tuned,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Истёк срок,106,8,9,1,7
+tuned,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Намерение → отказ по правилу,28,0,6,0,0
+tuned,v5_14__l1_plus_rubert,v5_14__l1_rubert_without_rules,Без текста,25,1,0,0,0
+tuned,v5_14__table_l2,v5_14__l2_plus_rubert,Все объявления,300,11,8,6,2
+tuned,v5_14__table_l2,v5_14__l2_plus_rubert,Без ответа опроса,185,6,5,5,1
+tuned,v5_14__table_l2,v5_14__l2_plus_rubert,Истёк срок,106,3,3,2,0
+tuned,v5_14__table_l2,v5_14__l2_plus_rubert,Намерение → отказ по правилу,28,0,1,0,0
+tuned,v5_14__table_l2,v5_14__l2_plus_rubert,Без текста,25,0,1,0,0
+tuned,team_23__table_l1,team_23__l1_plus_rubert,Все объявления,300,4,5,0,3
+tuned,team_23__table_l1,team_23__l1_plus_rubert,Без ответа опроса,185,2,4,0,2
+tuned,team_23__table_l1,team_23__l1_plus_rubert,Истёк срок,106,1,3,0,2
+tuned,team_23__table_l1,team_23__l1_plus_rubert,Намерение → отказ по правилу,28,0,2,0,1
+tuned,team_23__table_l1,team_23__l1_plus_rubert,Без текста,25,0,0,0,0
+tuned,team_23__table_l1,team_23__l1_rubert_without_rules,Все объявления,300,5,9,2,5
+tuned,team_23__table_l1,team_23__l1_rubert_without_rules,Без ответа опроса,185,3,7,1,3
+tuned,team_23__table_l1,team_23__l1_rubert_without_rules,Истёк срок,106,3,6,1,3
+tuned,team_23__table_l1,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,2,3,1,0
+tuned,team_23__table_l1,team_23__l1_rubert_without_rules,Без текста,25,0,0,0,0
+tuned,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Все объявления,300,6,9,4,4
+tuned,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Без ответа опроса,185,4,6,2,2
+tuned,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Истёк срок,106,4,5,2,2
+tuned,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Намерение → отказ по правилу,28,3,2,2,0
+tuned,team_23__l1_plus_rubert,team_23__l1_rubert_without_rules,Без текста,25,0,0,0,0
+tuned,team_23__table_l2,team_23__l2_plus_rubert,Все объявления,300,5,6,0,4
+tuned,team_23__table_l2,team_23__l2_plus_rubert,Без ответа опроса,185,3,5,0,3
+tuned,team_23__table_l2,team_23__l2_plus_rubert,Истёк срок,106,1,4,0,3
+tuned,team_23__table_l2,team_23__l2_plus_rubert,Намерение → отказ по правилу,28,0,1,0,1
+tuned,team_23__table_l2,team_23__l2_plus_rubert,Без текста,25,0,1,0,0
+tuned,team_24__table_l1,team_24__l1_plus_rubert,Все объявления,300,1,3,0,2
+tuned,team_24__table_l1,team_24__l1_plus_rubert,Без ответа опроса,185,1,2,0,2
+tuned,team_24__table_l1,team_24__l1_plus_rubert,Истёк срок,106,0,0,0,0
+tuned,team_24__table_l1,team_24__l1_plus_rubert,Намерение → отказ по правилу,28,0,0,0,0
+tuned,team_24__table_l1,team_24__l1_plus_rubert,Без текста,25,0,1,0,0
+tuned,team_24__table_l1,team_24__l1_rubert_without_rules,Все объявления,300,8,12,4,8
+tuned,team_24__table_l1,team_24__l1_rubert_without_rules,Без ответа опроса,185,6,9,3,6
+tuned,team_24__table_l1,team_24__l1_rubert_without_rules,Истёк срок,106,4,4,2,3
+tuned,team_24__table_l1,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,1,1,1,0
+tuned,team_24__table_l1,team_24__l1_rubert_without_rules,Без текста,25,0,1,0,0
+tuned,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Все объявления,300,8,10,4,6
+tuned,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Без ответа опроса,185,6,8,3,4
+tuned,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Истёк срок,106,4,4,2,3
+tuned,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Намерение → отказ по правилу,28,1,1,1,0
+tuned,team_24__l1_plus_rubert,team_24__l1_rubert_without_rules,Без текста,25,0,0,0,0
+tuned,team_24__table_l2,team_24__l2_plus_rubert,Все объявления,300,6,7,2,5
+tuned,team_24__table_l2,team_24__l2_plus_rubert,Без ответа опроса,185,3,6,1,4
+tuned,team_24__table_l2,team_24__l2_plus_rubert,Истёк срок,106,2,4,1,3
+tuned,team_24__table_l2,team_24__l2_plus_rubert,Намерение → отказ по правилу,28,0,2,0,1
+tuned,team_24__table_l2,team_24__l2_plus_rubert,Без текста,25,0,0,0,0

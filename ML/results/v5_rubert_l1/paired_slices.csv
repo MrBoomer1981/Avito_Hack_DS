@@ -1,0 +1,41 @@
+threshold_mode,source_variant,target_variant,segment,n,corrected,new_errors,deals_recovered,deals_lost
+fixed,table_l1,l1_plus_rubert,Все объявления,300,2,4,1,1
+fixed,table_l1,l1_plus_rubert,Без ответа опроса,185,1,2,0,0
+fixed,table_l1,l1_plus_rubert,Истёк срок,106,0,2,0,0
+fixed,table_l1,l1_plus_rubert,Намерение → отказ по правилу,28,0,0,0,0
+fixed,table_l1,l1_plus_rubert,Без текста,25,1,1,1,0
+fixed,table_l1,l1_rubert_without_rules,Все объявления,300,12,26,8,13
+fixed,table_l1,l1_rubert_without_rules,Без ответа опроса,185,7,20,5,10
+fixed,table_l1,l1_rubert_without_rules,Истёк срок,106,5,12,3,6
+fixed,table_l1,l1_rubert_without_rules,Намерение → отказ по правилу,28,3,5,3,0
+fixed,table_l1,l1_rubert_without_rules,Без текста,25,1,1,1,0
+fixed,l1_plus_rubert,l1_rubert_without_rules,Все объявления,300,12,24,7,12
+fixed,l1_plus_rubert,l1_rubert_without_rules,Без ответа опроса,185,8,20,5,10
+fixed,l1_plus_rubert,l1_rubert_without_rules,Истёк срок,106,6,11,3,6
+fixed,l1_plus_rubert,l1_rubert_without_rules,Намерение → отказ по правилу,28,3,5,3,0
+fixed,l1_plus_rubert,l1_rubert_without_rules,Без текста,25,0,0,0,0
+fixed,table_l2,l2_plus_rubert,Все объявления,300,5,3,3,2
+fixed,table_l2,l2_plus_rubert,Без ответа опроса,185,3,1,2,1
+fixed,table_l2,l2_plus_rubert,Истёк срок,106,2,1,2,1
+fixed,table_l2,l2_plus_rubert,Намерение → отказ по правилу,28,1,0,1,0
+fixed,table_l2,l2_plus_rubert,Без текста,25,1,1,1,0
+tuned,table_l1,l1_plus_rubert,Все объявления,300,5,11,4,3
+tuned,table_l1,l1_plus_rubert,Без ответа опроса,185,3,8,3,2
+tuned,table_l1,l1_plus_rubert,Истёк срок,106,2,7,2,2
+tuned,table_l1,l1_plus_rubert,Намерение → отказ по правилу,28,1,1,1,1
+tuned,table_l1,l1_plus_rubert,Без текста,25,0,1,0,0
+tuned,table_l1,l1_rubert_without_rules,Все объявления,300,13,29,5,16
+tuned,table_l1,l1_rubert_without_rules,Без ответа опроса,185,7,20,4,13
+tuned,table_l1,l1_rubert_without_rules,Истёк срок,106,5,11,2,8
+tuned,table_l1,l1_rubert_without_rules,Намерение → отказ по правилу,28,1,7,1,1
+tuned,table_l1,l1_rubert_without_rules,Без текста,25,1,1,0,0
+tuned,l1_plus_rubert,l1_rubert_without_rules,Все объявления,300,13,23,2,14
+tuned,l1_plus_rubert,l1_rubert_without_rules,Без ответа опроса,185,9,17,2,12
+tuned,l1_plus_rubert,l1_rubert_without_rules,Истёк срок,106,8,9,1,7
+tuned,l1_plus_rubert,l1_rubert_without_rules,Намерение → отказ по правилу,28,0,6,0,0
+tuned,l1_plus_rubert,l1_rubert_without_rules,Без текста,25,1,0,0,0
+tuned,table_l2,l2_plus_rubert,Все объявления,300,11,8,6,2
+tuned,table_l2,l2_plus_rubert,Без ответа опроса,185,6,5,5,1
+tuned,table_l2,l2_plus_rubert,Истёк срок,106,3,3,2,0
+tuned,table_l2,l2_plus_rubert,Намерение → отказ по правилу,28,0,1,0,0
+tuned,table_l2,l2_plus_rubert,Без текста,25,0,1,0,0

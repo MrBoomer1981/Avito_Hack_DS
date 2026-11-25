@@ -1,0 +1,6 @@
+metric,value
+total,15274.0
+deals_predicted,5728.0
+non_deals_predicted,9546.0
+deal_ratio,0.37501636768364544
+threshold,0.45

@@ -1,0 +1,1 @@
+listing_id,seller_id,category,close_type,answer,is_deal,intent_then_cancel,arrival_then_positive_thanks,refusal_then_other_arrival,fold,deal_probability,predicted_is_deal,threshold,deal_probability_control,threshold_control,predicted_is_deal_control,margin,margin_control,variant,threshold_mode
