@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "sources": {
+    "listings.parquet": "8a1946101fd3d76402e6c633229d84e7c28864cdb425b88cd68983e0a788df03",
+    "messages.parquet": "ae1f3323b651c8f8ce3a854352be0db3266e1d522e43f3fd034ad4e07ed52f76",
+    "features.parquet": "e8d16bb638ed4b275a880b1a5b4925577a714e56650e8e242d7c2a6e9436e933",
+    "chats.parquet": "c701cbb616a6dacffa9453020fc9c41928c75bcb36345d533cf880ce4c669510"
+  },
+  "checkpoint": "4753cd0181c06481d9eab5e39f5db0330882cea096d9d3490a0e3baa5baff65d",
+  "model_revision": "e8ed3b0c8bbf4fb6984c3de043bf7d2f4e5969ae",
+  "sklearn": "1.9.1",
+  "catboost": "1.2.10",
+  "optuna": "4.9.0",
+  "transformers": "5.3.0",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "l2_parameters": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.75
+    ],
+    [
+      1.0,
+      1.25
+    ],
+    [
+      1.0,
+      0.5
+    ],
+    [
+      1.0,
+      1.5
+    ],
+    [
+      1.0,
+      0.25
+    ],
+    [
+      1.0,
+      1.75
+    ],
+    [
+      1.0,
+      2.0
+    ]
+  ],
+  "l2_thresholds": [
+    0.5,
+    0.49,
+    0.51,
+    0.48,
+    0.52,
+    0.47,
+    0.53,
+    0.46,
+    0.54,
+    0.45,
+    0.55,
+    0.44,
+    0.56,
+    0.43,
+    0.57,
+    0.42,
+    0.58,
+    0.41,
+    0.59,
+    0.4,
+    0.6,
+    0.39,
+    0.61,
+    0.38,
+    0.62,
+    0.37,
+    0.63,
+    0.36,
+    0.64,
+    0.35,
+    0.65,
+    0.34,
+    0.66,
+    0.33,
+    0.67,
+    0.32,
+    0.68,
+    0.31,
+    0.69,
+    0.3,
+    0.7
+  ],
+  "catboost_trials": 30,
+  "catboost_thresholds": [
+    0.5,
+    0.45,
+    0.55,
+    0.4,
+    0.6,
+    0.35,
+    0.65,
+    0.3,
+    0.7
+  ],
+  "catboost_starting_params": {
+    "depth": 4,
+    "iterations": 300,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 5.0,
+    "random_strength": 1.0,
+    "boosting_type": "Ordered"
+  },
+  "catboost_thread_count": 2,
+  "pandas": "3.1.1",
+  "numpy": "2.5.5",
+  "semantic_input_sha256": {
+    "base": "f50885d51acbc1aaf15c956cb2bd8bf9a709fadcdd2114b617711e26b3370312",
+    "adapted": "493c8b3a6491a4ec06aeffb44c5f95491f2f65782adfdc3c237377371066221a"
+  }
+}

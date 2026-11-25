@@ -1,0 +1,11 @@
+variant,threshold_mode,segment,n,tp,fn,fp,tn
+control,fixed,Бизнес,30,10,7,7,6
+control,fixed,"Частные, истёк срок",76,4,6,2,64
+control,tuned,Бизнес,30,13,4,10,3
+control,tuned,"Частные, истёк срок",76,5,5,3,63
+business_active_listings_at_publish,fixed,Бизнес,30,11,6,3,10
+business_active_listings_at_publish,fixed,"Частные, истёк срок",76,4,6,2,64
+business_active_listings_at_publish,control_thresholds,Бизнес,30,12,5,9,4
+business_active_listings_at_publish,control_thresholds,"Частные, истёк срок",76,5,5,4,62
+business_active_listings_at_publish,tuned,Бизнес,30,12,5,9,4
+business_active_listings_at_publish,tuned,"Частные, истёк срок",76,5,5,5,61

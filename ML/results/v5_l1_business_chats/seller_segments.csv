@@ -1,0 +1,11 @@
+variant,threshold_mode,segment,n,tp,fn,fp,tn
+control,fixed,Бизнес,30,10,7,7,6
+control,fixed,"Частные, истёк срок",76,4,6,2,64
+control,tuned,Бизнес,30,13,4,10,3
+control,tuned,"Частные, истёк срок",76,5,5,3,63
+business_chat_log,fixed,Бизнес,30,10,7,6,7
+business_chat_log,fixed,"Частные, истёк срок",76,4,6,2,64
+business_chat_log,control_thresholds,Бизнес,30,13,4,10,3
+business_chat_log,control_thresholds,"Частные, истёк срок",76,5,5,3,63
+business_chat_log,tuned,Бизнес,30,13,4,10,3
+business_chat_log,tuned,"Частные, истёк срок",76,5,5,3,63

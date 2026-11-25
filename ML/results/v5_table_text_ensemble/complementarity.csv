@@ -1,0 +1,11 @@
+threshold_mode,segment,n,both_correct,table_only_correct,text_only_correct,both_wrong,deals_found_only_by_table,deals_found_only_by_text,false_positives_only_by_text
+fixed,Все объявления,300,217,29,20,34,17,9,12
+fixed,Без ответа опроса,185,127,18,15,25,9,6,9
+fixed,Истёк срок,106,69,15,11,11,7,5,8
+fixed,С текстом,275,197,28,20,30,16,9,12
+fixed,Без текста,25,20,1,0,4,1,0,0
+tuned,Все объявления,300,215,33,24,28,16,8,17
+tuned,Без ответа опроса,185,124,23,18,20,9,6,14
+tuned,Истёк срок,106,68,16,13,9,4,5,12
+tuned,С текстом,275,196,31,23,25,14,8,17
+tuned,Без текста,25,19,2,1,3,2,0,0

@@ -1,0 +1,2 @@
+listing_id,seller_id,category,close_type,answer,is_deal,seller_type,business_chat_log,intent_then_cancel,arrival_then_positive_thanks,fold,deal_probability,predicted_is_deal,threshold,deal_probability_control,threshold_control,predicted_is_deal_control,margin,margin_control,variant,threshold_mode
+156170,12907,Мебель и интерьер,истёк срок,,0,business,3.4657359027997265,1,0,1,0.49530143136460736,0,0.5,0.5070497297114313,0.5,1,-0.0046985686353926415,0.007049729711431252,business_chat_log,fixed

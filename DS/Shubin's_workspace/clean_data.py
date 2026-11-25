@@ -30,8 +30,9 @@ from city_reference import city_key, load_city_reference
 
 
 WORKSPACE = Path(__file__).resolve().parent
-SOURCE_DIR = WORKSPACE.parent / "data_and_info" / "data"
-OUTPUT_DIR = WORKSPACE / "cleaned_data"
+DEALS_DIR = WORKSPACE.parent.parent / "deals"
+SOURCE_DIR = DEALS_DIR / "v0_raw_csv"
+OUTPUT_DIR = DEALS_DIR / "v1_cleaned_csv"
 ANOMALY_LABEL = "anomaly"
 LOW_PRICE_VALUES = {"0", "1"}
 REGION_ANOMALY_LABEL = "Anomaly"
@@ -324,8 +325,8 @@ def clean_csv(source, destination, price_updates=None, *, max_price, deduplicate
 
 def main():
     parser = argparse.ArgumentParser(description="Очистка CSV с объявлениями Авито.")
-    parser.add_argument("--listings", type=Path, help="Другая выборка CSV внутри DS.")
-    parser.add_argument("--events", type=Path, help="Журнал событий для проверки времени в другой выборке.")
+    parser.add_argument("--listings", type=Path, help="Другая выборка CSV внутри DS или deals.")
+    parser.add_argument("--events", type=Path, help="Журнал событий внутри DS или deals.")
     parser.add_argument("--max-price", type=int, default=DEFAULT_MAX_PRICE,
                         help="Максимальная допустимая цена в рублях (по умолчанию 1000000).")
     args = parser.parse_args()
@@ -334,20 +335,21 @@ def main():
     if args.events is not None and args.listings is None:
         parser.error("--events используется вместе с --listings.")
     if OUTPUT_DIR.resolve() != OUTPUT_DIR:
-        parser.error("cleaned_data должна быть обычной папкой внутри рабочей папки.")
+        parser.error(f"{OUTPUT_DIR} должна быть обычной папкой.")
     OUTPUT_DIR.mkdir(exist_ok=True)
     cities = load_city_reference()
 
     if args.listings is not None:
+        allowed_roots = (WORKSPACE.parent, DEALS_DIR)
         source = args.listings.resolve()
-        if WORKSPACE.parent not in source.parents or not source.is_file():
-            parser.error("--listings должен указывать на существующий файл внутри DS.")
+        if not any(parent in source.parents for parent in allowed_roots) or not source.is_file():
+            parser.error("--listings должен указывать на существующий файл внутри DS или deals.")
         destination = OUTPUT_DIR / f"{source.stem}_marked.csv"
         events_source = None
         if args.events is not None:
             events_source = args.events.resolve()
-            if WORKSPACE.parent not in events_source.parents or not events_source.is_file():
-                parser.error("--events должен указывать на существующий файл внутри DS.")
+            if not any(parent in events_source.parents for parent in allowed_roots) or not events_source.is_file():
+                parser.error("--events должен указывать на существующий файл внутри DS или deals.")
             events_destination = OUTPUT_DIR / f"{events_source.stem}_marked.csv"
             destinations = {destination.resolve(), events_destination.resolve()}
             if len(destinations) != 2 or destinations & {source, events_source}:
