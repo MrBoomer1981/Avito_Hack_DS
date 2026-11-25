@@ -11,13 +11,14 @@ from typing import NamedTuple
 
 import polars as pl
 
+from dialogue_features import build_dialogue_features
 from normalize_activity import ACTIVITY_COLUMNS, NORMALIZED_COLUMNS, transform_activity
 
 
-TABLE_NAMES = ("listings", "chats", "messages", "features")
+TABLE_NAMES = ("listings", "chats", "messages", "features", "validation")
 INTEGER_LISTING_COLUMNS = {
     *ACTIVITY_COLUMNS, "photos_count", "description_length",
-    "dates_swapped", "category_filled_from_title",
+    "dates_swapped", "source_dates_swapped", "category_filled_from_title",
 }
 CHAT_SCHEMA = {
     "listing_id": pl.String,
@@ -103,12 +104,29 @@ def add_semantic_features(features, path):
     if unknown := set(ids) - set(features["listing_id"]):
         raise ValueError(f"В {path.name} неизвестный listing_id: {min(unknown)!r}.")
     excluded = {
-        *NORMALIZED_COLUMNS, *RATIO_COLUMNS, "is_deal", "messages_json", "chats_json", "embeddings",
+        *features.columns[1:], *RATIO_COLUMNS, "is_deal", "derived_is_deal", "final_is_deal",
+        "target", "seller_id", "messages_json", "chats_json", "embeddings",
         "possible_external_continuation_diagnostic_only", "flagged_chat_count",
     }
     if overlap := excluded.intersection(semantic.columns):
         raise ValueError(f"В {path.name} нельзя добавлять поля: {', '.join(sorted(overlap))}.")
     return features.join(semantic, on="listing_id", how="left", maintain_order="left")
+
+
+def team_validation(listings, features):
+    """Вход --validation для неизменённого скрипта коллеги."""
+    surveys = pl.col("surveys_json").str.json_decode(pl.List(pl.Struct({"answer": pl.String})))
+    category = pl.when(
+        (pl.col("category_filled_from_title") == 0) & (pl.col("category") != "")
+    ).then(pl.col("category"))
+    answer = pl.when(surveys.list.len() == 1).then(surveys.list.first().struct.field("answer"))
+    base = listings.filter(pl.col("is_deal").is_not_null()).select(
+        "listing_id", "seller_id", "is_deal", category.alias("category_for_score"),
+        category.fill_null("Нет данных").alias("category"), "seller_type", "close_type",
+        answer.fill_null("Нет данных").alias("answer"), *ACTIVITY_COLUMNS,
+    ).with_columns(pl.col("seller_type", "close_type").replace("", None).fill_null("Нет данных"))
+    base = base.with_columns(pl.concat_str("seller_type", "close_type", separator=" | ").alias("seller_type_close_type"))
+    return base.join(features.drop(NORMALIZED_COLUMNS), on="listing_id", validate="1:1", maintain_order="left")
 
 
 def write_model_tables(directory, listings, chat_rows, message_rows,
@@ -134,14 +152,19 @@ def write_model_tables(directory, listings, chat_rows, message_rows,
 
     message_schema = {**dict.fromkeys(message_columns, pl.String), **MESSAGE_SCHEMA}
     features = pl.DataFrame(feature_rows, schema=FEATURE_SCHEMA)
+    features = features.hstack(activity_ratio_columns(listing_rows))
+    dialogue = build_dialogue_features(listing_rows, message_rows, directory / "events.csv")
+    features = features.join(dialogue, on="listing_id", validate="1:1", maintain_order="left")
+    listing_table = pl.DataFrame(listing_rows, schema=listing_schema)
+    validation = team_validation(listing_table, features)
     if semantic_features is not None:
         features = add_semantic_features(features, semantic_features)
-    features = features.hstack(activity_ratio_columns(listing_rows))
     tables = (
-        pl.DataFrame(listing_rows, schema=listing_schema),
+        listing_table,
         pl.DataFrame(chat_rows, schema=CHAT_SCHEMA),
         pl.DataFrame(message_rows, schema=message_schema),
         features,
+        validation,
     )
 
     with TemporaryDirectory(dir=directory) as staging_dir:

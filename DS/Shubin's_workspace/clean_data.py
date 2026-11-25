@@ -4,7 +4,7 @@ python3 clean_data.py
     Очистить пять CSV проекта. Дубли определяются по всем исходным полям.
     Восстановить слишком большие цены и цены 0–1 ₽ по событиям.
     Без подходящего события слишком большая цена помечается как anomaly.
-    Собрать listings, chats, messages и features в cleaned_data/parquet (ZSTD).
+    Собрать listings, chats, messages, features и validation в cleaned_data/parquet (ZSTD).
     Для старого ноутбука можно записать deals.csv с --legacy-deals-csv.
     Готовые семантические признаки можно присоединить с --semantic-features.
 
@@ -423,6 +423,15 @@ def compact_json(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
 
 
+def model_date_flags(source_dates_swapped, period):
+    """Разделить историю исправления дат и пригодность интервала для модели."""
+    return {
+        "source_dates_swapped": source_dates_swapped,
+        # Модель пропускает переписку, если dates_swapped равно 1.
+        "dates_swapped": int(period is None or period[2]),
+    }
+
+
 def write_deals_table(directory, listings, survey_answers, messages, verified_labels, activity_scaler):
     """Собрать совместимый CSV для ноутбуков, использующих messages_json."""
     listing_columns = (
@@ -431,7 +440,10 @@ def write_deals_table(directory, listings, survey_answers, messages, verified_la
         "dates_swapped", "price_flag", "category_filled_from_title",
         "published_at", "closed_at",
     )
-    columns = (*listing_columns, "is_deal", "surveys_json", "messages_json", "chats_json")
+    columns = (
+        *listing_columns, "is_deal", "surveys_json", "messages_json", "chats_json",
+        "source_dates_swapped",
+    )
     destination = directory / "deals.csv"
     with TemporaryDirectory(dir=directory) as staging_dir:
         staged = Path(staging_dir) / destination.name
@@ -444,6 +456,7 @@ def write_deals_table(directory, listings, survey_answers, messages, verified_la
                 row["surveys_json"] = compact_json(survey_answers.get(listing_id, []))
                 log = messages.get(listing_id, [])
                 period = ordered_listing_period(listing.get("published_at"), listing.get("closed_at"))
+                row.update(model_date_flags(listing["dates_swapped"], period))
                 row["chats_json"] = compact_json(group_chats(log, period))
                 row["messages_json"] = compact_json(sorted(log, key=lambda message: message["sent_at"] or ""))
                 row.update(transform_activity(listing, activity_scaler, columns=ACTIVITY_COLUMNS))
@@ -564,10 +577,14 @@ def main():
         listings, survey_answers, messages, verified_labels, message_columns = load_deal_inputs(OUTPUT_DIR)
         # Для кросс-валидации параметры пересчитываются внутри каждого фолда.
         activity_scaler = fit_activity_scaler(listings[listing_id] for listing_id in verified_labels)
-        listing_columns = tuple(next(iter(listings.values())))
+        listing_columns = (*next(iter(listings.values())), "source_dates_swapped")
         listing_rows = [
             {
                 **listing,
+                **model_date_flags(
+                    listing["dates_swapped"],
+                    ordered_listing_period(listing["published_at"], listing["closed_at"]),
+                ),
                 "is_deal": int(label) if (label := verified_labels.get(listing_id)) else None,
                 "surveys_json": compact_json(survey_answers.get(listing_id, [])),
             }
