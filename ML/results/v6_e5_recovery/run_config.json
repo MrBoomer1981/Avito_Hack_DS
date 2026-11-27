@@ -1,0 +1,89 @@
+{
+  "threshold": 0.45,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "candidates": [
+    {
+      "variant": "team_fixed45",
+      "kind": "team",
+      "c": 1.0,
+      "reduced": false
+    },
+    {
+      "variant": "team_e5_offset_c0.003",
+      "kind": "offset",
+      "c": 0.003,
+      "reduced": false
+    },
+    {
+      "variant": "team_e5_offset_c0.01",
+      "kind": "offset",
+      "c": 0.01,
+      "reduced": false
+    },
+    {
+      "variant": "team_e5_offset_c0.03",
+      "kind": "offset",
+      "c": 0.03,
+      "reduced": false
+    },
+    {
+      "variant": "e5_l2_c0.03",
+      "kind": "e5",
+      "c": 0.03,
+      "reduced": false
+    },
+    {
+      "variant": "e5_l2_c0.1",
+      "kind": "e5",
+      "c": 0.1,
+      "reduced": false
+    },
+    {
+      "variant": "e5_l2_c1",
+      "kind": "e5",
+      "c": 1.0,
+      "reduced": false
+    },
+    {
+      "variant": "e5_reduced_c0.03",
+      "kind": "e5",
+      "c": 0.03,
+      "reduced": true
+    },
+    {
+      "variant": "e5_reduced_c0.1",
+      "kind": "e5",
+      "c": 0.1,
+      "reduced": true
+    }
+  ],
+  "semantic_columns": [
+    "e5_contrast_intent",
+    "e5_contrast_arrival",
+    "e5_contrast_handover",
+    "e5_contrast_cancel",
+    "e5_contrast_sold_elsewhere",
+    "e5_contrast_intent_then_cancel",
+    "e5_contrast_arrival_then_handover"
+  ],
+  "cutoff": "2026-10-12 22:25:57+00:00",
+  "temporal_gold_train": 247,
+  "temporal_weak_train": 5614,
+  "numpy": "2.4.2",
+  "pandas": "3.1.1",
+  "sklearn": "1.9.1",
+  "scipy": "1.17.1",
+  "pyarrow": "26.0.1",
+  "semantic_sha256": "f4c0231188a93204175f83eb5a1ca71b90093ead34be3fd480f3b7c4f38617e5"
+}

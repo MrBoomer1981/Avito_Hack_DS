@@ -1,0 +1,15 @@
+category,variant,mean_error_pp,mean_abs_error_pp
+Бытовая техника,team_rubert_category_offset,-3.0000000000000027,4.333333333333336
+Бытовая техника,team_rubert_survey_interaction,-3.66666666666667,4.3333333333333375
+Детские товары,team_rubert_category_offset,-0.6976744186046503,2.0930232558139528
+Детские товары,team_rubert_survey_interaction,-2.093023255813952,2.55813953488372
+Запчасти и аксессуары,team_rubert_category_offset,-2.941176470588236,2.941176470588236
+Запчасти и аксессуары,team_rubert_survey_interaction,-2.647058823529412,3.2352941176470593
+Мебель и интерьер,team_rubert_category_offset,-3.999999999999998,3.999999999999998
+Мебель и интерьер,team_rubert_survey_interaction,-5.428571428571426,5.428571428571426
+Одежда и обувь,team_rubert_category_offset,1.1290322580645191,1.774193548387099
+Одежда и обувь,team_rubert_survey_interaction,1.451612903225809,1.774193548387099
+Спорт и отдых,team_rubert_category_offset,3.846153846153848,4.615384615384617
+Спорт и отдых,team_rubert_survey_interaction,7.307692307692309,7.307692307692309
+Электроника,team_rubert_category_offset,0.4761904761904761,1.1111111111111112
+Электроника,team_rubert_survey_interaction,-0.47619047619047616,0.47619047619047616

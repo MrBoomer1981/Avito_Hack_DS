@@ -1,0 +1,8 @@
+# Несжатые копии таблиц, для которых в Git хранится grid_search.csv.gz.
+/v6_team_rubert_bayes_l1/grid_search.csv
+/v6_team_rubert_business_offset/grid_search.csv
+/v6_team_rubert_category_offset/grid_search.csv
+/v6_team_rubert_category_offset_weaker_l2/grid_search.csv
+/v6_team_rubert_category_survey_offset/grid_search.csv
+/v6_team_rubert_nonlinear_counts/grid_search.csv
+/v6_team_rubert_nonlinear_four/grid_search.csv

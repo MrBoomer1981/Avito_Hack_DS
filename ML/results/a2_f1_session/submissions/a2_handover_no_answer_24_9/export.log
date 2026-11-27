@@ -1,0 +1,21 @@
+Читаем listings.parquet и features.parquet…
+10splits__v6_a2_contrast_handover_colab.ipynb:5:56: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+Витрина коллеги: 15274 объявлений, 11 новых полей.
+Читаем чаты и реплики эталонных объявлений…
+Размечено: 300, сделок: 116
+Продавцов: 294
+Объявлений с репликами в рабочем окне: 275
+
+Покрытие последовательностей на эталоне
+intent_then_cancel: 28 объявлений, из них сделок 7
+arrival_then_positive_thanks: 9 объявлений, из них сделок 9
+Читаем витрину команды и объявления V6…
+Эталонная выборка — 300 объявлений. Пул слабых меток — 5827.
+Читаем listings.parquet и features.parquet…
+10splits__v6_a2_contrast_handover_colab.ipynb:5:56: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+Витрина коллеги: 15274 объявлений, 11 новых полей.
+Читаем чаты и реплики эталонных объявлений…
+Читаем признаки из /Users/glebtretyakov/Documents/Codex/2026-11-27/new-chat/work/a2_local/cache/e5_7b547c0594a37b01c02f8915.parquet
+team_e5_plain_teacher: сигналы на эталоне 275/300, в слабом пуле 5013/5827.
+team_e5_handover_teacher: сигналы на эталоне 275/300, в слабом пуле 5013/5827.
+{"rows": 15274, "known": 300, "changed": 206, "changed_to_deal": 53, "changed_from_deal": 153, "positive": 5575, "sha256": "ee3d38b16352317c60dcda4f69379da0b5d33c1be3ad3172c630cc09d11656e5"}

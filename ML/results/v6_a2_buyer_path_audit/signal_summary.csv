@@ -1,0 +1,5 @@
+signal,catalog,no_answer,no_answer_gold,gold_deals,gold_non_deals,fn_mean,fp_mean
+meeting_signal,309,170,4,4,0,0.1,0.0
+all_active_refused,888,710,12,0,12,0.0,0.1
+strict_refusal,246,152,2,0,2,0.0,0.1
+cross_chat_sale_proxy,736,464,10,10,0,1.4,0.0

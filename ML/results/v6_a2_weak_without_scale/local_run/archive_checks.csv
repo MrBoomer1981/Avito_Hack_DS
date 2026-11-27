@@ -1,0 +1,3 @@
+protocol,variant,rows,decision_mismatches,max_probability_delta
+grouped,team_e5_plain_teacher,3000,0,0.0
+temporal,team_e5_plain_teacher,50,0,0.0

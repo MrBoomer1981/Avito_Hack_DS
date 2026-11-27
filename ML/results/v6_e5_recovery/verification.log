@@ -1,0 +1,5 @@
+Temporal old columns ['listing_id', 'seller_id', 'closed_at', 'answered_at', 'role', 'cutoff']
+Temporal current roles {'train': 247, 'validation': 50, 'excluded': 3}
+Temporal old roles [{'listing_id': 100681, 'seller_id': 10686, 'closed_at': '2026-08-12 20:24:42+00:00', 'answered_at': '2026-08-12 20:24:48+00:00', 'role': 'train', 'cutoff': '2026-10-12 22:25:57+00:00'}, {'listing_id': 101419, 'seller_id': 11429, 'closed_at': '2026-08-09 17:54:26+00:00', 'answered_at': '2026-08-09 17:56:24+00:00', 'role': 'train', 'cutoff': '2026-10-12 22:25:57+00:00'}]
+Verified 30,000 external predictions, 500 temporal predictions, 450 configurations, 663 teacher/student fits
+Both archived controls reproduced exactly, no seller intersections, all metrics independently recomputed

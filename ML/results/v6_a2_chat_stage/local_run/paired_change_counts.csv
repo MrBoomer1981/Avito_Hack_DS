@@ -1,0 +1,7 @@
+protocol,variant,transition,decision_changes,unique_listings,unique_sellers
+grouped,a2_best_open_chat_stage,fixed_fn,17,6,6
+grouped,a2_best_open_chat_stage,fixed_fp,26,11,11
+grouped,a2_best_open_chat_stage,new_fn,29,11,11
+grouped,a2_best_open_chat_stage,new_fp,29,8,8
+temporal,a2_best_open_chat_stage,fixed_fn,1,1,1
+temporal,a2_best_open_chat_stage,new_fp,1,1,1

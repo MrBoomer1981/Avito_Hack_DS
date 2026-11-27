@@ -1,0 +1,281 @@
+seed,variant,category,without_survey,listings,actual_share,predicted_share,missed_deals,false_positives,error_pp
+42,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+42,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,2,1,-5.263157894736842
+42,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+42,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+42,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+42,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+42,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+42,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+42,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+42,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+42,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+42,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+42,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,0,0,0.0
+42,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.4375,3,3,0.0
+42,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+42,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,2,1,-5.263157894736842
+42,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+42,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+42,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+42,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+42,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+42,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+42,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+42,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+42,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+42,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+42,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,0,0,0.0
+42,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.4375,3,3,0.0
+43,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+43,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+43,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+43,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+43,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+43,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+43,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+43,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+43,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+43,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+43,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+43,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+43,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+43,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.4375,4,4,0.0
+43,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+43,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+43,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+43,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+43,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+43,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+43,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+43,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+43,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+43,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+43,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+43,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+43,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+43,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.4375,4,4,0.0
+44,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+44,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,3,2,-5.263157894736842
+44,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+44,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.36363636363636365,3,2,-3.0303030303030276
+44,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+44,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+44,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+44,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+44,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.2916666666666667,1,1,0.0
+44,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2894736842105263,2,3,2.631578947368424
+44,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+44,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+44,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+44,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.5,3,5,6.25
+44,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+44,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,3,2,-5.263157894736842
+44,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+44,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.36363636363636365,3,2,-3.0303030303030276
+44,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+44,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+44,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+44,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+44,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.2916666666666667,1,1,0.0
+44,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2894736842105263,2,3,2.631578947368424
+44,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+44,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+44,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+44,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.5,3,5,6.25
+45,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+45,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,3,2,-5.263157894736842
+45,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+45,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+45,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+45,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,3,2,-5.263157894736842
+45,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+45,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.4,1,2,4.0000000000000036
+45,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+45,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+45,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+45,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+45,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+45,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.40625,4,3,-3.125
+45,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+45,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,3,2,-5.263157894736842
+45,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+45,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+45,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+45,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,3,2,-5.263157894736842
+45,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+45,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.4,1,2,4.0000000000000036
+45,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+45,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+45,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+45,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+45,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+45,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.40625,4,3,-3.125
+46,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+46,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+46,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+46,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+46,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+46,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+46,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.6,3,2,-9.999999999999998
+46,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+46,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+46,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+46,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+46,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+46,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.4838709677419355,1,0,-3.2258064516129004
+46,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.5,3,5,6.25
+46,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+46,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+46,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+46,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+46,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.26666666666666666,0,1,6.666666666666665
+46,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+46,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.6,3,2,-9.999999999999998
+46,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+46,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+46,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,2,2,0.0
+46,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+46,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+46,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.4838709677419355,1,0,-3.2258064516129004
+46,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.5,3,5,6.25
+47,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+47,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+47,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+47,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.36363636363636365,4,3,-3.0303030303030276
+47,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+47,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+47,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+47,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,2,2,0.0
+47,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+47,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.23684210526315788,3,2,-2.631578947368421
+47,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+47,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+47,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+47,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.4375,4,4,0.0
+47,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+47,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+47,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+47,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.36363636363636365,4,3,-3.0303030303030276
+47,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+47,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+47,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+47,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,2,2,0.0
+47,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+47,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.23684210526315788,3,2,-2.631578947368421
+47,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+47,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.14285714285714285,0,0,0.0
+47,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+47,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.4375,4,4,0.0
+48,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+48,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,2,1,-5.263157894736842
+48,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+48,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.30303030303030304,4,1,-9.090909090909088
+48,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+48,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3684210526315789,2,2,0.0
+48,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.6,2,1,-9.999999999999998
+48,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+48,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+48,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.3157894736842105,2,4,5.263157894736842
+48,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+48,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+48,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+48,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.46875,3,4,3.125
+48,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+48,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.21052631578947367,2,1,-5.263157894736842
+48,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+48,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.30303030303030304,4,1,-9.090909090909088
+48,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+48,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3684210526315789,2,2,0.0
+48,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.6,2,1,-9.999999999999998
+48,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.36,1,1,0.0
+48,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+48,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.3157894736842105,2,4,5.263157894736842
+48,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+48,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+48,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+48,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.46875,3,4,3.125
+49,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.5454545454545454,1,0,-9.090909090909093
+49,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+49,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+49,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3333333333333333,4,2,-6.0606060606060606
+49,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+49,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,3,2,-5.263157894736842
+49,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+49,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.44,1,3,8.000000000000002
+49,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+49,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.23684210526315788,2,1,-2.631578947368421
+49,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.4166666666666667,0,0,0.0
+49,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+49,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+49,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.4375,3,3,0.0
+49,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.5454545454545454,1,0,-9.090909090909093
+49,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+49,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+49,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3333333333333333,4,2,-6.0606060606060606
+49,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+49,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,3,2,-5.263157894736842
+49,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+49,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.44,1,3,8.000000000000002
+49,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+49,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.23684210526315788,2,1,-2.631578947368421
+49,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.4166666666666667,0,0,0.0
+49,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+49,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,1,1,0.0
+49,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.4375,3,3,0.0
+50,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+50,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.2631578947368421,2,2,0.0
+50,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+50,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+50,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+50,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+50,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.7,2,2,0.0
+50,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.44,1,3,8.000000000000002
+50,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+50,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2631578947368421,1,1,0.0
+50,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+50,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+50,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+50,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.4375,3,3,0.0
+50,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.7272727272727273,0,1,9.090909090909093
+50,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.2631578947368421,2,2,0.0
+50,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+50,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3939393939393939,2,2,0.0
+50,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+50,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.3157894736842105,2,1,-5.263157894736842
+50,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.7,2,2,0.0
+50,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.44,1,3,8.000000000000002
+50,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+50,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.23684210526315788,2,1,-2.631578947368421
+50,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5,0,1,8.333333333333332
+50,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+50,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5483870967741935,0,1,3.2258064516129004
+50,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.4375,3,3,0.0
+51,team_rubert_category_offset_weaker_l2,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+51,team_rubert_category_offset_weaker_l2,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+51,team_rubert_category_offset_weaker_l2,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+51,team_rubert_category_offset_weaker_l2,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+51,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+51,team_rubert_category_offset_weaker_l2,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+51,team_rubert_category_offset_weaker_l2,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+51,team_rubert_category_offset_weaker_l2,Мебель и интерьер,True,25,0.36,0.48,1,4,12.0
+51,team_rubert_category_offset_weaker_l2,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+51,team_rubert_category_offset_weaker_l2,Одежда и обувь,True,38,0.2631578947368421,0.2894736842105263,1,2,2.631578947368424
+51,team_rubert_category_offset_weaker_l2,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+51,team_rubert_category_offset_weaker_l2,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+51,team_rubert_category_offset_weaker_l2,Электроника,False,31,0.5161290322580645,0.5161290322580645,0,0,0.0
+51,team_rubert_category_offset_weaker_l2,Электроника,True,32,0.4375,0.40625,4,3,-3.125
+51,team_rubert_category_survey_offset,Бытовая техника,False,11,0.6363636363636364,0.6363636363636364,0,0,0.0
+51,team_rubert_category_survey_offset,Бытовая техника,True,19,0.2631578947368421,0.15789473684210525,3,1,-10.526315789473683
+51,team_rubert_category_survey_offset,Детские товары,False,10,0.8,0.9,0,1,9.999999999999998
+51,team_rubert_category_survey_offset,Детские товары,True,33,0.3939393939393939,0.3333333333333333,3,1,-6.0606060606060606
+51,team_rubert_category_survey_offset,Запчасти и аксессуары,False,15,0.2,0.2,0,0,0.0
+51,team_rubert_category_survey_offset,Запчасти и аксессуары,True,19,0.3684210526315789,0.2631578947368421,3,1,-10.526315789473683
+51,team_rubert_category_survey_offset,Мебель и интерьер,False,10,0.7,0.5,3,1,-19.999999999999996
+51,team_rubert_category_survey_offset,Мебель и интерьер,True,25,0.36,0.48,1,4,12.0
+51,team_rubert_category_survey_offset,Одежда и обувь,False,24,0.2916666666666667,0.3333333333333333,0,1,4.1666666666666625
+51,team_rubert_category_survey_offset,Одежда и обувь,True,38,0.2631578947368421,0.2894736842105263,1,2,2.631578947368424
+51,team_rubert_category_survey_offset,Спорт и отдых,False,12,0.4166666666666667,0.5833333333333334,0,2,16.666666666666668
+51,team_rubert_category_survey_offset,Спорт и отдых,True,14,0.14285714285714285,0.07142857142857142,1,0,-7.142857142857142
+51,team_rubert_category_survey_offset,Электроника,False,31,0.5161290322580645,0.5161290322580645,0,0,0.0
+51,team_rubert_category_survey_offset,Электроника,True,32,0.4375,0.40625,4,3,-3.125

@@ -1,0 +1,11 @@
+population,slice,listings
+gold,target_phone_slice,72
+gold,has_in_window_phone,175
+gold,phone_close_recency,130
+gold,phone_close_recency_after_chat,40
+gold,target_with_in_window_phone,72
+hidden,target_phone_slice,3192
+hidden,has_in_window_phone,8526
+hidden,phone_close_recency,6096
+hidden,phone_close_recency_after_chat,1716
+hidden,target_with_in_window_phone,3174

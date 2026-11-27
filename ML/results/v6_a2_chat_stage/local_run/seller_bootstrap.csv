@@ -1,0 +1,3 @@
+variant,slice,delta_f1_low,delta_f1_high,n_resamples
+a2_best_open_chat_stage,all,-0.025898384234700096,0.010837395382269096,5000
+a2_best_open_chat_stage,no_answer,-0.047002223764820994,0.017952062440829964,5000

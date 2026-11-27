@@ -1,0 +1,317 @@
+Cell 3
+Cell 5
+Читаем listings.parquet и features.parquet…
+10splits__v6_rubert_teacher_a3_colab.ipynb:5:56: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+Витрина коллеги: 15274 объявлений, 11 новых полей.
+Читаем чаты и реплики эталонных объявлений…
+Размечено: 300, сделок: 116
+Продавцов: 294
+Объявлений с репликами в рабочем окне: 275
+
+Покрытие последовательностей на эталоне
+intent_then_cancel: 28 объявлений, из них сделок 7
+arrival_then_positive_thanks: 9 объявлений, из них сделок 9
+Cell 6
+Читаем витрину команды и объявления V6…
+Эталонная выборка — 300 объявлений. Пул слабых меток — 5827.
+Cell 7
+С архивом RuBERT совпали все 3000 назначений фолдов.
+Cell 8
+Cell 9
+Читаем listings.parquet и features.parquet…
+10splits__v6_rubert_teacher_a3_colab.ipynb:5:56: Pandas4Warning: The 'verify_integrity' keyword in DataFrame.set_index is deprecated and will be removed in a future version. Directly check the result.index.is_unique instead.
+Витрина коллеги: 15274 объявлений, 11 новых полей.
+Читаем чаты и реплики эталонных объявлений…
+Читаем признаки из work/a3_local/cache/e5_7b547c0594a37b01c02f8915.parquet
+Загрузка cointegrated/rubert-tiny2 · e8ed3b0…
+
+Loading weights:   0%|          | 0/55 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 55/55 [00:00<00:00, 8925.78it/s]
+[1mBertModel LOAD REPORT[0m from: cointegrated/rubert-tiny2
+Key                                        | Status     |  |
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  |
+cls.seq_relationship.weight                | UNEXPECTED |  |
+cls.predictions.transform.dense.bias       | UNEXPECTED |  |
+cls.predictions.bias                       | UNEXPECTED |  |
+cls.predictions.transform.dense.weight     | UNEXPECTED |  |
+bert.embeddings.position_ids               | UNEXPECTED |  |
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  |
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  |
+
+[3mNotes:
+- UNEXPECTED[3m	:can be ignored when loading from different task/architecture; not ok if you expect identical arch.[0m
+cointegrated/rubert-tiny2 · cpu · уникальных фрагментов: 12182
+rubert: 64/12182 фрагментов
+rubert: 640/12182 фрагментов
+rubert: 1280/12182 фрагментов
+rubert: 1920/12182 фрагментов
+rubert: 2560/12182 фрагментов
+rubert: 3200/12182 фрагментов
+rubert: 3840/12182 фрагментов
+rubert: 4480/12182 фрагментов
+rubert: 5120/12182 фрагментов
+rubert: 5760/12182 фрагментов
+rubert: 6400/12182 фрагментов
+rubert: 7040/12182 фрагментов
+rubert: 7680/12182 фрагментов
+rubert: 8320/12182 фрагментов
+rubert: 8960/12182 фрагментов
+rubert: 9600/12182 фрагментов
+rubert: 10240/12182 фрагментов
+rubert: 10880/12182 фрагментов
+rubert: 11520/12182 фрагментов
+rubert: 12160/12182 фрагментов
+rubert: 12182/12182 фрагментов
+Кэш семантики: work/a3_local/cache/rubert_5145ee7d74bdd9cac83054eb.parquet
+team_e5_teacher: сигналы на эталоне 275/300, в слабом пуле 5013/5827.
+team_e5_plain_teacher: сигналы на эталоне 275/300, в слабом пуле 5013/5827.
+team_rubert_teacher: сигналы на эталоне 275/300, в слабом пуле 5013/5827.
+Cell 11
+Cell 12
+Cell 13
+Cell 15
+Seed 42 · фолд 1 · A0–A3 готовы
+Seed 42 · фолд 2 · A0–A3 готовы
+Seed 42 · фолд 3 · A0–A3 готовы
+Seed 42 · фолд 4 · A0–A3 готовы
+Seed 42 · фолд 5 · A0–A3 готовы
+Seed 42 завершён · прошло 0.0 мин.
+Seed 43 · фолд 1 · A0–A3 готовы
+Seed 43 · фолд 2 · A0–A3 готовы
+Seed 43 · фолд 3 · A0–A3 готовы
+Seed 43 · фолд 4 · A0–A3 готовы
+Seed 43 · фолд 5 · A0–A3 готовы
+Seed 43 завершён · прошло 0.1 мин.
+Seed 44 · фолд 1 · A0–A3 готовы
+Seed 44 · фолд 2 · A0–A3 готовы
+Seed 44 · фолд 3 · A0–A3 готовы
+Seed 44 · фолд 4 · A0–A3 готовы
+Seed 44 · фолд 5 · A0–A3 готовы
+Seed 44 завершён · прошло 0.1 мин.
+Seed 45 · фолд 1 · A0–A3 готовы
+Seed 45 · фолд 2 · A0–A3 готовы
+Seed 45 · фолд 3 · A0–A3 готовы
+Seed 45 · фолд 4 · A0–A3 готовы
+Seed 45 · фолд 5 · A0–A3 готовы
+Seed 45 завершён · прошло 0.2 мин.
+Seed 46 · фолд 1 · A0–A3 готовы
+Seed 46 · фолд 2 · A0–A3 готовы
+Seed 46 · фолд 3 · A0–A3 готовы
+Seed 46 · фолд 4 · A0–A3 готовы
+Seed 46 · фолд 5 · A0–A3 готовы
+Seed 46 завершён · прошло 0.2 мин.
+Seed 47 · фолд 1 · A0–A3 готовы
+Seed 47 · фолд 2 · A0–A3 готовы
+Seed 47 · фолд 3 · A0–A3 готовы
+Seed 47 · фолд 4 · A0–A3 готовы
+Seed 47 · фолд 5 · A0–A3 готовы
+Seed 47 завершён · прошло 0.3 мин.
+Seed 48 · фолд 1 · A0–A3 готовы
+Seed 48 · фолд 2 · A0–A3 готовы
+Seed 48 · фолд 3 · A0–A3 готовы
+Seed 48 · фолд 4 · A0–A3 готовы
+Seed 48 · фолд 5 · A0–A3 готовы
+Seed 48 завершён · прошло 0.3 мин.
+Seed 49 · фолд 1 · A0–A3 готовы
+Seed 49 · фолд 2 · A0–A3 готовы
+Seed 49 · фолд 3 · A0–A3 готовы
+Seed 49 · фолд 4 · A0–A3 готовы
+Seed 49 · фолд 5 · A0–A3 готовы
+Seed 49 завершён · прошло 0.4 мин.
+Seed 50 · фолд 1 · A0–A3 готовы
+Seed 50 · фолд 2 · A0–A3 готовы
+Seed 50 · фолд 3 · A0–A3 готовы
+Seed 50 · фолд 4 · A0–A3 готовы
+Seed 50 · фолд 5 · A0–A3 готовы
+Seed 50 завершён · прошло 0.4 мин.
+Seed 51 · фолд 1 · A0–A3 готовы
+Seed 51 · фолд 2 · A0–A3 готовы
+Seed 51 · фолд 3 · A0–A3 готовы
+Seed 51 · фолд 4 · A0–A3 готовы
+Seed 51 · фолд 5 · A0–A3 готовы
+Seed 51 завершён · прошло 0.5 мин.
+Cell 17
+Временная граница 2026-10-12 22:25:57+00:00. Обучение 247, проверка 50, слабых меток 5614.
+Seed 42 · фолд 1 · A0–A3 готовы
+Cell 19
+
+Подробные метрики seed 42
+
+team_fixed45
+F1 (300 объявлений): 0.8485
+CatShareMAE (293 с исходной категорией): 0.0379
+Локальный балл Авито: 27.88 / 30
+Сделок найдено: 98
+Сделок пропущено: 18
+Ложных срабатываний: 17
+Фолд 1: F1=0.8511, n=59
+Фолд 2: F1=0.8696, n=59
+Фолд 3: F1=0.8000, n=61
+Фолд 4: F1=0.9302, n=60
+Фолд 5: F1=0.8000, n=61
+Без ответа опроса: F1=0.7934, n=185
+Истёк срок: F1=0.7925, n=106
+
+Доли сделок и отклонение прогноза по категориям (error_pp — п.п.):
+                       listings  actual_share  predicted_share  error_pp
+category
+Бытовая техника              30        0.4000           0.3667   -3.3333
+Детские товары               43        0.4884           0.4651   -2.3256
+Запчасти и аксессуары        34        0.2941           0.2353   -5.8824
+Мебель и интерьер            35        0.4571           0.4000   -5.7143
+Одежда и обувь               62        0.2742           0.2903    1.6129
+Спорт и отдых                26        0.2692           0.3462    7.6923
+Электроника                  63        0.4762           0.4762    0.0000
+
+team_e5_teacher
+F1 (300 объявлений): 0.8435
+CatShareMAE (293 с исходной категорией): 0.0435
+Локальный балл Авито: 27.09 / 30
+Сделок найдено: 97
+Сделок пропущено: 19
+Ложных срабатываний: 17
+Фолд 1: F1=0.8936, n=59
+Фолд 2: F1=0.8444, n=59
+Фолд 3: F1=0.8235, n=61
+Фолд 4: F1=0.9091, n=60
+Фолд 5: F1=0.7442, n=61
+Без ответа опроса: F1=0.7869, n=185
+Истёк срок: F1=0.8000, n=106
+
+Доли сделок и отклонение прогноза по категориям (error_pp — п.п.):
+                       listings  actual_share  predicted_share  error_pp
+category
+Бытовая техника              30        0.4000           0.3000  -10.0000
+Детские товары               43        0.4884           0.4884    0.0000
+Запчасти и аксессуары        34        0.2941           0.2941    0.0000
+Мебель и интерьер            35        0.4571           0.4000   -5.7143
+Одежда и обувь               62        0.2742           0.2742    0.0000
+Спорт и отдых                26        0.2692           0.3846   11.5385
+Электроника                  63        0.4762           0.4444   -3.1746
+
+team_e5_plain_teacher
+F1 (300 объявлений): 0.8485
+CatShareMAE (293 с исходной категорией): 0.0263
+Локальный балл Авито: 28.71 / 30
+Сделок найдено: 98
+Сделок пропущено: 18
+Ложных срабатываний: 17
+Фолд 1: F1=0.8696, n=59
+Фолд 2: F1=0.8696, n=59
+Фолд 3: F1=0.8235, n=61
+Фолд 4: F1=0.9091, n=60
+Фолд 5: F1=0.7727, n=61
+Без ответа опроса: F1=0.7869, n=185
+Истёк срок: F1=0.7547, n=106
+
+Доли сделок и отклонение прогноза по категориям (error_pp — п.п.):
+                       listings  actual_share  predicted_share  error_pp
+category
+Бытовая техника              30        0.4000           0.3667   -3.3333
+Детские товары               43        0.4884           0.4651   -2.3256
+Запчасти и аксессуары        34        0.2941           0.2941    0.0000
+Мебель и интерьер            35        0.4571           0.4000   -5.7143
+Одежда и обувь               62        0.2742           0.2903    1.6129
+Спорт и отдых                26        0.2692           0.3077    3.8462
+Электроника                  63        0.4762           0.4603   -1.5873
+
+team_rubert_teacher
+F1 (300 объявлений): 0.8348
+CatShareMAE (293 с исходной категорией): 0.0337
+Локальный балл Авито: 27.09 / 30
+Сделок найдено: 96
+Сделок пропущено: 20
+Ложных срабатываний: 18
+Фолд 1: F1=0.8511, n=59
+Фолд 2: F1=0.8182, n=59
+Фолд 3: F1=0.8000, n=61
+Фолд 4: F1=0.9091, n=60
+Фолд 5: F1=0.8000, n=61
+Без ответа опроса: F1=0.7769, n=185
+Истёк срок: F1=0.7778, n=106
+
+Доли сделок и отклонение прогноза по категориям (error_pp — п.п.):
+                       listings  actual_share  predicted_share  error_pp
+category
+Бытовая техника              30        0.4000           0.3667   -3.3333
+Детские товары               43        0.4884           0.4651   -2.3256
+Запчасти и аксессуары        34        0.2941           0.2647   -2.9412
+Мебель и интерьер            35        0.4571           0.4000   -5.7143
+Одежда и обувь               62        0.2742           0.2742    0.0000
+Спорт и отдых                26        0.2692           0.3462    7.6923
+Электроника                  63        0.4762           0.4603   -1.5873
+
+Средние метрики по десяти seed
+                            f1  cat_share_mae  avito_score    tp    fn    fp  f1_no_answer  n_no_answer  f1_expired
+variant
+team_e5_plain_teacher  0.84031        0.03693     27.16372  95.5  20.5  15.8       0.76941        185.0     0.75637
+team_fixed45           0.83838        0.04168     26.74996  95.5  20.5  16.3       0.77076        185.0     0.76890
+team_e5_teacher        0.83741        0.04245     26.63978  95.8  20.2  17.0       0.77330        185.0     0.77179
+team_rubert_teacher    0.82770        0.03717     26.27542  93.9  22.1  17.0       0.76008        185.0     0.76096
+
+Парное сравнение по seed
+variant  team_e5_plain_teacher  team_e5_teacher  team_fixed45  team_rubert_teacher  delta_vs_base  delta_a2_vs_a0  delta_a2_vs_a1  delta_a3_vs_a0  delta_a3_vs_a1  delta_a3_vs_a2
+seed
+42                    28.71353         27.08771      27.88279             27.08934       -0.79508         0.83074         1.62581        -0.79345         0.00163        -1.62418
+43                    28.36216         27.15995      27.96145             27.34709       -0.80150         0.40071         1.20221        -0.61436         0.18713        -1.01508
+44                    24.78003         24.96161      25.27846             24.41365       -0.31685        -0.49843        -0.18158        -0.86481        -0.54796        -0.36638
+45                    28.49722         27.95979      27.88279             27.20129        0.07700         0.61442         0.53742        -0.68151        -0.75851        -1.29593
+46                    25.85782         27.77223      26.60514             27.30859        1.16709        -0.74732        -1.91441         0.70345        -0.46364         1.45077
+47                    25.65203         24.22074      24.92560             22.87587       -0.70486         0.72644         1.43129        -2.04972        -1.34487        -2.77616
+48                    25.09731         24.79144      25.63556             25.72505       -0.84412        -0.53824         0.30588         0.08950         0.93362         0.62774
+49                    27.27557         26.47909      25.58352             25.96371        0.89556         1.69204         0.79648         0.38019        -0.51538        -1.31186
+50                    28.98510         28.84416      28.34675             27.52435        0.49741         0.63834         0.14094        -0.82241        -1.31981        -1.46075
+51                    28.41640         27.12112      27.39759             27.30525       -0.27647         1.01881         1.29529        -0.09234         0.18413        -1.11116
+
+Разброс балла и парные диапазоны
+           comparison      metric     mean  seed_min  seed_max  seed_sd  seller_bootstrap_low  seller_bootstrap_high  bootstrap_resamples
+         team_fixed45 avito_score 26.74996  24.92560  28.34675  1.29617              20.14778               28.26512                 5000
+      team_e5_teacher avito_score 26.63978  24.22074  28.84416  1.51648              19.90793               28.04248                 5000
+team_e5_plain_teacher avito_score 27.16372  24.78003  28.98510  1.64850              20.67527               28.18734                 5000
+  team_rubert_teacher avito_score 26.27542  22.87587  27.52435  1.55560              19.56877               27.99608                 5000
+                A3-A0 avito_score -0.47455  -2.04972   0.70345  0.78181              -2.32640                0.74003                 5000
+                A3-A1 avito_score -0.36437  -1.34487   0.93362  0.70865              -1.85038                0.94368                 5000
+                A3-A2 avito_score -0.88830  -2.77616   1.45077  1.19660              -2.26047                0.44177                 5000
+
+Временная проверка
+ seed               variant      f1  cat_share_mae  avito_score  tp  fn  fp  f1_no_answer  n_no_answer  f1_expired
+   42 team_e5_plain_teacher 0.64286        0.16638      3.42857   9   3   7       0.66667           46     0.69565
+   42       team_e5_teacher 0.68966        0.14257      7.70286  10   2   7       0.72000           46     0.75000
+   42          team_fixed45 0.57143        0.17092      0.00000   8   4   8       0.58333           46     0.60870
+   42   team_rubert_teacher 0.64286        0.12670      5.09281   9   3   7       0.66667           46     0.69565
+
+Сверка A0–A2 с архивом
+protocol               variant  rows  decision_mismatches  max_probability_delta
+ grouped          team_fixed45  3000                    0                    0.0
+ grouped       team_e5_teacher  3000                    0                    0.0
+ grouped team_e5_plain_teacher  3000                    0                    0.0
+temporal          team_fixed45    50                    0                    0.0
+temporal       team_e5_teacher    50                    0                    0.0
+temporal team_e5_plain_teacher    50                    0                    0.0
+
+Текстовые коэффициенты учителя, включая временную проверку
+                                                                       min     mean      max
+variant               feature
+team_e5_plain_teacher semantic__e5_arrival                         0.08442  0.45839  0.65337
+                      semantic__e5_arrival_then_handover           0.00000  0.00000  0.00000
+                      semantic__e5_cancel                         -0.27385 -0.10720 -0.00235
+                      semantic__e5_handover                        0.00000  0.00000  0.00000
+                      semantic__e5_intent                          0.00000  0.00000  0.00000
+                      semantic__e5_intent_then_cancel             -0.16851 -0.06555 -0.02718
+                      semantic__e5_sold_elsewhere                 -0.34436 -0.31325 -0.22155
+team_e5_teacher       semantic__e5_contrast_arrival                0.13310  0.15106  0.16729
+                      semantic__e5_contrast_arrival_then_handover  0.06488  0.07887  0.09708
+                      semantic__e5_contrast_cancel                -0.14539 -0.00285  0.00000
+                      semantic__e5_contrast_handover               0.15554  0.17640  0.18264
+                      semantic__e5_contrast_intent                 0.00000  0.08763  0.14692
+                      semantic__e5_contrast_intent_then_cancel    -0.23256 -0.16163 -0.12763
+                      semantic__e5_contrast_sold_elsewhere        -0.31374 -0.28326 -0.22142
+team_rubert_teacher   semantic__rubert_arrival                     2.79208  2.91455  3.04217
+                      semantic__rubert_arrival_then_handover       0.00000  0.00000  0.00000
+                      semantic__rubert_cancel                     -2.06068 -1.77745 -1.61921
+                      semantic__rubert_handover                   -1.48826 -1.35326 -1.19208
+                      semantic__rubert_intent                      0.25740  0.54657  0.71099
+                      semantic__rubert_intent_then_cancel          0.00000  0.00000  0.00000
+                      semantic__rubert_sold_elsewhere             -0.34987 -0.33343 -0.32118
+Результаты сохранены в work/a3_local/results. Время 0.5 мин.

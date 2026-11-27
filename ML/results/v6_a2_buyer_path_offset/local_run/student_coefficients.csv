@@ -1,0 +1,1527 @@
+seed,fold,protocol,feature,coefficient
+42,1,grouped,categories__close_type_заблокировано,0.0
+42,1,grouped,categories__close_type_истёк срок,0.0
+42,1,grouped,categories__close_type_снято продавцом,0.27652351589291396
+42,1,grouped,categories__answer_Другая причина,0.0
+42,1,grouped,categories__answer_Нет данных,0.0
+42,1,grouped,categories__answer_Передумал продавать,-1.0938630365410327
+42,1,grouped,categories__answer_Продал в другом месте,0.0
+42,1,grouped,categories__answer_Продал на Авито,1.5720646497811464
+42,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+42,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+42,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.8324204602754484
+42,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0939993745954245
+42,1,grouped,categories__chat_depth_state_0001,0.0
+42,1,grouped,categories__chat_depth_state_0010,-0.640408631129955
+42,1,grouped,categories__chat_depth_state_0100,0.0
+42,1,grouped,categories__chat_depth_state_1000,0.610005795945923
+42,1,grouped,counts__chats_total,-0.9272380914846627
+42,1,grouped,counts__messages_total,-0.08874986454712634
+42,1,grouped,other__buyer_purchase_intent,0.38668717899794847
+42,1,grouped,other__buyer_arrival,0.0
+42,1,grouped,other__intent_then_cancel,0.0
+42,1,grouped,other__arrival_then_positive_thanks,0.0
+42,1,grouped,other__closing_hour_sin,0.19580924594149937
+42,1,grouped,other__closing_hour_cos,0.0
+42,1,grouped,other__sold_then_available,2.333192528390123
+42,1,grouped,other__phone_open_rate,0.38383461471510766
+42,1,grouped,other__median_first_seller_reply_log_min,0.0
+42,1,grouped,other__tail_unanswered_question_share,0.8465158643469538
+42,1,grouped,other__weak_without,2.3221089051572763
+42,1,grouped,other__weak_with,3.4243376446746865
+42,2,grouped,categories__close_type_заблокировано,0.0
+42,2,grouped,categories__close_type_истёк срок,0.0
+42,2,grouped,categories__close_type_снято продавцом,0.0
+42,2,grouped,categories__answer_Другая причина,0.0
+42,2,grouped,categories__answer_Нет данных,0.12332387111786587
+42,2,grouped,categories__answer_Передумал продавать,-2.291825277794702
+42,2,grouped,categories__answer_Продал в другом месте,0.0
+42,2,grouped,categories__answer_Продал на Авито,1.6905102663591536
+42,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+42,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+42,2,grouped,categories__seller_type_close_type_private | истёк срок,-3.0380975013508977
+42,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+42,2,grouped,categories__chat_depth_state_0001,0.0
+42,2,grouped,categories__chat_depth_state_0010,-0.023456078199842724
+42,2,grouped,categories__chat_depth_state_0100,0.0
+42,2,grouped,categories__chat_depth_state_1000,0.8099284048340458
+42,2,grouped,counts__chats_total,-0.6096578362342201
+42,2,grouped,counts__messages_total,-0.06840326680624333
+42,2,grouped,other__buyer_purchase_intent,0.0
+42,2,grouped,other__buyer_arrival,0.0
+42,2,grouped,other__intent_then_cancel,0.0
+42,2,grouped,other__arrival_then_positive_thanks,0.0
+42,2,grouped,other__closing_hour_sin,0.35238315020950917
+42,2,grouped,other__closing_hour_cos,0.0
+42,2,grouped,other__sold_then_available,2.7854609240745916
+42,2,grouped,other__phone_open_rate,0.3731792129539313
+42,2,grouped,other__median_first_seller_reply_log_min,0.012331708928234713
+42,2,grouped,other__tail_unanswered_question_share,0.4341907216507964
+42,2,grouped,other__weak_without,1.981021607839147
+42,2,grouped,other__weak_with,3.0615676115344392
+42,3,grouped,categories__close_type_заблокировано,0.0
+42,3,grouped,categories__close_type_истёк срок,0.0
+42,3,grouped,categories__close_type_снято продавцом,0.3833218841937592
+42,3,grouped,categories__answer_Другая причина,0.0
+42,3,grouped,categories__answer_Нет данных,0.0
+42,3,grouped,categories__answer_Передумал продавать,-2.731403364803315
+42,3,grouped,categories__answer_Продал в другом месте,0.0
+42,3,grouped,categories__answer_Продал на Авито,1.1774652586976067
+42,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+42,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+42,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.641304178455668
+42,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.5459491405718868
+42,3,grouped,categories__chat_depth_state_0001,0.0
+42,3,grouped,categories__chat_depth_state_0010,0.0
+42,3,grouped,categories__chat_depth_state_0100,0.0
+42,3,grouped,categories__chat_depth_state_1000,0.5342385518704444
+42,3,grouped,counts__chats_total,-0.1940374328568512
+42,3,grouped,counts__messages_total,-0.6591097772163994
+42,3,grouped,other__buyer_purchase_intent,0.007637285268173641
+42,3,grouped,other__buyer_arrival,0.17938437245438388
+42,3,grouped,other__intent_then_cancel,0.0
+42,3,grouped,other__arrival_then_positive_thanks,0.0
+42,3,grouped,other__closing_hour_sin,0.3774871087878866
+42,3,grouped,other__closing_hour_cos,0.0
+42,3,grouped,other__sold_then_available,2.0719157994745037
+42,3,grouped,other__phone_open_rate,0.20855160927695618
+42,3,grouped,other__median_first_seller_reply_log_min,-0.005345632718456268
+42,3,grouped,other__tail_unanswered_question_share,0.0
+42,3,grouped,other__weak_without,2.264681769348065
+42,3,grouped,other__weak_with,3.2321583442982815
+42,4,grouped,categories__close_type_заблокировано,0.0
+42,4,grouped,categories__close_type_истёк срок,0.0
+42,4,grouped,categories__close_type_снято продавцом,0.011486772456236246
+42,4,grouped,categories__answer_Другая причина,0.0
+42,4,grouped,categories__answer_Нет данных,0.0
+42,4,grouped,categories__answer_Передумал продавать,-2.315819030011047
+42,4,grouped,categories__answer_Продал в другом месте,0.0
+42,4,grouped,categories__answer_Продал на Авито,1.3237432168510646
+42,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+42,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+42,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.7456052618851365
+42,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.028459981719896874
+42,4,grouped,categories__chat_depth_state_0001,0.0
+42,4,grouped,categories__chat_depth_state_0010,0.0
+42,4,grouped,categories__chat_depth_state_0100,0.0
+42,4,grouped,categories__chat_depth_state_1000,0.30059869016721835
+42,4,grouped,counts__chats_total,-0.2963075428572286
+42,4,grouped,counts__messages_total,-0.6379769030173678
+42,4,grouped,other__buyer_purchase_intent,0.12630661877069083
+42,4,grouped,other__buyer_arrival,0.0
+42,4,grouped,other__intent_then_cancel,0.0
+42,4,grouped,other__arrival_then_positive_thanks,0.0
+42,4,grouped,other__closing_hour_sin,0.10367142957460948
+42,4,grouped,other__closing_hour_cos,0.05282268904784909
+42,4,grouped,other__sold_then_available,2.4083391865378694
+42,4,grouped,other__phone_open_rate,0.2959421266435512
+42,4,grouped,other__median_first_seller_reply_log_min,0.0
+42,4,grouped,other__tail_unanswered_question_share,0.7467139114778683
+42,4,grouped,other__weak_without,1.9648451755664282
+42,4,grouped,other__weak_with,3.141130217103599
+42,5,grouped,categories__close_type_заблокировано,0.0
+42,5,grouped,categories__close_type_истёк срок,0.0
+42,5,grouped,categories__close_type_снято продавцом,0.07499327300475793
+42,5,grouped,categories__answer_Другая причина,0.0
+42,5,grouped,categories__answer_Нет данных,0.0
+42,5,grouped,categories__answer_Передумал продавать,-2.2713252678569007
+42,5,grouped,categories__answer_Продал в другом месте,-0.42981066632645354
+42,5,grouped,categories__answer_Продал на Авито,1.638243031260959
+42,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+42,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+42,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.963677005560703
+42,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.42406225582685253
+42,5,grouped,categories__chat_depth_state_0001,0.0
+42,5,grouped,categories__chat_depth_state_0010,0.0
+42,5,grouped,categories__chat_depth_state_0100,0.0
+42,5,grouped,categories__chat_depth_state_1000,0.0
+42,5,grouped,counts__chats_total,-0.3207781875535318
+42,5,grouped,counts__messages_total,-0.27646140235776806
+42,5,grouped,other__buyer_purchase_intent,0.4767461721916685
+42,5,grouped,other__buyer_arrival,0.0
+42,5,grouped,other__intent_then_cancel,0.0
+42,5,grouped,other__arrival_then_positive_thanks,0.0
+42,5,grouped,other__closing_hour_sin,0.26271710247494817
+42,5,grouped,other__closing_hour_cos,0.02324521703965953
+42,5,grouped,other__sold_then_available,2.781973496768259
+42,5,grouped,other__phone_open_rate,0.3255155709215455
+42,5,grouped,other__median_first_seller_reply_log_min,-0.0386093588467249
+42,5,grouped,other__tail_unanswered_question_share,0.0
+42,5,grouped,other__weak_without,1.679587625993672
+42,5,grouped,other__weak_with,2.9201193891579593
+43,1,grouped,categories__close_type_заблокировано,0.0
+43,1,grouped,categories__close_type_истёк срок,-0.10361604797837008
+43,1,grouped,categories__close_type_снято продавцом,0.20489544479944552
+43,1,grouped,categories__answer_Другая причина,0.0
+43,1,grouped,categories__answer_Нет данных,0.0
+43,1,grouped,categories__answer_Передумал продавать,-2.8292540456744195
+43,1,grouped,categories__answer_Продал в другом месте,-0.13067887402510525
+43,1,grouped,categories__answer_Продал на Авито,1.181191968945981
+43,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+43,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+43,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.981140087784591
+43,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.12617897864881786
+43,1,grouped,categories__chat_depth_state_0001,0.0
+43,1,grouped,categories__chat_depth_state_0010,-0.4006459637076829
+43,1,grouped,categories__chat_depth_state_0100,0.0
+43,1,grouped,categories__chat_depth_state_1000,0.47292451066384406
+43,1,grouped,counts__chats_total,-0.6496753436855704
+43,1,grouped,counts__messages_total,-0.04742444465138635
+43,1,grouped,other__buyer_purchase_intent,0.49222347657966836
+43,1,grouped,other__buyer_arrival,0.7168978265698598
+43,1,grouped,other__intent_then_cancel,0.0
+43,1,grouped,other__arrival_then_positive_thanks,0.0
+43,1,grouped,other__closing_hour_sin,0.4442256623550449
+43,1,grouped,other__closing_hour_cos,0.0
+43,1,grouped,other__sold_then_available,2.7365183037005667
+43,1,grouped,other__phone_open_rate,0.611301139639352
+43,1,grouped,other__median_first_seller_reply_log_min,0.0
+43,1,grouped,other__tail_unanswered_question_share,0.7033074062452939
+43,1,grouped,other__weak_without,2.0798711203902283
+43,1,grouped,other__weak_with,2.9565157579939667
+43,2,grouped,categories__close_type_заблокировано,0.0
+43,2,grouped,categories__close_type_истёк срок,0.0
+43,2,grouped,categories__close_type_снято продавцом,0.06924652588952102
+43,2,grouped,categories__answer_Другая причина,0.0
+43,2,grouped,categories__answer_Нет данных,0.0
+43,2,grouped,categories__answer_Передумал продавать,-2.041536973425547
+43,2,grouped,categories__answer_Продал в другом месте,0.0
+43,2,grouped,categories__answer_Продал на Авито,1.6404695230159332
+43,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+43,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+43,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.836759372933553
+43,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.20619460661931877
+43,2,grouped,categories__chat_depth_state_0001,0.0
+43,2,grouped,categories__chat_depth_state_0010,-0.019972085733882455
+43,2,grouped,categories__chat_depth_state_0100,0.0
+43,2,grouped,categories__chat_depth_state_1000,0.686742873759387
+43,2,grouped,counts__chats_total,-0.6580688710405971
+43,2,grouped,counts__messages_total,0.0
+43,2,grouped,other__buyer_purchase_intent,0.0
+43,2,grouped,other__buyer_arrival,0.0
+43,2,grouped,other__intent_then_cancel,0.0
+43,2,grouped,other__arrival_then_positive_thanks,0.0
+43,2,grouped,other__closing_hour_sin,0.4609891902756347
+43,2,grouped,other__closing_hour_cos,0.0
+43,2,grouped,other__sold_then_available,2.3037832813499555
+43,2,grouped,other__phone_open_rate,0.23151694389282695
+43,2,grouped,other__median_first_seller_reply_log_min,-0.01926714135207917
+43,2,grouped,other__tail_unanswered_question_share,0.5927790882374824
+43,2,grouped,other__weak_without,2.080863196334012
+43,2,grouped,other__weak_with,2.707766797192529
+43,3,grouped,categories__close_type_заблокировано,0.0
+43,3,grouped,categories__close_type_истёк срок,0.0
+43,3,grouped,categories__close_type_снято продавцом,0.040695750817772276
+43,3,grouped,categories__answer_Другая причина,0.0
+43,3,grouped,categories__answer_Нет данных,0.0
+43,3,grouped,categories__answer_Передумал продавать,-0.740785775127396
+43,3,grouped,categories__answer_Продал в другом месте,-0.5874112309260948
+43,3,grouped,categories__answer_Продал на Авито,1.1106892562965085
+43,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+43,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+43,3,grouped,categories__seller_type_close_type_private | истёк срок,-3.068145631485682
+43,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.47409405205299526
+43,3,grouped,categories__chat_depth_state_0001,0.0
+43,3,grouped,categories__chat_depth_state_0010,-0.3452525269766638
+43,3,grouped,categories__chat_depth_state_0100,0.0
+43,3,grouped,categories__chat_depth_state_1000,0.124317931444566
+43,3,grouped,counts__chats_total,-0.3477037684744501
+43,3,grouped,counts__messages_total,-0.6458126821455749
+43,3,grouped,other__buyer_purchase_intent,0.3272251107364886
+43,3,grouped,other__buyer_arrival,0.0
+43,3,grouped,other__intent_then_cancel,0.0
+43,3,grouped,other__arrival_then_positive_thanks,0.0
+43,3,grouped,other__closing_hour_sin,0.0
+43,3,grouped,other__closing_hour_cos,0.0
+43,3,grouped,other__sold_then_available,2.4394032499028766
+43,3,grouped,other__phone_open_rate,0.3487732578392367
+43,3,grouped,other__median_first_seller_reply_log_min,0.0
+43,3,grouped,other__tail_unanswered_question_share,0.0
+43,3,grouped,other__weak_without,2.083697504445295
+43,3,grouped,other__weak_with,3.750230280146251
+43,4,grouped,categories__close_type_заблокировано,0.0
+43,4,grouped,categories__close_type_истёк срок,0.0
+43,4,grouped,categories__close_type_снято продавцом,0.3311510297033724
+43,4,grouped,categories__answer_Другая причина,0.0
+43,4,grouped,categories__answer_Нет данных,0.0
+43,4,grouped,categories__answer_Передумал продавать,-2.5786212372617903
+43,4,grouped,categories__answer_Продал в другом месте,0.0
+43,4,grouped,categories__answer_Продал на Авито,1.5211806425579137
+43,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+43,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+43,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.7455860539054298
+43,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.25524028821616346
+43,4,grouped,categories__chat_depth_state_0001,0.0
+43,4,grouped,categories__chat_depth_state_0010,0.0
+43,4,grouped,categories__chat_depth_state_0100,-0.24447557143277573
+43,4,grouped,categories__chat_depth_state_1000,0.3360192001273321
+43,4,grouped,counts__chats_total,-0.15444311463818716
+43,4,grouped,counts__messages_total,-0.5650287335648877
+43,4,grouped,other__buyer_purchase_intent,0.04381103449761975
+43,4,grouped,other__buyer_arrival,0.0
+43,4,grouped,other__intent_then_cancel,0.0
+43,4,grouped,other__arrival_then_positive_thanks,0.0
+43,4,grouped,other__closing_hour_sin,0.2585531255360133
+43,4,grouped,other__closing_hour_cos,0.0
+43,4,grouped,other__sold_then_available,2.889833575450753
+43,4,grouped,other__phone_open_rate,0.272579239975636
+43,4,grouped,other__median_first_seller_reply_log_min,0.0
+43,4,grouped,other__tail_unanswered_question_share,0.327622120896398
+43,4,grouped,other__weak_without,1.964594667306068
+43,4,grouped,other__weak_with,3.019041458874747
+43,5,grouped,categories__close_type_заблокировано,0.0
+43,5,grouped,categories__close_type_истёк срок,0.0
+43,5,grouped,categories__close_type_снято продавцом,0.0028191663784335685
+43,5,grouped,categories__answer_Другая причина,0.0
+43,5,grouped,categories__answer_Нет данных,0.0
+43,5,grouped,categories__answer_Передумал продавать,-2.2860787728353404
+43,5,grouped,categories__answer_Продал в другом месте,-0.001647448768459729
+43,5,grouped,categories__answer_Продал на Авито,1.708485471817419
+43,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+43,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+43,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.6782620480909665
+43,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.01195873220004174
+43,5,grouped,categories__chat_depth_state_0001,0.0
+43,5,grouped,categories__chat_depth_state_0010,0.0
+43,5,grouped,categories__chat_depth_state_0100,0.0
+43,5,grouped,categories__chat_depth_state_1000,0.3415905496193255
+43,5,grouped,counts__chats_total,-0.40583011290070875
+43,5,grouped,counts__messages_total,-0.4999713013200884
+43,5,grouped,other__buyer_purchase_intent,0.2648927595324429
+43,5,grouped,other__buyer_arrival,0.0
+43,5,grouped,other__intent_then_cancel,0.0
+43,5,grouped,other__arrival_then_positive_thanks,0.0
+43,5,grouped,other__closing_hour_sin,0.23708774095520413
+43,5,grouped,other__closing_hour_cos,0.0
+43,5,grouped,other__sold_then_available,2.519103182854079
+43,5,grouped,other__phone_open_rate,0.14359311418920956
+43,5,grouped,other__median_first_seller_reply_log_min,0.028414835122992286
+43,5,grouped,other__tail_unanswered_question_share,0.23609738905451788
+43,5,grouped,other__weak_without,1.8443817404220797
+43,5,grouped,other__weak_with,3.213510144872718
+44,1,grouped,categories__close_type_заблокировано,0.0
+44,1,grouped,categories__close_type_истёк срок,0.0
+44,1,grouped,categories__close_type_снято продавцом,0.0
+44,1,grouped,categories__answer_Другая причина,0.0
+44,1,grouped,categories__answer_Нет данных,0.0
+44,1,grouped,categories__answer_Передумал продавать,-1.0490590369519133
+44,1,grouped,categories__answer_Продал в другом месте,0.0
+44,1,grouped,categories__answer_Продал на Авито,1.844306040652634
+44,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+44,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+44,1,grouped,categories__seller_type_close_type_private | истёк срок,-3.495316911558639
+44,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+44,1,grouped,categories__chat_depth_state_0001,0.0
+44,1,grouped,categories__chat_depth_state_0010,0.0
+44,1,grouped,categories__chat_depth_state_0100,0.0
+44,1,grouped,categories__chat_depth_state_1000,0.8784786336630326
+44,1,grouped,counts__chats_total,-0.33911937377546797
+44,1,grouped,counts__messages_total,-0.7462037588787716
+44,1,grouped,other__buyer_purchase_intent,0.0
+44,1,grouped,other__buyer_arrival,0.0
+44,1,grouped,other__intent_then_cancel,0.0
+44,1,grouped,other__arrival_then_positive_thanks,0.0
+44,1,grouped,other__closing_hour_sin,0.35840468742282516
+44,1,grouped,other__closing_hour_cos,0.08364663590104211
+44,1,grouped,other__sold_then_available,2.293623403070884
+44,1,grouped,other__phone_open_rate,0.31700407417909865
+44,1,grouped,other__median_first_seller_reply_log_min,0.10866530810609953
+44,1,grouped,other__tail_unanswered_question_share,0.2719567817113238
+44,1,grouped,other__weak_without,2.6153441044008408
+44,1,grouped,other__weak_with,3.8530962739843697
+44,2,grouped,categories__close_type_заблокировано,0.0
+44,2,grouped,categories__close_type_истёк срок,0.0
+44,2,grouped,categories__close_type_снято продавцом,0.0
+44,2,grouped,categories__answer_Другая причина,0.0
+44,2,grouped,categories__answer_Нет данных,0.0
+44,2,grouped,categories__answer_Передумал продавать,-1.9604726956881386
+44,2,grouped,categories__answer_Продал в другом месте,-0.04585380351485685
+44,2,grouped,categories__answer_Продал на Авито,1.5657025603800034
+44,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+44,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+44,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.5617701707027645
+44,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+44,2,grouped,categories__chat_depth_state_0001,0.0
+44,2,grouped,categories__chat_depth_state_0010,0.0
+44,2,grouped,categories__chat_depth_state_0100,0.0
+44,2,grouped,categories__chat_depth_state_1000,0.4677712753246491
+44,2,grouped,counts__chats_total,-0.3194798575859768
+44,2,grouped,counts__messages_total,-0.4091027677651563
+44,2,grouped,other__buyer_purchase_intent,0.3815411639341452
+44,2,grouped,other__buyer_arrival,0.6405333059923901
+44,2,grouped,other__intent_then_cancel,0.0
+44,2,grouped,other__arrival_then_positive_thanks,0.0
+44,2,grouped,other__closing_hour_sin,0.49784843120671846
+44,2,grouped,other__closing_hour_cos,0.0
+44,2,grouped,other__sold_then_available,2.6422674979881973
+44,2,grouped,other__phone_open_rate,0.22664014399307758
+44,2,grouped,other__median_first_seller_reply_log_min,-0.0033433750684926144
+44,2,grouped,other__tail_unanswered_question_share,0.7029179585464281
+44,2,grouped,other__weak_without,1.8010299700004182
+44,2,grouped,other__weak_with,2.7536970859932604
+44,3,grouped,categories__close_type_заблокировано,0.0
+44,3,grouped,categories__close_type_истёк срок,-0.03596110365645623
+44,3,grouped,categories__close_type_снято продавцом,0.06890449664292904
+44,3,grouped,categories__answer_Другая причина,0.0
+44,3,grouped,categories__answer_Нет данных,0.0
+44,3,grouped,categories__answer_Передумал продавать,-2.4722390823339073
+44,3,grouped,categories__answer_Продал в другом месте,0.0
+44,3,grouped,categories__answer_Продал на Авито,0.9520534434962926
+44,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+44,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+44,3,grouped,categories__seller_type_close_type_private | истёк срок,-3.0095929344834595
+44,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.16440563087545904
+44,3,grouped,categories__chat_depth_state_0001,0.0
+44,3,grouped,categories__chat_depth_state_0010,-0.05710202303723003
+44,3,grouped,categories__chat_depth_state_0100,0.0
+44,3,grouped,categories__chat_depth_state_1000,0.1819422718778008
+44,3,grouped,counts__chats_total,-0.4458230837370744
+44,3,grouped,counts__messages_total,-0.45340111911310077
+44,3,grouped,other__buyer_purchase_intent,0.09513345474289284
+44,3,grouped,other__buyer_arrival,0.0
+44,3,grouped,other__intent_then_cancel,0.0
+44,3,grouped,other__arrival_then_positive_thanks,0.0
+44,3,grouped,other__closing_hour_sin,0.08052367843135033
+44,3,grouped,other__closing_hour_cos,0.15257970079358113
+44,3,grouped,other__sold_then_available,2.9264081960602066
+44,3,grouped,other__phone_open_rate,0.407095143140597
+44,3,grouped,other__median_first_seller_reply_log_min,0.0
+44,3,grouped,other__tail_unanswered_question_share,0.47253391456666505
+44,3,grouped,other__weak_without,1.9664242824777092
+44,3,grouped,other__weak_with,3.308718184015194
+44,4,grouped,categories__close_type_заблокировано,0.0
+44,4,grouped,categories__close_type_истёк срок,-0.007723955030471986
+44,4,grouped,categories__close_type_снято продавцом,0.17671931767614235
+44,4,grouped,categories__answer_Другая причина,0.0
+44,4,grouped,categories__answer_Нет данных,0.0
+44,4,grouped,categories__answer_Передумал продавать,-2.677509320084746
+44,4,grouped,categories__answer_Продал в другом месте,-0.29065784625829927
+44,4,grouped,categories__answer_Продал на Авито,1.8958577874702953
+44,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+44,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+44,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.777141412775098
+44,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.36134060739960805
+44,4,grouped,categories__chat_depth_state_0001,0.0
+44,4,grouped,categories__chat_depth_state_0010,-0.45022898672227674
+44,4,grouped,categories__chat_depth_state_0100,0.0
+44,4,grouped,categories__chat_depth_state_1000,0.20533491893443154
+44,4,grouped,counts__chats_total,-0.6810786399051887
+44,4,grouped,counts__messages_total,0.0
+44,4,grouped,other__buyer_purchase_intent,0.3562938043856583
+44,4,grouped,other__buyer_arrival,0.0
+44,4,grouped,other__intent_then_cancel,0.0
+44,4,grouped,other__arrival_then_positive_thanks,0.0
+44,4,grouped,other__closing_hour_sin,0.19691393403302335
+44,4,grouped,other__closing_hour_cos,0.0
+44,4,grouped,other__sold_then_available,1.6235335939279938
+44,4,grouped,other__phone_open_rate,0.299569413232407
+44,4,grouped,other__median_first_seller_reply_log_min,0.0
+44,4,grouped,other__tail_unanswered_question_share,0.0
+44,4,grouped,other__weak_without,1.8354314606975726
+44,4,grouped,other__weak_with,3.0486914987186338
+44,5,grouped,categories__close_type_заблокировано,0.0
+44,5,grouped,categories__close_type_истёк срок,0.0
+44,5,grouped,categories__close_type_снято продавцом,0.35775399195623464
+44,5,grouped,categories__answer_Другая причина,0.0
+44,5,grouped,categories__answer_Нет данных,0.0
+44,5,grouped,categories__answer_Передумал продавать,-2.4852371055144182
+44,5,grouped,categories__answer_Продал в другом месте,0.0
+44,5,grouped,categories__answer_Продал на Авито,1.07388265190182
+44,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+44,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+44,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.594872596967601
+44,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.42549912775214754
+44,5,grouped,categories__chat_depth_state_0001,0.0
+44,5,grouped,categories__chat_depth_state_0010,-0.050507753437550436
+44,5,grouped,categories__chat_depth_state_0100,0.0
+44,5,grouped,categories__chat_depth_state_1000,0.25983625667246874
+44,5,grouped,counts__chats_total,-0.43673228759479055
+44,5,grouped,counts__messages_total,-0.36698694233408846
+44,5,grouped,other__buyer_purchase_intent,0.26774085437675305
+44,5,grouped,other__buyer_arrival,0.0
+44,5,grouped,other__intent_then_cancel,0.0
+44,5,grouped,other__arrival_then_positive_thanks,0.0
+44,5,grouped,other__closing_hour_sin,0.3139626822278993
+44,5,grouped,other__closing_hour_cos,-0.07224410102711615
+44,5,grouped,other__sold_then_available,2.870780917855861
+44,5,grouped,other__phone_open_rate,0.31849570441309794
+44,5,grouped,other__median_first_seller_reply_log_min,-0.08179399656449515
+44,5,grouped,other__tail_unanswered_question_share,0.7529711072734109
+44,5,grouped,other__weak_without,1.9867202655959093
+44,5,grouped,other__weak_with,2.834494316433308
+45,1,grouped,categories__close_type_заблокировано,0.0
+45,1,grouped,categories__close_type_истёк срок,0.0
+45,1,grouped,categories__close_type_снято продавцом,0.3770799880229395
+45,1,grouped,categories__answer_Другая причина,0.0
+45,1,grouped,categories__answer_Нет данных,0.0
+45,1,grouped,categories__answer_Передумал продавать,-2.4263894089236415
+45,1,grouped,categories__answer_Продал в другом месте,0.0
+45,1,grouped,categories__answer_Продал на Авито,1.783443890821576
+45,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+45,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+45,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.6688556971193127
+45,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.047731655341478545
+45,1,grouped,categories__chat_depth_state_0001,0.0
+45,1,grouped,categories__chat_depth_state_0010,-0.3791222148566205
+45,1,grouped,categories__chat_depth_state_0100,0.0
+45,1,grouped,categories__chat_depth_state_1000,0.584177081491076
+45,1,grouped,counts__chats_total,-0.9877283968536327
+45,1,grouped,counts__messages_total,-0.09782248614512964
+45,1,grouped,other__buyer_purchase_intent,0.0
+45,1,grouped,other__buyer_arrival,0.0
+45,1,grouped,other__intent_then_cancel,0.0
+45,1,grouped,other__arrival_then_positive_thanks,0.0
+45,1,grouped,other__closing_hour_sin,0.17418420854964226
+45,1,grouped,other__closing_hour_cos,0.0
+45,1,grouped,other__sold_then_available,1.9440971336660713
+45,1,grouped,other__phone_open_rate,0.2194801642004536
+45,1,grouped,other__median_first_seller_reply_log_min,0.0
+45,1,grouped,other__tail_unanswered_question_share,0.4268515917871118
+45,1,grouped,other__weak_without,2.1952288852768946
+45,1,grouped,other__weak_with,3.2049912633198163
+45,2,grouped,categories__close_type_заблокировано,0.0
+45,2,grouped,categories__close_type_истёк срок,0.0
+45,2,grouped,categories__close_type_снято продавцом,0.0
+45,2,grouped,categories__answer_Другая причина,0.0
+45,2,grouped,categories__answer_Нет данных,0.0
+45,2,grouped,categories__answer_Передумал продавать,-2.4716569656184904
+45,2,grouped,categories__answer_Продал в другом месте,-0.24410308641732595
+45,2,grouped,categories__answer_Продал на Авито,1.4458098994451967
+45,2,grouped,categories__seller_type_close_type_business | истёк срок,0.10149973835410225
+45,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+45,2,grouped,categories__seller_type_close_type_private | истёк срок,-3.24408995836066
+45,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.026212627913892762
+45,2,grouped,categories__chat_depth_state_0001,0.0
+45,2,grouped,categories__chat_depth_state_0010,-0.2261553221547333
+45,2,grouped,categories__chat_depth_state_0100,0.0
+45,2,grouped,categories__chat_depth_state_1000,0.3657134505532313
+45,2,grouped,counts__chats_total,-0.4341052335485414
+45,2,grouped,counts__messages_total,-0.6271410396980444
+45,2,grouped,other__buyer_purchase_intent,0.3958104956093839
+45,2,grouped,other__buyer_arrival,0.0
+45,2,grouped,other__intent_then_cancel,0.0
+45,2,grouped,other__arrival_then_positive_thanks,0.0
+45,2,grouped,other__closing_hour_sin,0.016668302925907368
+45,2,grouped,other__closing_hour_cos,-0.025694819629100044
+45,2,grouped,other__sold_then_available,2.783509006422478
+45,2,grouped,other__phone_open_rate,0.28263709140620097
+45,2,grouped,other__median_first_seller_reply_log_min,0.038444698057065234
+45,2,grouped,other__tail_unanswered_question_share,0.15998163700763113
+45,2,grouped,other__weak_without,2.2626975114200154
+45,2,grouped,other__weak_with,3.0981858633440926
+45,3,grouped,categories__close_type_истёк срок,0.0
+45,3,grouped,categories__close_type_снято продавцом,0.006914938089017552
+45,3,grouped,categories__answer_Другая причина,0.0
+45,3,grouped,categories__answer_Нет данных,0.0
+45,3,grouped,categories__answer_Передумал продавать,-2.1842884627198877
+45,3,grouped,categories__answer_Продал в другом месте,0.0
+45,3,grouped,categories__answer_Продал на Авито,1.4000548893058862
+45,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+45,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.941006894034005
+45,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.01259673397882788
+45,3,grouped,categories__chat_depth_state_0001,0.0
+45,3,grouped,categories__chat_depth_state_0010,-0.07390755656335249
+45,3,grouped,categories__chat_depth_state_0100,0.0
+45,3,grouped,categories__chat_depth_state_1000,0.6481379508557845
+45,3,grouped,counts__chats_total,-0.6938371204054506
+45,3,grouped,counts__messages_total,0.0
+45,3,grouped,other__buyer_purchase_intent,0.22306361117214957
+45,3,grouped,other__buyer_arrival,0.0
+45,3,grouped,other__intent_then_cancel,0.0
+45,3,grouped,other__arrival_then_positive_thanks,0.0
+45,3,grouped,other__closing_hour_sin,0.3787260563644579
+45,3,grouped,other__closing_hour_cos,0.11239522704109005
+45,3,grouped,other__sold_then_available,2.7456025802738604
+45,3,grouped,other__phone_open_rate,0.44904189589625826
+45,3,grouped,other__median_first_seller_reply_log_min,0.0
+45,3,grouped,other__tail_unanswered_question_share,0.5702690061791909
+45,3,grouped,other__weak_without,1.830437220256213
+45,3,grouped,other__weak_with,2.838307902515408
+45,4,grouped,categories__close_type_заблокировано,0.0
+45,4,grouped,categories__close_type_истёк срок,-0.009307855884306113
+45,4,grouped,categories__close_type_снято продавцом,0.34113585318711864
+45,4,grouped,categories__answer_Другая причина,0.0
+45,4,grouped,categories__answer_Нет данных,-0.08860301313336806
+45,4,grouped,categories__answer_Передумал продавать,-2.591748149257218
+45,4,grouped,categories__answer_Продал в другом месте,0.0
+45,4,grouped,categories__answer_Продал на Авито,0.7307950936946943
+45,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+45,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+45,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.609019080981547
+45,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.31994421103859405
+45,4,grouped,categories__chat_depth_state_0001,0.0
+45,4,grouped,categories__chat_depth_state_0010,-0.049414641979825154
+45,4,grouped,categories__chat_depth_state_0100,0.0
+45,4,grouped,categories__chat_depth_state_1000,0.4017125995233526
+45,4,grouped,counts__chats_total,-0.27413665705747814
+45,4,grouped,counts__messages_total,-0.47378766584442505
+45,4,grouped,other__buyer_purchase_intent,0.2629933547936796
+45,4,grouped,other__buyer_arrival,0.0
+45,4,grouped,other__intent_then_cancel,0.0
+45,4,grouped,other__arrival_then_positive_thanks,0.0
+45,4,grouped,other__closing_hour_sin,0.31824555741072164
+45,4,grouped,other__closing_hour_cos,0.021266966911121538
+45,4,grouped,other__sold_then_available,2.6041600789139823
+45,4,grouped,other__phone_open_rate,0.2274942130929082
+45,4,grouped,other__median_first_seller_reply_log_min,0.0
+45,4,grouped,other__tail_unanswered_question_share,0.1408218839612341
+45,4,grouped,other__weak_without,1.900276670426007
+45,4,grouped,other__weak_with,3.065004389381117
+45,5,grouped,categories__close_type_заблокировано,0.0
+45,5,grouped,categories__close_type_истёк срок,0.0
+45,5,grouped,categories__close_type_снято продавцом,0.3473905623272423
+45,5,grouped,categories__answer_Другая причина,0.0
+45,5,grouped,categories__answer_Нет данных,0.0
+45,5,grouped,categories__answer_Передумал продавать,-1.073129929189443
+45,5,grouped,categories__answer_Продал в другом месте,-0.4745112194719863
+45,5,grouped,categories__answer_Продал на Авито,1.8425874278054934
+45,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+45,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+45,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.7453603859635325
+45,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.2980215988612931
+45,5,grouped,categories__chat_depth_state_0001,0.0
+45,5,grouped,categories__chat_depth_state_0010,0.0
+45,5,grouped,categories__chat_depth_state_0100,0.0
+45,5,grouped,categories__chat_depth_state_1000,0.502103255053063
+45,5,grouped,counts__chats_total,-0.14586199429622265
+45,5,grouped,counts__messages_total,-0.4661037679425719
+45,5,grouped,other__buyer_purchase_intent,0.2254645423694855
+45,5,grouped,other__buyer_arrival,0.7019225523298386
+45,5,grouped,other__intent_then_cancel,0.0
+45,5,grouped,other__arrival_then_positive_thanks,0.0
+45,5,grouped,other__closing_hour_sin,0.4030582313565691
+45,5,grouped,other__closing_hour_cos,-0.028615150407219243
+45,5,grouped,other__sold_then_available,2.2597882903210524
+45,5,grouped,other__phone_open_rate,0.4301729027851866
+45,5,grouped,other__median_first_seller_reply_log_min,-0.043646959849271194
+45,5,grouped,other__tail_unanswered_question_share,0.2636719770023524
+45,5,grouped,other__weak_without,2.050080967858689
+45,5,grouped,other__weak_with,3.607390396481927
+46,1,grouped,categories__close_type_заблокировано,0.0
+46,1,grouped,categories__close_type_истёк срок,0.0
+46,1,grouped,categories__close_type_снято продавцом,0.22224325802069322
+46,1,grouped,categories__answer_Другая причина,0.0
+46,1,grouped,categories__answer_Нет данных,0.0
+46,1,grouped,categories__answer_Передумал продавать,-2.2340808993266057
+46,1,grouped,categories__answer_Продал в другом месте,0.0
+46,1,grouped,categories__answer_Продал на Авито,1.4082565810840841
+46,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+46,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+46,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.641442409883163
+46,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.32641693804093386
+46,1,grouped,categories__chat_depth_state_0001,0.0
+46,1,grouped,categories__chat_depth_state_0010,-0.04868492556392021
+46,1,grouped,categories__chat_depth_state_0100,0.0
+46,1,grouped,categories__chat_depth_state_1000,0.5073439721506195
+46,1,grouped,counts__chats_total,0.0
+46,1,grouped,counts__messages_total,-0.9591736922622449
+46,1,grouped,other__buyer_purchase_intent,0.0
+46,1,grouped,other__buyer_arrival,0.0
+46,1,grouped,other__intent_then_cancel,0.0
+46,1,grouped,other__arrival_then_positive_thanks,0.0
+46,1,grouped,other__closing_hour_sin,0.22598425448720277
+46,1,grouped,other__closing_hour_cos,0.0
+46,1,grouped,other__sold_then_available,2.4489907135725555
+46,1,grouped,other__phone_open_rate,0.3096901883219998
+46,1,grouped,other__median_first_seller_reply_log_min,-0.02109081784172081
+46,1,grouped,other__tail_unanswered_question_share,0.02007033590787825
+46,1,grouped,other__weak_without,2.30952985596275
+46,1,grouped,other__weak_with,3.2537669082422673
+46,2,grouped,categories__close_type_заблокировано,0.0
+46,2,grouped,categories__close_type_истёк срок,0.0
+46,2,grouped,categories__close_type_снято продавцом,0.002759214683217111
+46,2,grouped,categories__answer_Другая причина,0.0
+46,2,grouped,categories__answer_Нет данных,0.0
+46,2,grouped,categories__answer_Передумал продавать,-2.567627495051143
+46,2,grouped,categories__answer_Продал в другом месте,-0.2590160668293182
+46,2,grouped,categories__answer_Продал на Авито,1.3995766791306938
+46,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+46,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+46,2,grouped,categories__seller_type_close_type_private | истёк срок,-3.1885648295383007
+46,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.026717585122524423
+46,2,grouped,categories__chat_depth_state_0001,0.0
+46,2,grouped,categories__chat_depth_state_0010,0.0
+46,2,grouped,categories__chat_depth_state_0100,0.0
+46,2,grouped,categories__chat_depth_state_1000,0.3362749796403936
+46,2,grouped,counts__chats_total,-0.27966913162192386
+46,2,grouped,counts__messages_total,-0.5971241884085462
+46,2,grouped,other__buyer_purchase_intent,0.12171493997586173
+46,2,grouped,other__buyer_arrival,0.0
+46,2,grouped,other__intent_then_cancel,0.0
+46,2,grouped,other__arrival_then_positive_thanks,0.0
+46,2,grouped,other__closing_hour_sin,0.0
+46,2,grouped,other__closing_hour_cos,0.0
+46,2,grouped,other__sold_then_available,2.7623361028457336
+46,2,grouped,other__phone_open_rate,0.04995829155442748
+46,2,grouped,other__median_first_seller_reply_log_min,0.06920843085432156
+46,2,grouped,other__tail_unanswered_question_share,0.0
+46,2,grouped,other__weak_without,2.0521013288836962
+46,2,grouped,other__weak_with,3.3378010937420988
+46,3,grouped,categories__close_type_заблокировано,0.0
+46,3,grouped,categories__close_type_истёк срок,0.0
+46,3,grouped,categories__close_type_снято продавцом,0.25993166079886443
+46,3,grouped,categories__answer_Другая причина,0.0
+46,3,grouped,categories__answer_Нет данных,0.0
+46,3,grouped,categories__answer_Передумал продавать,-2.5019719478594777
+46,3,grouped,categories__answer_Продал в другом месте,0.0
+46,3,grouped,categories__answer_Продал на Авито,1.1594180795459217
+46,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+46,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+46,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.765046488138794
+46,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.07032875125452268
+46,3,grouped,categories__chat_depth_state_0001,0.0
+46,3,grouped,categories__chat_depth_state_0010,-0.4573711888033126
+46,3,grouped,categories__chat_depth_state_0100,0.0
+46,3,grouped,categories__chat_depth_state_1000,0.69291938875885
+46,3,grouped,counts__chats_total,-0.8406058561857472
+46,3,grouped,counts__messages_total,0.0
+46,3,grouped,other__buyer_purchase_intent,0.7405468748276728
+46,3,grouped,other__buyer_arrival,0.0
+46,3,grouped,other__intent_then_cancel,0.0
+46,3,grouped,other__arrival_then_positive_thanks,0.0
+46,3,grouped,other__closing_hour_sin,0.11995904079222162
+46,3,grouped,other__closing_hour_cos,0.0
+46,3,grouped,other__sold_then_available,1.56206688773278
+46,3,grouped,other__phone_open_rate,0.38455205620751753
+46,3,grouped,other__median_first_seller_reply_log_min,0.0
+46,3,grouped,other__tail_unanswered_question_share,0.17611168428603582
+46,3,grouped,other__weak_without,1.997931523133193
+46,3,grouped,other__weak_with,2.895899036383778
+46,4,grouped,categories__close_type_заблокировано,0.0
+46,4,grouped,categories__close_type_истёк срок,0.0
+46,4,grouped,categories__close_type_снято продавцом,0.13730767978285302
+46,4,grouped,categories__answer_Другая причина,0.0
+46,4,grouped,categories__answer_Нет данных,0.0
+46,4,grouped,categories__answer_Передумал продавать,-0.02844473329771864
+46,4,grouped,categories__answer_Продал в другом месте,0.0
+46,4,grouped,categories__answer_Продал на Авито,2.0150308960621417
+46,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+46,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+46,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.923162979714336
+46,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.04911148559087586
+46,4,grouped,categories__chat_depth_state_0001,0.0
+46,4,grouped,categories__chat_depth_state_0010,-0.25864846794596125
+46,4,grouped,categories__chat_depth_state_0100,0.0
+46,4,grouped,categories__chat_depth_state_1000,0.7895482418146829
+46,4,grouped,counts__chats_total,-0.586805034797838
+46,4,grouped,counts__messages_total,-0.22170549699020795
+46,4,grouped,other__buyer_purchase_intent,0.21963082710895404
+46,4,grouped,other__buyer_arrival,0.0
+46,4,grouped,other__intent_then_cancel,0.0
+46,4,grouped,other__arrival_then_positive_thanks,0.0
+46,4,grouped,other__closing_hour_sin,0.2838782743930487
+46,4,grouped,other__closing_hour_cos,0.0
+46,4,grouped,other__sold_then_available,1.826724198574179
+46,4,grouped,other__phone_open_rate,0.22394111199632355
+46,4,grouped,other__median_first_seller_reply_log_min,-0.007867594751163935
+46,4,grouped,other__tail_unanswered_question_share,1.1198261848253153
+46,4,grouped,other__weak_without,2.078995763812134
+46,4,grouped,other__weak_with,3.7042834428613522
+46,5,grouped,categories__close_type_заблокировано,0.0
+46,5,grouped,categories__close_type_истёк срок,-0.9315388288973604
+46,5,grouped,categories__close_type_снято продавцом,0.0
+46,5,grouped,categories__answer_Другая причина,0.0
+46,5,grouped,categories__answer_Нет данных,0.0
+46,5,grouped,categories__answer_Передумал продавать,-2.6718465671260447
+46,5,grouped,categories__answer_Продал в другом месте,0.0
+46,5,grouped,categories__answer_Продал на Авито,1.2628014994748264
+46,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+46,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+46,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.6024086643513704
+46,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+46,5,grouped,categories__chat_depth_state_0001,0.0
+46,5,grouped,categories__chat_depth_state_0010,0.0
+46,5,grouped,categories__chat_depth_state_0100,0.0
+46,5,grouped,categories__chat_depth_state_1000,0.016316450895680585
+46,5,grouped,counts__chats_total,-0.4721770300300273
+46,5,grouped,counts__messages_total,-0.2236454393865584
+46,5,grouped,other__buyer_purchase_intent,0.07916400251449604
+46,5,grouped,other__buyer_arrival,0.0
+46,5,grouped,other__intent_then_cancel,0.0
+46,5,grouped,other__arrival_then_positive_thanks,0.0
+46,5,grouped,other__closing_hour_sin,0.5901301373276641
+46,5,grouped,other__closing_hour_cos,0.0
+46,5,grouped,other__sold_then_available,3.325729718153948
+46,5,grouped,other__phone_open_rate,0.6350678684545594
+46,5,grouped,other__median_first_seller_reply_log_min,0.07057930083339897
+46,5,grouped,other__tail_unanswered_question_share,0.4577453644856898
+46,5,grouped,other__weak_without,1.9451008767770044
+46,5,grouped,other__weak_with,2.8611647001676865
+47,1,grouped,categories__close_type_заблокировано,0.0
+47,1,grouped,categories__close_type_истёк срок,0.0
+47,1,grouped,categories__close_type_снято продавцом,0.24984523430064903
+47,1,grouped,categories__answer_Другая причина,0.0
+47,1,grouped,categories__answer_Нет данных,0.0
+47,1,grouped,categories__answer_Передумал продавать,-2.5489867165417994
+47,1,grouped,categories__answer_Продал в другом месте,-0.18293977299349934
+47,1,grouped,categories__answer_Продал на Авито,1.4862280569566293
+47,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+47,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+47,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.311831000744183
+47,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.35411312956519514
+47,1,grouped,categories__chat_depth_state_0001,0.0
+47,1,grouped,categories__chat_depth_state_0010,-0.18874230874422426
+47,1,grouped,categories__chat_depth_state_0100,0.0
+47,1,grouped,categories__chat_depth_state_1000,0.0
+47,1,grouped,counts__chats_total,-0.813401467976656
+47,1,grouped,counts__messages_total,0.0
+47,1,grouped,other__buyer_purchase_intent,0.2552756988687021
+47,1,grouped,other__buyer_arrival,0.03069356108180685
+47,1,grouped,other__intent_then_cancel,0.0
+47,1,grouped,other__arrival_then_positive_thanks,0.0
+47,1,grouped,other__closing_hour_sin,0.24486292846973243
+47,1,grouped,other__closing_hour_cos,-0.09498666685010654
+47,1,grouped,other__sold_then_available,3.1300237022748814
+47,1,grouped,other__phone_open_rate,0.46989518125239077
+47,1,grouped,other__median_first_seller_reply_log_min,-0.07475733724855337
+47,1,grouped,other__tail_unanswered_question_share,0.0
+47,1,grouped,other__weak_without,1.8077694428624547
+47,1,grouped,other__weak_with,2.9987250257970235
+47,2,grouped,categories__close_type_заблокировано,0.0
+47,2,grouped,categories__close_type_истёк срок,0.0
+47,2,grouped,categories__close_type_снято продавцом,0.21516181217277097
+47,2,grouped,categories__answer_Другая причина,0.0
+47,2,grouped,categories__answer_Нет данных,0.0
+47,2,grouped,categories__answer_Передумал продавать,-2.465485045100152
+47,2,grouped,categories__answer_Продал в другом месте,0.0
+47,2,grouped,categories__answer_Продал на Авито,1.322393448194058
+47,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+47,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+47,2,grouped,categories__seller_type_close_type_private | истёк срок,-3.3395488328256695
+47,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+47,2,grouped,categories__chat_depth_state_0001,0.0
+47,2,grouped,categories__chat_depth_state_0010,0.0
+47,2,grouped,categories__chat_depth_state_0100,0.0
+47,2,grouped,categories__chat_depth_state_1000,0.5056236074407063
+47,2,grouped,counts__chats_total,0.0
+47,2,grouped,counts__messages_total,-0.8723619263953298
+47,2,grouped,other__buyer_purchase_intent,0.044266675127015674
+47,2,grouped,other__buyer_arrival,0.0
+47,2,grouped,other__intent_then_cancel,0.0
+47,2,grouped,other__arrival_then_positive_thanks,0.0
+47,2,grouped,other__closing_hour_sin,0.10207692754694224
+47,2,grouped,other__closing_hour_cos,0.0
+47,2,grouped,other__sold_then_available,2.220773988270196
+47,2,grouped,other__phone_open_rate,0.07531479779072522
+47,2,grouped,other__median_first_seller_reply_log_min,0.08645702044126564
+47,2,grouped,other__tail_unanswered_question_share,0.0
+47,2,grouped,other__weak_without,2.35042495433203
+47,2,grouped,other__weak_with,3.2141672290089214
+47,3,grouped,categories__close_type_заблокировано,0.0
+47,3,grouped,categories__close_type_истёк срок,0.0
+47,3,grouped,categories__close_type_снято продавцом,0.002041098736027698
+47,3,grouped,categories__answer_Другая причина,0.0
+47,3,grouped,categories__answer_Нет данных,0.0
+47,3,grouped,categories__answer_Передумал продавать,-2.406597622504092
+47,3,grouped,categories__answer_Продал в другом месте,-0.37744980049227556
+47,3,grouped,categories__answer_Продал на Авито,1.656151307949023
+47,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+47,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+47,3,grouped,categories__seller_type_close_type_private | истёк срок,-3.3671009175743487
+47,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+47,3,grouped,categories__chat_depth_state_0001,0.0
+47,3,grouped,categories__chat_depth_state_0010,-0.18991660409133604
+47,3,grouped,categories__chat_depth_state_0100,0.0
+47,3,grouped,categories__chat_depth_state_1000,0.7000588716689838
+47,3,grouped,counts__chats_total,-0.6724745522046811
+47,3,grouped,counts__messages_total,0.0
+47,3,grouped,other__buyer_purchase_intent,0.9900133484272159
+47,3,grouped,other__buyer_arrival,0.015595007610331234
+47,3,grouped,other__intent_then_cancel,0.0
+47,3,grouped,other__arrival_then_positive_thanks,0.0
+47,3,grouped,other__closing_hour_sin,0.12262987537381066
+47,3,grouped,other__closing_hour_cos,0.0
+47,3,grouped,other__sold_then_available,1.5809959082089307
+47,3,grouped,other__phone_open_rate,0.3963301474058577
+47,3,grouped,other__median_first_seller_reply_log_min,-0.03156493389657519
+47,3,grouped,other__tail_unanswered_question_share,0.38491488128722995
+47,3,grouped,other__weak_without,1.8447709370913952
+47,3,grouped,other__weak_with,2.582843561381637
+47,4,grouped,categories__close_type_заблокировано,0.0
+47,4,grouped,categories__close_type_истёк срок,0.0
+47,4,grouped,categories__close_type_снято продавцом,0.0
+47,4,grouped,categories__answer_Другая причина,0.0
+47,4,grouped,categories__answer_Нет данных,0.0
+47,4,grouped,categories__answer_Передумал продавать,-2.3792736009233475
+47,4,grouped,categories__answer_Продал в другом месте,-0.09579945946770539
+47,4,grouped,categories__answer_Продал на Авито,1.2346966336978646
+47,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+47,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+47,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.9750872833656485
+47,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+47,4,grouped,categories__chat_depth_state_0001,0.0
+47,4,grouped,categories__chat_depth_state_0010,0.0
+47,4,grouped,categories__chat_depth_state_0100,0.0
+47,4,grouped,categories__chat_depth_state_1000,0.20897681859645278
+47,4,grouped,counts__chats_total,-0.824631244194864
+47,4,grouped,counts__messages_total,0.0
+47,4,grouped,other__buyer_purchase_intent,0.0
+47,4,grouped,other__buyer_arrival,0.0
+47,4,grouped,other__intent_then_cancel,0.0
+47,4,grouped,other__arrival_then_positive_thanks,0.0
+47,4,grouped,other__closing_hour_sin,0.5158419007726823
+47,4,grouped,other__closing_hour_cos,0.0467110919231241
+47,4,grouped,other__sold_then_available,3.318465547651336
+47,4,grouped,other__phone_open_rate,0.4924365672439743
+47,4,grouped,other__median_first_seller_reply_log_min,0.01373588497584944
+47,4,grouped,other__tail_unanswered_question_share,1.1392775102869133
+47,4,grouped,other__weak_without,1.7428904632542008
+47,4,grouped,other__weak_with,2.8986871671586885
+47,5,grouped,categories__close_type_заблокировано,0.0
+47,5,grouped,categories__close_type_истёк срок,0.0
+47,5,grouped,categories__close_type_снято продавцом,0.3340672742592856
+47,5,grouped,categories__answer_Другая причина,0.0
+47,5,grouped,categories__answer_Нет данных,0.0
+47,5,grouped,categories__answer_Передумал продавать,-0.848949382015964
+47,5,grouped,categories__answer_Продал в другом месте,0.0
+47,5,grouped,categories__answer_Продал на Авито,1.4989345457463807
+47,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+47,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+47,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.5540011760954786
+47,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.4905681911188437
+47,5,grouped,categories__chat_depth_state_0001,0.0
+47,5,grouped,categories__chat_depth_state_0010,-0.08910209474813964
+47,5,grouped,categories__chat_depth_state_0100,0.0
+47,5,grouped,categories__chat_depth_state_1000,0.5695185665570667
+47,5,grouped,counts__chats_total,0.0
+47,5,grouped,counts__messages_total,-1.0427295949514188
+47,5,grouped,other__buyer_purchase_intent,0.2202951884788173
+47,5,grouped,other__buyer_arrival,0.0
+47,5,grouped,other__intent_then_cancel,0.0
+47,5,grouped,other__arrival_then_positive_thanks,0.0
+47,5,grouped,other__closing_hour_sin,0.3508026277819902
+47,5,grouped,other__closing_hour_cos,0.11774931693792919
+47,5,grouped,other__sold_then_available,2.1704575329269837
+47,5,grouped,other__phone_open_rate,0.13828402324955266
+47,5,grouped,other__median_first_seller_reply_log_min,-0.0070941335214485535
+47,5,grouped,other__tail_unanswered_question_share,0.5819936684269646
+47,5,grouped,other__weak_without,2.37549090885684
+47,5,grouped,other__weak_with,3.9234690815780926
+48,1,grouped,categories__close_type_истёк срок,0.0
+48,1,grouped,categories__close_type_снято продавцом,0.0
+48,1,grouped,categories__answer_Другая причина,0.0
+48,1,grouped,categories__answer_Нет данных,0.0
+48,1,grouped,categories__answer_Передумал продавать,-2.246467986908768
+48,1,grouped,categories__answer_Продал в другом месте,0.0
+48,1,grouped,categories__answer_Продал на Авито,1.4894887865869484
+48,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+48,1,grouped,categories__seller_type_close_type_private | истёк срок,-3.0094070043447383
+48,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+48,1,grouped,categories__chat_depth_state_0001,0.0
+48,1,grouped,categories__chat_depth_state_0010,-0.4290699115936663
+48,1,grouped,categories__chat_depth_state_0100,0.0
+48,1,grouped,categories__chat_depth_state_1000,0.9594544695697659
+48,1,grouped,counts__chats_total,-0.9277399969496891
+48,1,grouped,counts__messages_total,0.0
+48,1,grouped,other__buyer_purchase_intent,0.3807089095471707
+48,1,grouped,other__buyer_arrival,0.0
+48,1,grouped,other__intent_then_cancel,0.0
+48,1,grouped,other__arrival_then_positive_thanks,0.0
+48,1,grouped,other__closing_hour_sin,0.26565254479218864
+48,1,grouped,other__closing_hour_cos,0.22565223012137325
+48,1,grouped,other__sold_then_available,2.0178665865502983
+48,1,grouped,other__phone_open_rate,0.2563268056734138
+48,1,grouped,other__median_first_seller_reply_log_min,0.06662514521373455
+48,1,grouped,other__tail_unanswered_question_share,0.0
+48,1,grouped,other__weak_without,2.0365752814754363
+48,1,grouped,other__weak_with,3.0827947116267533
+48,2,grouped,categories__close_type_заблокировано,0.0
+48,2,grouped,categories__close_type_истёк срок,0.0
+48,2,grouped,categories__close_type_снято продавцом,0.11481086532178875
+48,2,grouped,categories__answer_Другая причина,0.0
+48,2,grouped,categories__answer_Нет данных,0.0
+48,2,grouped,categories__answer_Передумал продавать,-2.2349988786247588
+48,2,grouped,categories__answer_Продал в другом месте,0.0
+48,2,grouped,categories__answer_Продал на Авито,1.7841473227702669
+48,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+48,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+48,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.727376291866903
+48,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.2774954282507088
+48,2,grouped,categories__chat_depth_state_0001,0.0
+48,2,grouped,categories__chat_depth_state_0010,-0.25164847912689725
+48,2,grouped,categories__chat_depth_state_0100,0.0
+48,2,grouped,categories__chat_depth_state_1000,0.17971476784360174
+48,2,grouped,counts__chats_total,-0.04669486685778584
+48,2,grouped,counts__messages_total,-0.8332758564216957
+48,2,grouped,other__buyer_purchase_intent,0.17140610247995505
+48,2,grouped,other__buyer_arrival,0.0
+48,2,grouped,other__intent_then_cancel,0.0
+48,2,grouped,other__arrival_then_positive_thanks,0.0
+48,2,grouped,other__closing_hour_sin,0.16779897789004328
+48,2,grouped,other__closing_hour_cos,-0.04359826682900492
+48,2,grouped,other__sold_then_available,2.4972770810301
+48,2,grouped,other__phone_open_rate,0.4472606531849704
+48,2,grouped,other__median_first_seller_reply_log_min,0.0
+48,2,grouped,other__tail_unanswered_question_share,0.0
+48,2,grouped,other__weak_without,2.224767118123741
+48,2,grouped,other__weak_with,3.4649458620521774
+48,3,grouped,categories__close_type_заблокировано,0.0
+48,3,grouped,categories__close_type_истёк срок,-0.15828556886032144
+48,3,grouped,categories__close_type_снято продавцом,0.12399500776732106
+48,3,grouped,categories__answer_Другая причина,0.0
+48,3,grouped,categories__answer_Нет данных,0.0
+48,3,grouped,categories__answer_Передумал продавать,-2.2846710655027653
+48,3,grouped,categories__answer_Продал в другом месте,0.0
+48,3,grouped,categories__answer_Продал на Авито,1.80939731148462
+48,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+48,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+48,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.5828285565924594
+48,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.3089445724340678
+48,3,grouped,categories__chat_depth_state_0001,0.0
+48,3,grouped,categories__chat_depth_state_0010,0.0
+48,3,grouped,categories__chat_depth_state_0100,0.0
+48,3,grouped,categories__chat_depth_state_1000,0.5479386131361819
+48,3,grouped,counts__chats_total,-0.4581972288962635
+48,3,grouped,counts__messages_total,-0.10426764725168704
+48,3,grouped,other__buyer_purchase_intent,0.305437995543882
+48,3,grouped,other__buyer_arrival,0.0
+48,3,grouped,other__intent_then_cancel,0.0
+48,3,grouped,other__arrival_then_positive_thanks,0.0
+48,3,grouped,other__closing_hour_sin,0.2593160729891636
+48,3,grouped,other__closing_hour_cos,0.0
+48,3,grouped,other__sold_then_available,2.684895964267832
+48,3,grouped,other__phone_open_rate,0.335161201162226
+48,3,grouped,other__median_first_seller_reply_log_min,-0.04308394695531396
+48,3,grouped,other__tail_unanswered_question_share,0.48835274831847775
+48,3,grouped,other__weak_without,1.7352953785828702
+48,3,grouped,other__weak_with,2.7015250447236507
+48,4,grouped,categories__close_type_заблокировано,0.0
+48,4,grouped,categories__close_type_истёк срок,0.0
+48,4,grouped,categories__close_type_снято продавцом,0.13651857598758466
+48,4,grouped,categories__answer_Другая причина,0.0
+48,4,grouped,categories__answer_Нет данных,0.0
+48,4,grouped,categories__answer_Передумал продавать,-2.7507824546764086
+48,4,grouped,categories__answer_Продал в другом месте,-0.8077579072252811
+48,4,grouped,categories__answer_Продал на Авито,0.9269745412151811
+48,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+48,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+48,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.8270183715788315
+48,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.45270082889643914
+48,4,grouped,categories__chat_depth_state_0001,0.0
+48,4,grouped,categories__chat_depth_state_0010,-0.13074150832527365
+48,4,grouped,categories__chat_depth_state_0100,0.0
+48,4,grouped,categories__chat_depth_state_1000,0.20003855407997478
+48,4,grouped,counts__chats_total,-0.4977774237123822
+48,4,grouped,counts__messages_total,-0.3428492292222159
+48,4,grouped,other__buyer_purchase_intent,0.10702796152032683
+48,4,grouped,other__buyer_arrival,0.0
+48,4,grouped,other__intent_then_cancel,0.0
+48,4,grouped,other__arrival_then_positive_thanks,0.0
+48,4,grouped,other__closing_hour_sin,0.1839547168503482
+48,4,grouped,other__closing_hour_cos,-0.12801141028793117
+48,4,grouped,other__sold_then_available,2.961939545899466
+48,4,grouped,other__phone_open_rate,0.054677709552081864
+48,4,grouped,other__median_first_seller_reply_log_min,0.0004014145105566394
+48,4,grouped,other__tail_unanswered_question_share,0.8074447982414974
+48,4,grouped,other__weak_without,1.9028841966657697
+48,4,grouped,other__weak_with,3.0407735439103996
+48,5,grouped,categories__close_type_заблокировано,0.0
+48,5,grouped,categories__close_type_истёк срок,0.0
+48,5,grouped,categories__close_type_снято продавцом,0.055747504909681264
+48,5,grouped,categories__answer_Другая причина,0.0
+48,5,grouped,categories__answer_Нет данных,0.0
+48,5,grouped,categories__answer_Передумал продавать,-0.8813501571612852
+48,5,grouped,categories__answer_Продал в другом месте,0.0
+48,5,grouped,categories__answer_Продал на Авито,1.3424348572142866
+48,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+48,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+48,5,grouped,categories__seller_type_close_type_private | истёк срок,-3.037543877347551
+48,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.3982128580005796
+48,5,grouped,categories__chat_depth_state_0001,0.0
+48,5,grouped,categories__chat_depth_state_0010,0.0
+48,5,grouped,categories__chat_depth_state_0100,0.0
+48,5,grouped,categories__chat_depth_state_1000,0.23523568846209278
+48,5,grouped,counts__chats_total,-0.39994404853138055
+48,5,grouped,counts__messages_total,-0.5505407121633645
+48,5,grouped,other__buyer_purchase_intent,0.08019868300969965
+48,5,grouped,other__buyer_arrival,0.0
+48,5,grouped,other__intent_then_cancel,0.0
+48,5,grouped,other__arrival_then_positive_thanks,0.0
+48,5,grouped,other__closing_hour_sin,0.4374523335456017
+48,5,grouped,other__closing_hour_cos,0.14624972568517178
+48,5,grouped,other__sold_then_available,1.993349714185747
+48,5,grouped,other__phone_open_rate,0.48292216864113796
+48,5,grouped,other__median_first_seller_reply_log_min,-0.02503419726283604
+48,5,grouped,other__tail_unanswered_question_share,0.9791427687404372
+48,5,grouped,other__weak_without,2.472612085275649
+48,5,grouped,other__weak_with,3.60969548759377
+49,1,grouped,categories__close_type_заблокировано,0.0
+49,1,grouped,categories__close_type_истёк срок,-0.19536870139269694
+49,1,grouped,categories__close_type_снято продавцом,0.0
+49,1,grouped,categories__answer_Другая причина,0.0
+49,1,grouped,categories__answer_Нет данных,0.0
+49,1,grouped,categories__answer_Передумал продавать,-2.5558522481055572
+49,1,grouped,categories__answer_Продал в другом месте,0.0
+49,1,grouped,categories__answer_Продал на Авито,1.6059592363841002
+49,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+49,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+49,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.455730097409732
+49,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+49,1,grouped,categories__chat_depth_state_0001,0.0
+49,1,grouped,categories__chat_depth_state_0010,0.0
+49,1,grouped,categories__chat_depth_state_0100,0.0
+49,1,grouped,categories__chat_depth_state_1000,0.10679978285042716
+49,1,grouped,counts__chats_total,-0.7987333401981046
+49,1,grouped,counts__messages_total,0.0
+49,1,grouped,other__buyer_purchase_intent,0.27918521819099135
+49,1,grouped,other__buyer_arrival,0.0
+49,1,grouped,other__intent_then_cancel,0.0
+49,1,grouped,other__arrival_then_positive_thanks,0.0
+49,1,grouped,other__closing_hour_sin,0.5458249277267972
+49,1,grouped,other__closing_hour_cos,0.04413800992194375
+49,1,grouped,other__sold_then_available,2.896432106455731
+49,1,grouped,other__phone_open_rate,0.40034124011665706
+49,1,grouped,other__median_first_seller_reply_log_min,0.0
+49,1,grouped,other__tail_unanswered_question_share,1.2693167587108036
+49,1,grouped,other__weak_without,1.654066277531117
+49,1,grouped,other__weak_with,2.7639409662023557
+49,2,grouped,categories__close_type_заблокировано,0.0
+49,2,grouped,categories__close_type_истёк срок,0.0
+49,2,grouped,categories__close_type_снято продавцом,0.2897536050572808
+49,2,grouped,categories__answer_Другая причина,0.0
+49,2,grouped,categories__answer_Нет данных,0.0
+49,2,grouped,categories__answer_Передумал продавать,-1.9400871307239627
+49,2,grouped,categories__answer_Продал в другом месте,0.0
+49,2,grouped,categories__answer_Продал на Авито,1.439203326478573
+49,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+49,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+49,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.7647724013206445
+49,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.345912878342171
+49,2,grouped,categories__chat_depth_state_0001,0.0
+49,2,grouped,categories__chat_depth_state_0010,-0.7147656798279647
+49,2,grouped,categories__chat_depth_state_0100,0.0
+49,2,grouped,categories__chat_depth_state_1000,0.6146512821108604
+49,2,grouped,counts__chats_total,-0.8534532825216388
+49,2,grouped,counts__messages_total,0.0
+49,2,grouped,other__buyer_purchase_intent,0.042612938390098665
+49,2,grouped,other__buyer_arrival,-0.024155270623679705
+49,2,grouped,other__intent_then_cancel,0.0
+49,2,grouped,other__arrival_then_positive_thanks,0.0
+49,2,grouped,other__closing_hour_sin,0.0
+49,2,grouped,other__closing_hour_cos,-0.03369321203167541
+49,2,grouped,other__sold_then_available,2.277110748956324
+49,2,grouped,other__phone_open_rate,0.24155945502391424
+49,2,grouped,other__median_first_seller_reply_log_min,0.0
+49,2,grouped,other__tail_unanswered_question_share,0.0
+49,2,grouped,other__weak_without,2.2907761723596947
+49,2,grouped,other__weak_with,3.264270878581176
+49,3,grouped,categories__close_type_заблокировано,0.0
+49,3,grouped,categories__close_type_истёк срок,0.0
+49,3,grouped,categories__close_type_снято продавцом,0.06709457325073143
+49,3,grouped,categories__answer_Другая причина,0.0
+49,3,grouped,categories__answer_Нет данных,0.0
+49,3,grouped,categories__answer_Передумал продавать,-1.2043922747437223
+49,3,grouped,categories__answer_Продал в другом месте,-0.39491197163276687
+49,3,grouped,categories__answer_Продал на Авито,1.4326345645045513
+49,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+49,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+49,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.936175255587551
+49,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.06380636801093811
+49,3,grouped,categories__chat_depth_state_0001,0.0
+49,3,grouped,categories__chat_depth_state_0010,0.0
+49,3,grouped,categories__chat_depth_state_0100,-0.16863999438985555
+49,3,grouped,categories__chat_depth_state_1000,0.7353353829412523
+49,3,grouped,counts__chats_total,-0.563131531919384
+49,3,grouped,counts__messages_total,-0.62626477455874
+49,3,grouped,other__buyer_purchase_intent,0.0
+49,3,grouped,other__buyer_arrival,0.0
+49,3,grouped,other__intent_then_cancel,0.0
+49,3,grouped,other__arrival_then_positive_thanks,0.0
+49,3,grouped,other__closing_hour_sin,0.34575802152781326
+49,3,grouped,other__closing_hour_cos,0.08616163942733422
+49,3,grouped,other__sold_then_available,2.751981606693092
+49,3,grouped,other__phone_open_rate,0.18683204674235424
+49,3,grouped,other__median_first_seller_reply_log_min,0.07457096109149493
+49,3,grouped,other__tail_unanswered_question_share,0.7136571827631942
+49,3,grouped,other__weak_without,2.2326622049738307
+49,3,grouped,other__weak_with,3.9461934844202844
+49,4,grouped,categories__close_type_заблокировано,0.0
+49,4,grouped,categories__close_type_истёк срок,0.0
+49,4,grouped,categories__close_type_снято продавцом,0.17323992540547553
+49,4,grouped,categories__answer_Другая причина,0.0
+49,4,grouped,categories__answer_Нет данных,0.0
+49,4,grouped,categories__answer_Передумал продавать,-2.5741359488658797
+49,4,grouped,categories__answer_Продал в другом месте,-0.005222288720150359
+49,4,grouped,categories__answer_Продал на Авито,1.6833298981483695
+49,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+49,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+49,4,grouped,categories__seller_type_close_type_private | истёк срок,-3.294966928505064
+49,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.19154051925791044
+49,4,grouped,categories__chat_depth_state_0001,0.0
+49,4,grouped,categories__chat_depth_state_0010,-0.18421633620354927
+49,4,grouped,categories__chat_depth_state_0100,0.0
+49,4,grouped,categories__chat_depth_state_1000,0.34431586995322083
+49,4,grouped,counts__chats_total,0.0
+49,4,grouped,counts__messages_total,-0.561857287009604
+49,4,grouped,other__buyer_purchase_intent,0.6077553921432876
+49,4,grouped,other__buyer_arrival,0.33034129155204284
+49,4,grouped,other__intent_then_cancel,0.0
+49,4,grouped,other__arrival_then_positive_thanks,0.0
+49,4,grouped,other__closing_hour_sin,0.45083289292584866
+49,4,grouped,other__closing_hour_cos,0.0
+49,4,grouped,other__sold_then_available,2.150581094402097
+49,4,grouped,other__phone_open_rate,0.4191471945108001
+49,4,grouped,other__median_first_seller_reply_log_min,-0.0001927690577382189
+49,4,grouped,other__tail_unanswered_question_share,0.0
+49,4,grouped,other__weak_without,2.128451784422334
+49,4,grouped,other__weak_with,3.077360271670187
+49,5,grouped,categories__close_type_заблокировано,0.0
+49,5,grouped,categories__close_type_истёк срок,0.0
+49,5,grouped,categories__close_type_снято продавцом,0.135273366986364
+49,5,grouped,categories__answer_Другая причина,0.0
+49,5,grouped,categories__answer_Нет данных,0.0
+49,5,grouped,categories__answer_Передумал продавать,-2.118724894453008
+49,5,grouped,categories__answer_Продал в другом месте,0.0
+49,5,grouped,categories__answer_Продал на Авито,1.1499502525432757
+49,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+49,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+49,5,grouped,categories__seller_type_close_type_private | истёк срок,-3.0354046772764733
+49,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.06704658801374447
+49,5,grouped,categories__chat_depth_state_0001,0.0
+49,5,grouped,categories__chat_depth_state_0010,-0.09397521020966201
+49,5,grouped,categories__chat_depth_state_0100,0.0
+49,5,grouped,categories__chat_depth_state_1000,0.18771178311165637
+49,5,grouped,counts__chats_total,-0.46058727144548545
+49,5,grouped,counts__messages_total,-0.31600179871036027
+49,5,grouped,other__buyer_purchase_intent,0.15866593272457263
+49,5,grouped,other__buyer_arrival,0.0
+49,5,grouped,other__intent_then_cancel,0.0
+49,5,grouped,other__arrival_then_positive_thanks,0.0
+49,5,grouped,other__closing_hour_sin,0.04881526331341839
+49,5,grouped,other__closing_hour_cos,0.0
+49,5,grouped,other__sold_then_available,2.266205932232003
+49,5,grouped,other__phone_open_rate,0.2993053533069491
+49,5,grouped,other__median_first_seller_reply_log_min,-0.007084002273480552
+49,5,grouped,other__tail_unanswered_question_share,0.8577372206379915
+49,5,grouped,other__weak_without,1.9333030501007171
+49,5,grouped,other__weak_with,2.8406579571602353
+50,1,grouped,categories__close_type_заблокировано,0.0
+50,1,grouped,categories__close_type_истёк срок,0.0
+50,1,grouped,categories__close_type_снято продавцом,0.13200013736535582
+50,1,grouped,categories__answer_Другая причина,0.0
+50,1,grouped,categories__answer_Нет данных,0.004387691369463742
+50,1,grouped,categories__answer_Передумал продавать,-2.2907271137571623
+50,1,grouped,categories__answer_Продал в другом месте,-0.37080974700697894
+50,1,grouped,categories__answer_Продал на Авито,1.3749204818890801
+50,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+50,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+50,1,grouped,categories__seller_type_close_type_private | истёк срок,-3.2382053082029505
+50,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+50,1,grouped,categories__chat_depth_state_0001,0.0
+50,1,grouped,categories__chat_depth_state_0010,-0.1408808363753957
+50,1,grouped,categories__chat_depth_state_0100,0.0
+50,1,grouped,categories__chat_depth_state_1000,0.6611255042422304
+50,1,grouped,counts__chats_total,-0.6454171432861858
+50,1,grouped,counts__messages_total,-0.1822040656565757
+50,1,grouped,other__buyer_purchase_intent,0.37760278316500995
+50,1,grouped,other__buyer_arrival,0.0
+50,1,grouped,other__intent_then_cancel,0.0
+50,1,grouped,other__arrival_then_positive_thanks,0.0
+50,1,grouped,other__closing_hour_sin,0.4039445666745745
+50,1,grouped,other__closing_hour_cos,0.0
+50,1,grouped,other__sold_then_available,2.26183608474244
+50,1,grouped,other__phone_open_rate,0.3901559791183219
+50,1,grouped,other__median_first_seller_reply_log_min,0.03392113245167147
+50,1,grouped,other__tail_unanswered_question_share,0.0
+50,1,grouped,other__weak_without,1.9463572873837622
+50,1,grouped,other__weak_with,3.143703845843231
+50,2,grouped,categories__close_type_заблокировано,0.0
+50,2,grouped,categories__close_type_истёк срок,0.0
+50,2,grouped,categories__close_type_снято продавцом,0.0
+50,2,grouped,categories__answer_Другая причина,0.0
+50,2,grouped,categories__answer_Нет данных,0.0
+50,2,grouped,categories__answer_Передумал продавать,-2.2953266292934367
+50,2,grouped,categories__answer_Продал в другом месте,-0.016070584959484158
+50,2,grouped,categories__answer_Продал на Авито,1.355840111448993
+50,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+50,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+50,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.706150418399856
+50,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+50,2,grouped,categories__chat_depth_state_0001,0.0
+50,2,grouped,categories__chat_depth_state_0010,0.0
+50,2,grouped,categories__chat_depth_state_0100,0.0
+50,2,grouped,categories__chat_depth_state_1000,0.12589091843372954
+50,2,grouped,counts__chats_total,-0.592786439576056
+50,2,grouped,counts__messages_total,-0.16804209056609032
+50,2,grouped,other__buyer_purchase_intent,0.28217091423267016
+50,2,grouped,other__buyer_arrival,0.0
+50,2,grouped,other__intent_then_cancel,0.0
+50,2,grouped,other__arrival_then_positive_thanks,0.0
+50,2,grouped,other__closing_hour_sin,0.09549706816268706
+50,2,grouped,other__closing_hour_cos,0.05275375648416735
+50,2,grouped,other__sold_then_available,2.0806579180579514
+50,2,grouped,other__phone_open_rate,0.23344311608587826
+50,2,grouped,other__median_first_seller_reply_log_min,0.021977467720298276
+50,2,grouped,other__tail_unanswered_question_share,0.4800919759524828
+50,2,grouped,other__weak_without,1.9447619920938866
+50,2,grouped,other__weak_with,2.829876827194304
+50,3,grouped,categories__close_type_заблокировано,0.0
+50,3,grouped,categories__close_type_истёк срок,0.0
+50,3,grouped,categories__close_type_снято продавцом,0.3212529747771634
+50,3,grouped,categories__answer_Другая причина,0.0
+50,3,grouped,categories__answer_Нет данных,0.0
+50,3,grouped,categories__answer_Передумал продавать,-2.6441329383945797
+50,3,grouped,categories__answer_Продал в другом месте,0.0
+50,3,grouped,categories__answer_Продал на Авито,1.592854332497233
+50,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+50,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+50,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.7052038490264536
+50,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.5403879694250413
+50,3,grouped,categories__chat_depth_state_0001,0.0
+50,3,grouped,categories__chat_depth_state_0010,-0.23565417308853204
+50,3,grouped,categories__chat_depth_state_0100,0.0
+50,3,grouped,categories__chat_depth_state_1000,0.5992997011714942
+50,3,grouped,counts__chats_total,-0.16785668721962813
+50,3,grouped,counts__messages_total,-0.6360917540902742
+50,3,grouped,other__buyer_purchase_intent,0.3407675534879916
+50,3,grouped,other__buyer_arrival,0.0
+50,3,grouped,other__intent_then_cancel,0.0
+50,3,grouped,other__arrival_then_positive_thanks,0.0
+50,3,grouped,other__closing_hour_sin,0.1854881245708949
+50,3,grouped,other__closing_hour_cos,0.0
+50,3,grouped,other__sold_then_available,2.5245197992848105
+50,3,grouped,other__phone_open_rate,0.24347986778979241
+50,3,grouped,other__median_first_seller_reply_log_min,-0.05841119911192319
+50,3,grouped,other__tail_unanswered_question_share,0.29623475082692063
+50,3,grouped,other__weak_without,2.114333504938824
+50,3,grouped,other__weak_with,3.231284670636938
+50,4,grouped,categories__close_type_заблокировано,0.0
+50,4,grouped,categories__close_type_истёк срок,-0.7759515982603561
+50,4,grouped,categories__close_type_снято продавцом,0.0
+50,4,grouped,categories__answer_Другая причина,0.0
+50,4,grouped,categories__answer_Нет данных,0.0
+50,4,grouped,categories__answer_Передумал продавать,-2.652282056191969
+50,4,grouped,categories__answer_Продал в другом месте,-0.09998762255655465
+50,4,grouped,categories__answer_Продал на Авито,1.2119597852072148
+50,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+50,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+50,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.7361551856079247
+50,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+50,4,grouped,categories__chat_depth_state_0001,0.0
+50,4,grouped,categories__chat_depth_state_0010,-0.35122916118537234
+50,4,grouped,categories__chat_depth_state_0100,0.0
+50,4,grouped,categories__chat_depth_state_1000,0.5586824533757738
+50,4,grouped,counts__chats_total,-0.5637495771913367
+50,4,grouped,counts__messages_total,-0.11018227268746796
+50,4,grouped,other__buyer_purchase_intent,0.2017756843616179
+50,4,grouped,other__buyer_arrival,0.0
+50,4,grouped,other__intent_then_cancel,0.0
+50,4,grouped,other__arrival_then_positive_thanks,0.0
+50,4,grouped,other__closing_hour_sin,0.03891259622988717
+50,4,grouped,other__closing_hour_cos,0.0
+50,4,grouped,other__sold_then_available,2.5792702839777886
+50,4,grouped,other__phone_open_rate,0.4927558424143572
+50,4,grouped,other__median_first_seller_reply_log_min,0.05888959696642785
+50,4,grouped,other__tail_unanswered_question_share,0.6679656943424058
+50,4,grouped,other__weak_without,2.001632182985831
+50,4,grouped,other__weak_with,3.092160438881961
+50,5,grouped,categories__close_type_заблокировано,0.0
+50,5,grouped,categories__close_type_истёк срок,0.0
+50,5,grouped,categories__close_type_снято продавцом,0.11915558761612643
+50,5,grouped,categories__answer_Другая причина,0.0
+50,5,grouped,categories__answer_Нет данных,0.0
+50,5,grouped,categories__answer_Передумал продавать,-0.773409369129639
+50,5,grouped,categories__answer_Продал в другом месте,0.0
+50,5,grouped,categories__answer_Продал на Авито,1.6351103194852925
+50,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+50,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+50,5,grouped,categories__seller_type_close_type_private | истёк срок,-2.619995347157168
+50,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.2956130074698601
+50,5,grouped,categories__chat_depth_state_0001,0.0
+50,5,grouped,categories__chat_depth_state_0010,0.0
+50,5,grouped,categories__chat_depth_state_0100,0.0
+50,5,grouped,categories__chat_depth_state_1000,0.24855645118789105
+50,5,grouped,counts__chats_total,-0.4134011714670394
+50,5,grouped,counts__messages_total,-0.4966845725361786
+50,5,grouped,other__buyer_purchase_intent,0.0
+50,5,grouped,other__buyer_arrival,0.0
+50,5,grouped,other__intent_then_cancel,0.0
+50,5,grouped,other__arrival_then_positive_thanks,0.0
+50,5,grouped,other__closing_hour_sin,0.46829660997881617
+50,5,grouped,other__closing_hour_cos,0.0
+50,5,grouped,other__sold_then_available,2.8973933572108193
+50,5,grouped,other__phone_open_rate,0.3082169926363331
+50,5,grouped,other__median_first_seller_reply_log_min,-0.028017278198118264
+50,5,grouped,other__tail_unanswered_question_share,0.9429879596435918
+50,5,grouped,other__weak_without,2.130081675136087
+50,5,grouped,other__weak_with,3.334766229952988
+51,1,grouped,categories__close_type_заблокировано,0.0
+51,1,grouped,categories__close_type_истёк срок,0.0
+51,1,grouped,categories__close_type_снято продавцом,0.09616219817235307
+51,1,grouped,categories__answer_Другая причина,0.0
+51,1,grouped,categories__answer_Нет данных,0.0
+51,1,grouped,categories__answer_Передумал продавать,-2.333329936677332
+51,1,grouped,categories__answer_Продал в другом месте,0.0
+51,1,grouped,categories__answer_Продал на Авито,1.7352513627938855
+51,1,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+51,1,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+51,1,grouped,categories__seller_type_close_type_private | истёк срок,-2.773809235617384
+51,1,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+51,1,grouped,categories__chat_depth_state_0001,0.0
+51,1,grouped,categories__chat_depth_state_0010,-0.24832664863158965
+51,1,grouped,categories__chat_depth_state_0100,0.0
+51,1,grouped,categories__chat_depth_state_1000,0.3264599134409153
+51,1,grouped,counts__chats_total,-0.6384330336401854
+51,1,grouped,counts__messages_total,0.0
+51,1,grouped,other__buyer_purchase_intent,0.3505936036487929
+51,1,grouped,other__buyer_arrival,0.0
+51,1,grouped,other__intent_then_cancel,0.0
+51,1,grouped,other__arrival_then_positive_thanks,0.0
+51,1,grouped,other__closing_hour_sin,0.3679247752597633
+51,1,grouped,other__closing_hour_cos,0.0
+51,1,grouped,other__sold_then_available,2.337570672208287
+51,1,grouped,other__phone_open_rate,0.2861461936191158
+51,1,grouped,other__median_first_seller_reply_log_min,0.01962157575743326
+51,1,grouped,other__tail_unanswered_question_share,0.0
+51,1,grouped,other__weak_without,1.7752248233640169
+51,1,grouped,other__weak_with,3.0942382320427235
+51,2,grouped,categories__close_type_заблокировано,0.0
+51,2,grouped,categories__close_type_истёк срок,0.0
+51,2,grouped,categories__close_type_снято продавцом,0.3226430656195036
+51,2,grouped,categories__answer_Другая причина,0.0
+51,2,grouped,categories__answer_Нет данных,0.0
+51,2,grouped,categories__answer_Передумал продавать,-2.3523672608792054
+51,2,grouped,categories__answer_Продал в другом месте,-0.03184786039161073
+51,2,grouped,categories__answer_Продал на Авито,1.2134036002726212
+51,2,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+51,2,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+51,2,grouped,categories__seller_type_close_type_private | истёк срок,-2.5264990949306796
+51,2,grouped,categories__seller_type_close_type_private | снято продавцом,0.41006677349484066
+51,2,grouped,categories__chat_depth_state_0001,0.0
+51,2,grouped,categories__chat_depth_state_0010,-0.04154496772078599
+51,2,grouped,categories__chat_depth_state_0100,0.0
+51,2,grouped,categories__chat_depth_state_1000,0.0
+51,2,grouped,counts__chats_total,-0.38674056003361407
+51,2,grouped,counts__messages_total,-0.4618941591262933
+51,2,grouped,other__buyer_purchase_intent,0.1162776043203028
+51,2,grouped,other__buyer_arrival,0.0
+51,2,grouped,other__intent_then_cancel,0.0
+51,2,grouped,other__arrival_then_positive_thanks,0.0
+51,2,grouped,other__closing_hour_sin,0.39282540925756054
+51,2,grouped,other__closing_hour_cos,0.0
+51,2,grouped,other__sold_then_available,2.2302156523479777
+51,2,grouped,other__phone_open_rate,0.33901025928677864
+51,2,grouped,other__median_first_seller_reply_log_min,-0.01659653257745665
+51,2,grouped,other__tail_unanswered_question_share,0.3352286690090117
+51,2,grouped,other__weak_without,1.9805389358530308
+51,2,grouped,other__weak_with,2.8895555338363437
+51,3,grouped,categories__close_type_заблокировано,0.0
+51,3,grouped,categories__close_type_истёк срок,-0.11067742361535168
+51,3,grouped,categories__close_type_снято продавцом,0.13699819849411854
+51,3,grouped,categories__answer_Другая причина,0.0
+51,3,grouped,categories__answer_Нет данных,0.0
+51,3,grouped,categories__answer_Передумал продавать,-1.201402756238363
+51,3,grouped,categories__answer_Продал в другом месте,0.0
+51,3,grouped,categories__answer_Продал на Авито,1.554580491685845
+51,3,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+51,3,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+51,3,grouped,categories__seller_type_close_type_private | истёк срок,-2.8925918165990248
+51,3,grouped,categories__seller_type_close_type_private | снято продавцом,0.19732378061231817
+51,3,grouped,categories__chat_depth_state_0001,0.0
+51,3,grouped,categories__chat_depth_state_0010,-0.01627801021377129
+51,3,grouped,categories__chat_depth_state_0100,0.0
+51,3,grouped,categories__chat_depth_state_1000,0.4851715953051145
+51,3,grouped,counts__chats_total,0.0
+51,3,grouped,counts__messages_total,-0.8746641138270094
+51,3,grouped,other__buyer_purchase_intent,0.10580906112867172
+51,3,grouped,other__buyer_arrival,0.0
+51,3,grouped,other__intent_then_cancel,0.0
+51,3,grouped,other__arrival_then_positive_thanks,0.0
+51,3,grouped,other__closing_hour_sin,0.1246969438349668
+51,3,grouped,other__closing_hour_cos,0.041031711137170405
+51,3,grouped,other__sold_then_available,2.8429541992339074
+51,3,grouped,other__phone_open_rate,0.4086905390493333
+51,3,grouped,other__median_first_seller_reply_log_min,-0.0016330064316902797
+51,3,grouped,other__tail_unanswered_question_share,0.33421449798205766
+51,3,grouped,other__weak_without,2.0966678315365193
+51,3,grouped,other__weak_with,3.445067345014188
+51,4,grouped,categories__close_type_заблокировано,0.0
+51,4,grouped,categories__close_type_истёк срок,0.0
+51,4,grouped,categories__close_type_снято продавцом,0.05077801422527335
+51,4,grouped,categories__answer_Другая причина,0.0
+51,4,grouped,categories__answer_Нет данных,0.0
+51,4,grouped,categories__answer_Передумал продавать,-2.280180538428316
+51,4,grouped,categories__answer_Продал в другом месте,-0.27329789179186476
+51,4,grouped,categories__answer_Продал на Авито,1.326454604600622
+51,4,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+51,4,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+51,4,grouped,categories__seller_type_close_type_private | истёк срок,-2.4630317665221875
+51,4,grouped,categories__seller_type_close_type_private | снято продавцом,0.4084757408839189
+51,4,grouped,categories__chat_depth_state_0001,0.0
+51,4,grouped,categories__chat_depth_state_0010,0.0
+51,4,grouped,categories__chat_depth_state_0100,0.0
+51,4,grouped,categories__chat_depth_state_1000,0.5084954893761551
+51,4,grouped,counts__chats_total,-0.25671723781049655
+51,4,grouped,counts__messages_total,-0.7671247445988564
+51,4,grouped,other__buyer_purchase_intent,0.02203443789359146
+51,4,grouped,other__buyer_arrival,0.0
+51,4,grouped,other__intent_then_cancel,0.0
+51,4,grouped,other__arrival_then_positive_thanks,0.0
+51,4,grouped,other__closing_hour_sin,0.08232773644739973
+51,4,grouped,other__closing_hour_cos,0.0
+51,4,grouped,other__sold_then_available,2.4990606831009337
+51,4,grouped,other__phone_open_rate,0.0031159107074783133
+51,4,grouped,other__median_first_seller_reply_log_min,0.0
+51,4,grouped,other__tail_unanswered_question_share,0.3261732851550889
+51,4,grouped,other__weak_without,2.1963579485329188
+51,4,grouped,other__weak_with,3.240737333917381
+51,5,grouped,categories__close_type_заблокировано,0.0
+51,5,grouped,categories__close_type_истёк срок,0.0
+51,5,grouped,categories__close_type_снято продавцом,0.06368669749696382
+51,5,grouped,categories__answer_Другая причина,0.0
+51,5,grouped,categories__answer_Нет данных,0.0
+51,5,grouped,categories__answer_Передумал продавать,-2.5547073062396835
+51,5,grouped,categories__answer_Продал в другом месте,0.0
+51,5,grouped,categories__answer_Продал на Авито,1.4921305347499625
+51,5,grouped,categories__seller_type_close_type_business | истёк срок,0.0
+51,5,grouped,categories__seller_type_close_type_private | заблокировано,0.0
+51,5,grouped,categories__seller_type_close_type_private | истёк срок,-3.6469822567933767
+51,5,grouped,categories__seller_type_close_type_private | снято продавцом,0.0
+51,5,grouped,categories__chat_depth_state_0001,0.0
+51,5,grouped,categories__chat_depth_state_0010,-0.25708972849554246
+51,5,grouped,categories__chat_depth_state_0100,0.0
+51,5,grouped,categories__chat_depth_state_1000,0.9920385858262568
+51,5,grouped,counts__chats_total,-0.799187044965668
+51,5,grouped,counts__messages_total,-0.054742897223663836
+51,5,grouped,other__buyer_purchase_intent,0.35287244112893984
+51,5,grouped,other__buyer_arrival,0.0
+51,5,grouped,other__intent_then_cancel,0.0
+51,5,grouped,other__arrival_then_positive_thanks,0.0
+51,5,grouped,other__closing_hour_sin,0.3296612984427823
+51,5,grouped,other__closing_hour_cos,0.0
+51,5,grouped,other__sold_then_available,2.437963525521029
+51,5,grouped,other__phone_open_rate,0.45180012900342154
+51,5,grouped,other__median_first_seller_reply_log_min,0.02429553416911685
+51,5,grouped,other__tail_unanswered_question_share,0.635892868556131
+51,5,grouped,other__weak_without,2.375629277370035
+51,5,grouped,other__weak_with,3.228926394300866
+42,1,temporal,categories__close_type_заблокировано,0.0
+42,1,temporal,categories__close_type_истёк срок,0.0
+42,1,temporal,categories__close_type_снято продавцом,0.1965342054684044
+42,1,temporal,categories__answer_Другая причина,0.0
+42,1,temporal,categories__answer_Нет данных,0.0
+42,1,temporal,categories__answer_Передумал продавать,-0.9833809636983054
+42,1,temporal,categories__answer_Продал в другом месте,0.0
+42,1,temporal,categories__answer_Продал на Авито,1.733665547042563
+42,1,temporal,categories__seller_type_close_type_business | истёк срок,0.0
+42,1,temporal,categories__seller_type_close_type_private | заблокировано,0.0
+42,1,temporal,categories__seller_type_close_type_private | истёк срок,-3.436319277641521
+42,1,temporal,categories__seller_type_close_type_private | снято продавцом,0.049708279137153435
+42,1,temporal,categories__chat_depth_state_0001,0.0
+42,1,temporal,categories__chat_depth_state_0010,0.0
+42,1,temporal,categories__chat_depth_state_0100,0.0
+42,1,temporal,categories__chat_depth_state_1000,0.12885271140024582
+42,1,temporal,counts__chats_total,0.0
+42,1,temporal,counts__messages_total,-0.6970028993738279
+42,1,temporal,other__buyer_purchase_intent,0.001167297680869724
+42,1,temporal,other__buyer_arrival,0.0
+42,1,temporal,other__intent_then_cancel,0.0
+42,1,temporal,other__arrival_then_positive_thanks,0.0
+42,1,temporal,other__closing_hour_sin,0.4175746211015563
+42,1,temporal,other__closing_hour_cos,0.0
+42,1,temporal,other__sold_then_available,3.133026411775457
+42,1,temporal,other__phone_open_rate,0.3480042879842737
+42,1,temporal,other__median_first_seller_reply_log_min,0.06592858560736935
+42,1,temporal,other__tail_unanswered_question_share,1.3214380573149915
+42,1,temporal,other__weak_without,2.0920645742673685
+42,1,temporal,other__weak_with,3.726294811520322

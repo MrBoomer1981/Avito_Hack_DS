@@ -1,0 +1,6 @@
+Verified 12,000 group predictions, 200 temporal predictions and per-seed metrics.
+All 9,000 grouped and all 150 temporal control predictions match the previous experiment.
+Reconstructed seller exclusions and weak training IDs in all 306 fits.
+Confirmed only two teacher input columns were replaced and the context coverage equals the raw chat audit.
+Group changed=49 fixed=27 broken=22
+Temporal changed=1 fixed=0 broken=1

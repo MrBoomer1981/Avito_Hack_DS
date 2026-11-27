@@ -1,0 +1,5 @@
+Verified 9,000 external predictions and 150 temporal predictions, metrics and fixed thresholds
+Reconstructed weak training pools and seller exclusions in all 255 teacher/student fits
+Verified unchanged student inputs and 22 teacher inputs including seven E5 features
+Both controls reproduce all 6,000 archived probabilities exactly
+Temporal weak IDs exactly match the previous 5,614-example protocol

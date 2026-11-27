@@ -1,0 +1,4 @@
+variant,status,rows,max_probability_delta
+team_fixed45,matched,3000,0.0
+team_e5_offset_c0.01,matched,3000,0.0
+team_e5_teacher,matched,3000,0.0

@@ -1,0 +1,34 @@
+listing_id,seller_id,is_deal,category,close_type,answer,target_phone_slice,has_in_window_phone,phone_after_chat,phone_close_recency,phone_close_recency_after_chat,seed,fold,protocol,variant,threshold,deal_probability,predicted_is_deal,predicted_a2,fixed_error,transition
+119490,10420,1,,снято продавцом,,True,True,False,1.408808559980334e-06,0.0,42,4,grouped,a2_phone_recency,0.45,0.422633010846971,0,1,False,new_fn
+132817,11107,0,Запчасти и аксессуары,истёк срок,,True,True,True,0.8463935543032358,0.8463935543032358,43,4,grouped,a2_phone_recency,0.45,0.5719827563330696,1,0,False,new_fp
+117299,15527,1,Бытовая техника,снято продавцом,,True,True,True,0.8213313122752463,0.8213313122752463,44,1,grouped,a2_phone_recency,0.45,0.4731841070597315,1,0,True,fixed_fn
+143034,14480,1,Электроника,снято продавцом,,True,True,True,0.5947407815472171,0.5947407815472171,44,2,grouped,a2_phone_recency,0.45,0.4971351361800983,1,0,True,fixed_fn
+157096,17554,0,,истёк срок,,True,True,True,0.4748606927912078,0.4748606927912078,44,2,grouped,a2_phone_recency,0.45,0.5441646437145246,1,0,False,new_fp
+157096,17554,0,,истёк срок,,True,True,True,0.4748606927912078,0.4748606927912078,44,2,grouped,a2_phone_recency_after_chat,0.45,0.4634387743454802,1,0,False,new_fp
+119490,10420,1,,снято продавцом,,True,True,False,1.408808559980334e-06,0.0,46,2,grouped,a2_phone_recency,0.45,0.4265814940649087,0,1,False,new_fn
+122175,27047,0,,снято продавцом,Продал в другом месте,False,False,False,0.0,0.0,46,3,grouped,a2_phone_recency,0.45,0.44344690352219834,0,1,True,fixed_fp
+143034,14480,1,Электроника,снято продавцом,,True,True,True,0.5947407815472171,0.5947407815472171,46,3,grouped,a2_phone_recency,0.45,0.5054641596123636,1,0,True,fixed_fn
+154505,39525,0,Электроника,снято продавцом,,True,True,True,0.6092323508444224,0.6092323508444224,46,3,grouped,a2_phone_recency,0.45,0.52428831308672,1,0,False,new_fp
+154766,15252,1,Детские товары,истёк срок,,False,True,False,0.0012724717865167253,0.0,46,3,grouped,a2_phone_recency,0.45,0.43993944707822774,0,1,False,new_fn
+117299,15527,1,Бытовая техника,снято продавцом,,True,True,True,0.8213313122752463,0.8213313122752463,48,1,grouped,a2_phone_recency,0.45,0.6106479030806359,1,0,True,fixed_fn
+123753,22802,0,Запчасти и аксессуары,снято продавцом,,True,True,False,0.8375063871293527,0.0,48,1,grouped,a2_phone_recency,0.45,0.5338586563384614,1,0,False,new_fp
+127231,29734,0,Электроника,снято продавцом,,False,False,False,0.0,0.0,48,4,grouped,a2_phone_recency,0.45,0.4428195734773977,0,1,True,fixed_fp
+133335,26727,0,Бытовая техника,снято продавцом,,False,False,False,0.0,0.0,48,4,grouped,a2_phone_recency,0.45,0.4447637502307671,0,1,True,fixed_fp
+160166,40901,1,Спорт и отдых,истёк срок,,False,True,False,1.6325972213342984e-11,0.0,48,4,grouped,a2_phone_recency_after_chat,0.45,0.45001936224246675,1,0,True,fixed_fn
+122227,27093,0,Спорт и отдых,снято продавцом,Продал на Авито,False,True,False,0.0,0.0,49,4,grouped,a2_phone_recency,0.45,0.437575696645607,0,1,True,fixed_fp
+126472,29364,1,Мебель и интерьер,снято продавцом,Продал на Авито,False,True,True,0.0,0.0,49,3,grouped,a2_phone_recency,0.45,0.4391230491969225,0,1,False,new_fn
+143034,14480,1,Электроника,снято продавцом,,True,True,True,0.5947407815472171,0.5947407815472171,49,2,grouped,a2_phone_recency,0.45,0.48738705857113634,1,0,True,fixed_fn
+157096,17554,0,,истёк срок,,True,True,True,0.4748606927912078,0.4748606927912078,49,2,grouped,a2_phone_recency,0.45,0.5276044414089368,1,0,False,new_fp
+121800,22442,1,Детские товары,истёк срок,,True,True,False,2.790146170987936e-10,0.0,50,2,grouped,a2_phone_recency,0.45,0.4143668443499732,0,1,False,new_fn
+132817,11107,0,Запчасти и аксессуары,истёк срок,,True,True,True,0.8463935543032358,0.8463935543032358,50,2,grouped,a2_phone_recency,0.45,0.7190526823840272,1,0,False,new_fp
+138284,11592,0,Бытовая техника,снято продавцом,,True,True,False,0.11381083025787526,0.0,50,4,grouped,a2_phone_recency,0.45,0.4092598354465278,0,1,True,fixed_fp
+157096,17554,0,,истёк срок,,True,True,True,0.4748606927912078,0.4748606927912078,50,2,grouped,a2_phone_recency,0.45,0.5958632976562642,1,0,False,new_fp
+158309,23711,1,Бытовая техника,снято продавцом,Продал на Авито,False,True,True,0.0,0.0,50,4,grouped,a2_phone_recency,0.45,0.44987412349681016,0,1,False,new_fn
+107886,17257,1,Одежда и обувь,снято продавцом,,True,True,False,0.3101443041383776,0.0,50,2,grouped,a2_phone_recency_after_chat,0.45,0.4154494010107249,0,1,False,new_fn
+121800,22442,1,Детские товары,истёк срок,,True,True,False,2.790146170987936e-10,0.0,50,2,grouped,a2_phone_recency_after_chat,0.45,0.44284619713212203,0,1,False,new_fn
+132817,11107,0,Запчасти и аксессуары,истёк срок,,True,True,True,0.8463935543032358,0.8463935543032358,50,2,grouped,a2_phone_recency_after_chat,0.45,0.6562563555054134,1,0,False,new_fp
+157096,17554,0,,истёк срок,,True,True,True,0.4748606927912078,0.4748606927912078,50,2,grouped,a2_phone_recency_after_chat,0.45,0.5603668710311988,1,0,False,new_fp
+132817,11107,0,Запчасти и аксессуары,истёк срок,,True,True,True,0.8463935543032358,0.8463935543032358,51,2,grouped,a2_phone_recency,0.45,0.4918987771568668,1,0,False,new_fp
+148845,35763,1,Запчасти и аксессуары,истёк срок,,False,True,True,0.00016174667735213696,0.00016174667735213696,51,3,grouped,a2_phone_recency,0.45,0.4497430108226217,0,1,False,new_fn
+154505,39525,0,Электроника,снято продавцом,,True,True,True,0.6092323508444224,0.6092323508444224,42,2,temporal,a2_phone_recency,0.45,0.5463371265994852,1,0,False,new_fp
+132817,11107,0,Запчасти и аксессуары,истёк срок,,True,True,True,0.8463935543032358,0.8463935543032358,42,2,temporal,a2_phone_recency,0.45,0.5501325809220737,1,0,False,new_fp

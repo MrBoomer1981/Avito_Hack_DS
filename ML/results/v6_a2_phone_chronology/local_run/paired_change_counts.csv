@@ -1,0 +1,9 @@
+protocol,variant,transition,decision_changes,unique_listings,unique_sellers
+grouped,a2_phone_recency,fixed_fn,5,2,2
+grouped,a2_phone_recency,fixed_fp,5,5,5
+grouped,a2_phone_recency,new_fn,7,6,6
+grouped,a2_phone_recency,new_fp,8,4,4
+grouped,a2_phone_recency_after_chat,fixed_fn,1,1,1
+grouped,a2_phone_recency_after_chat,new_fn,2,2,2
+grouped,a2_phone_recency_after_chat,new_fp,3,2,2
+temporal,a2_phone_recency,new_fp,2,2,2
