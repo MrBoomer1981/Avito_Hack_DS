@@ -12,7 +12,7 @@ from threadpoolctl import threadpool_limits
 work = Path(__file__).resolve().parent
 repo = Path(os.environ.get("AVITO_PROJECT_DIR", work.parents[2]))
 model_root = repo/"ML/results/v6_a2_contact_then_other_sold"
-notebook = repo/"ML/models/ours/chat_features/10splits__v6_a2_contact_then_other_sold_colab.ipynb"
+notebook = repo/"ML/models/experiments/chat_features/10splits__v6_a2_contact_then_other_sold_colab.ipynb"
 flags = pd.read_csv(work/"buyer_listing_path_audit.csv").set_index("listing_id")
 base = "A2"
 pairs = {"positive_0.25":(.25,0), "positive_0.50":(.5,0), "positive_1.00":(1,0), "negative_0.50":(0,.5)}

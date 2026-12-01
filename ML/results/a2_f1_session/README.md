@@ -17,18 +17,18 @@
 
 | Эксперимент | F1 | F1 без ответа | Балл Авито | Файлы |
 |---|---:|---:|---:|---|
-| A0 · табличная командная L1 | 0,8384 | 0,7708 | 26,750 | [Ноутбук A0/A1](../../models/ours/rubert/26.64__10splits__a0_a1_colab.ipynb) |
+| A0 · табличная командная L1 | 0,8384 | 0,7708 | 26,750 | [Ноутбук A0/A1](../../models/experiments/rubert/26.64__10splits__a0_a1_colab.ipynb) |
 | A1 · E5 с контрпримерами в учителе | 0,8374 | 0,7733 | 26,640 | [Архив эксперимента E5 в учителе](../v6_e5_teacher/) |
-| A2 · E5 без контрпримеров в учителе | 0,8403 | 0,7694 | 27,164 | [Ноутбук](../../models/ours/rubert/10splits__v6_e5_plain_teacher_colab.ipynb) · [Полный прогон](../v6_e5_plain_teacher/local_run/) |
-| A3 · RuBERT в учителе | 0,8277 | 0,7601 | 26,275 | [Ноутбук](../../models/ours/rubert/10splits__v6_rubert_teacher_a3_colab.ipynb) · [Полный прогон](../v6_rubert_teacher_a3/local_run/) |
-| A2 с одной заменой на контрастную передачу | 0,8400 | 0,7780 | 26,667 | [Ноутбук](../../models/ours/rubert/10splits__v6_a2_contrast_handover_colab.ipynb) · [Полный прогон](../v6_a2_contrast_handover/local_run/) |
+| A2 · E5 без контрпримеров в учителе | 0,8403 | 0,7694 | 27,164 | [Ноутбук](../../models/experiments/rubert/10splits__v6_e5_plain_teacher_colab.ipynb) · [Полный прогон](../v6_e5_plain_teacher/local_run/) |
+| A3 · RuBERT в учителе | 0,8277 | 0,7601 | 26,275 | [Ноутбук](../../models/experiments/rubert/10splits__v6_rubert_teacher_a3_colab.ipynb) · [Полный прогон](../v6_rubert_teacher_a3/local_run/) |
+| A2 с одной заменой на контрастную передачу | 0,8400 | 0,7780 | 26,667 | [Ноутбук](../../models/experiments/rubert/10splits__v6_a2_contrast_handover_colab.ipynb) · [Полный прогон](../v6_a2_contrast_handover/local_run/) |
 | Контрастная передача только без ответа, пересчёт | 0,8449 | 0,7780 | 27,054 | Прогнозы предыдущего прогона и A2. Парный 95%-й диапазон ΔF1 от −0,0029 до +0,0133 |
-| Подбор масштаба `weak_without` | 0,8389 | 0,7667 | 27,132 | [Ноутбук](../../models/ours/rubert/10splits__v6_a2_weak_without_scale_colab.ipynb) · [Полный прогон](../v6_a2_weak_without_scale/local_run/) |
-| Вложенный перебор 16 пар весов слабых ответов | 0,8366 | 0,7632 | 26,790 | [Ноутбук](../../models/ours/rubert/10splits__v6_a2_weighted_teacher_colab.ipynb) · [Полный прогон](../v6_a2_weighted_teacher_grid/local_run/) |
-| «Контакт → продажа в другом чате» как вход переобученного ученика | 0,8369 | 0,7623 | 26,477 | [Ноутбук](../../models/ours/chat_features/10splits__v6_a2_contact_then_other_sold_colab.ipynb) · [Полный прогон](../v6_a2_contact_then_other_sold/local_run/) |
-| Хронология телефонного контакта · давность открытия | 0,8382 | 0,7662 | 27,193 | [Ноутбук](../../models/ours/chat_features/10splits__v6_a2_phone_chronology_colab.ipynb) · [Полный прогон](../v6_a2_phone_chronology/local_run/) |
-| Стадия сделки в чате | 0,8330 | 0,7549 | 26,132 | [Ноутбук](../../models/ours/chat_features/10splits__v6_a2_chat_stage_colab.ipynb) · [Полный прогон](../v6_a2_chat_stage/local_run/) |
-| Вложенный выбор точечной положительной поправки поверх A2 | **0,8433** | 0,7755 | 27,173 | [Ноутбук](../../models/ours/chat_features/10splits__v6_a2_buyer_path_offset_colab.ipynb) · [Полный прогон](../v6_a2_buyer_path_offset/local_run/) |
+| Подбор масштаба `weak_without` | 0,8389 | 0,7667 | 27,132 | [Ноутбук](../../models/experiments/rubert/10splits__v6_a2_weak_without_scale_colab.ipynb) · [Полный прогон](../v6_a2_weak_without_scale/local_run/) |
+| Вложенный перебор 16 пар весов слабых ответов | 0,8366 | 0,7632 | 26,790 | [Ноутбук](../../models/experiments/rubert/10splits__v6_a2_weighted_teacher_colab.ipynb) · [Полный прогон](../v6_a2_weighted_teacher_grid/local_run/) |
+| «Контакт → продажа в другом чате» как вход переобученного ученика | 0,8369 | 0,7623 | 26,477 | [Ноутбук](../../models/experiments/chat_features/10splits__v6_a2_contact_then_other_sold_colab.ipynb) · [Полный прогон](../v6_a2_contact_then_other_sold/local_run/) |
+| Хронология телефонного контакта · давность открытия | 0,8382 | 0,7662 | 27,193 | [Ноутбук](../../models/experiments/chat_features/10splits__v6_a2_phone_chronology_colab.ipynb) · [Полный прогон](../v6_a2_phone_chronology/local_run/) |
+| Стадия сделки в чате | 0,8330 | 0,7549 | 26,132 | [Ноутбук](../../models/experiments/chat_features/10splits__v6_a2_chat_stage_colab.ipynb) · [Полный прогон](../v6_a2_chat_stage/local_run/) |
+| Вложенный выбор точечной положительной поправки поверх A2 | **0,8433** | 0,7755 | 27,173 | [Ноутбук](../../models/experiments/chat_features/10splits__v6_a2_buyer_path_offset_colab.ipynb) · [Полный прогон](../v6_a2_buyer_path_offset/local_run/) |
 
 Последний кандидат поднял F1 на 6 из 10 разбиений, на четырёх результат совпал. Диапазон F1 кандидата по seed — 0,8122–0,8646. Парный 95%-й диапазон ΔF1 по 5 000 перевыборкам продавцов — от 0 до +0,0079. В среднем исправлено 0,6 пропуска за разбиение при том же числе ложных срабатываний. CatShareMAE выросла с 3,69 до 3,81 п.п. На поздних 50 F1 в обоих вариантах равен 0,6429. Поздний срез входит в тот же эталон и содержит 12 сделок.
 

@@ -4,5 +4,5 @@ DS_Store
 .idea/
 __pycache__/
 .ipynb_checkpoints/
-/ML/archive/team_handoff_29_1/e5_small_fd1525a/model.safetensors
-/ML/models/team/solution_29_1/avito_29_1_output/
+/ML/archive/reproduction_29_1/e5_small_fd1525a/model.safetensors
+/ML/models/releases/final_29_1/avito_29_1_output/
