@@ -1,0 +1,9 @@
+version,relative_file,status,external_score,external_f1,implied_category_mae_pp,csv_rows,scored_rows,predicted_deals_scored
+team_25_1,history/submission_team_25_1.csv,reported_submission,25.1,0.8049,2.8088,15274,14974,5445
+challenger,challenger_submission.csv,reported_submission,25.4,0.8009,1.9408,14974,14974,5561
+e5_dialogue,submission_challenger_e5/submission_e5_dialogue_f1.csv,local_experiment,,,,15274,14974,5415
+contact_repair,submission_challenger_e5/contact_repairs/submission_contact_repair.csv,reported_submission,26.7,0.8251,2.8312,15274,14974,5443
+same_contact_adaptive,../../../submission.csv,reported_submission,29.1,0.8441,1.5992,15274,14974,5628
+chat_confirmation,submission_challenger_e5/same_contact_adaptive/error_analysis/experimental_chat_confirmation.csv,local_experiment,,,,15274,14974,5625
+f1_recall,submission_challenger_e5/same_contact_adaptive/f1_attempt/experimental_f1_recall.csv,local_experiment,,,,15274,14974,5703
+f1_core,submission_challenger_e5/same_contact_adaptive/f1_attempt/experimental_f1_core.csv,local_experiment,,,,15274,14974,5655

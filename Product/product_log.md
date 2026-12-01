@@ -22,7 +22,7 @@
 
 Анализ выполнен на Python с использованием библиотек pandas и matplotlib.
 
-Рабочий ноутбук: `Prodact/product_analysis.ipynb`.
+Рабочий ноутбук: `Product/product_analysis.ipynb`.
 
 ## 3. Выполненные исследования
 

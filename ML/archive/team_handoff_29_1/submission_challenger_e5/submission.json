@@ -1,0 +1,12 @@
+{
+  "mode": "a2_e5_rebuild",
+  "ranker_weight": 0.5,
+  "rows": 15274,
+  "evaluated_rows": 14974,
+  "predicted_deals_on_evaluated_rows": 5561,
+  "changes_on_evaluated_rows": 230,
+  "grouped_score": 25.25318489466144,
+  "grouped_challenger_score": 25.11459182431496,
+  "temporal_score": 18.5693656103218,
+  "temporal_challenger_score": 20.122763668574226
+}

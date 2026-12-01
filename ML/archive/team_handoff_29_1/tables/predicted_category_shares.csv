@@ -1,0 +1,8 @@
+scoring_category,scored_rows,inferred_category_rows,challenger_predicted_deals,challenger_predicted_share_percent,contact_repair_predicted_deals,contact_repair_predicted_share_percent,same_contact_adaptive_predicted_deals,same_contact_adaptive_predicted_share_percent,f1_core_predicted_deals,f1_core_predicted_share_percent,f1_recall_predicted_deals,f1_recall_predicted_share_percent
+Бытовая техника,1546,41,617,39.9094,591,38.2277,616,39.8448,618,39.9741,625,40.4269
+Детские товары,2071,52,912,44.0367,884,42.6847,904,43.6504,905,43.6987,913,44.085
+Запчасти и аксессуары,1573,40,467,29.6885,456,28.9892,497,31.5957,499,31.7228,502,31.9135
+Мебель и интерьер,1905,46,653,34.2782,651,34.1732,669,35.1181,677,35.5381,684,35.9055
+Одежда и обувь,3234,87,1032,31.9109,1009,31.1998,1031,31.88,1038,32.0965,1043,32.2511
+Спорт и отдых,1330,30,462,34.7368,454,34.1353,469,35.2632,470,35.3383,479,36.015
+Электроника,3315,78,1418,42.7753,1398,42.1719,1442,43.4992,1448,43.6802,1457,43.9517

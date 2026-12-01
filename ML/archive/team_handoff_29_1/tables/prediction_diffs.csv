@@ -1,0 +1,9 @@
+from_version,to_version,rows_compared,flipped_to_deal,flipped_to_no_deal,changed,old_predicted_deals,new_predicted_deals
+challenger,e5_dialogue,14974,412,558,970,5561,5415
+e5_dialogue,contact_repair,14974,144,116,260,5415,5443
+contact_repair,same_contact_adaptive,14974,185,0,185,5443,5628
+challenger,same_contact_adaptive,14974,616,549,1165,5561,5628
+same_contact_adaptive,chat_confirmation,14974,31,34,65,5628,5625
+same_contact_adaptive,f1_recall,14974,99,24,123,5628,5703
+same_contact_adaptive,f1_core,14974,51,24,75,5628,5655
+challenger,f1_core,14974,654,560,1214,5561,5655

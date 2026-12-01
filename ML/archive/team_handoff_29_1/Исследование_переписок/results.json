@@ -1,0 +1,2032 @@
+{
+  "source": "/Users/philipp/Downloads/DS_хак/deals.csv",
+  "counts": {
+    "listings": 15274,
+    "source_messages": 352209,
+    "source_chats": 88672,
+    "preclose_buyer_chats": 88652,
+    "chats_without_eligible_preclose_history": 20,
+    "after_close": 450,
+    "known_chats_without_eligible_preclose_history": 0
+  },
+  "known_listings": 300,
+  "eligible": {
+    "n": 276,
+    "deals": 112,
+    "rate": 0.4057971014492754,
+    "ci95": [
+      0.34954313006709953,
+      0.4646373697804283
+    ]
+  },
+  "feature_associations": [
+    {
+      "feature": "intent",
+      "title": "Намерение купить",
+      "n_with": 136,
+      "deals_with": 90,
+      "rate_with": 0.6617647058823529,
+      "ci95_with": [
+        0.5787816046337965,
+        0.7358604219229857
+      ],
+      "n_without": 140,
+      "deals_without": 22,
+      "rate_without": 0.15714285714285714,
+      "ci95_without": [
+        0.1061241171795998,
+        0.2264744202165691
+      ],
+      "phi": 0.5137698173632896,
+      "fisher_p": 3.9218690868845335e-18,
+      "holm_p": 1.5295289438849682e-16
+    },
+    {
+      "feature": "address_request",
+      "title": "Просьба прислать адрес",
+      "n_with": 111,
+      "deals_with": 71,
+      "rate_with": 0.6396396396396397,
+      "ci95_with": [
+        0.5470363596699198,
+        0.7229009984787725
+      ],
+      "n_without": 165,
+      "deals_without": 41,
+      "rate_without": 0.24848484848484848,
+      "ci95_without": [
+        0.18877462576252801,
+        0.31963995096685127
+      ],
+      "phi": 0.39059005410464354,
+      "fisher_p": 1.0215593066005247e-10,
+      "holm_p": 2.9625219891415216e-09
+    },
+    {
+      "feature": "seller_address",
+      "title": "Продавец сообщает место встречи",
+      "n_with": 132,
+      "deals_with": 70,
+      "rate_with": 0.5303030303030303,
+      "ci95_with": [
+        0.44551449299365076,
+        0.6133776896246153
+      ],
+      "n_without": 144,
+      "deals_without": 42,
+      "rate_without": 0.2916666666666667,
+      "ci95_without": [
+        0.22361258052793798,
+        0.37054726828166074
+      ],
+      "phi": 0.24275819454748723,
+      "fisher_p": 7.956214677772907e-05,
+      "holm_p": 0.0019094915226654978
+    },
+    {
+      "feature": "seller_agreement",
+      "title": "Продавец подтверждает договорённость",
+      "n_with": 111,
+      "deals_with": 75,
+      "rate_with": 0.6756756756756757,
+      "ci95_with": [
+        0.5839813435379284,
+        0.7556172683265554
+      ],
+      "n_without": 165,
+      "deals_without": 37,
+      "rate_without": 0.22424242424242424,
+      "ci95_without": [
+        0.16729279527596408,
+        0.293740053909259
+      ],
+      "phi": 0.4507814862279722,
+      "fisher_p": 6.054771318254763e-14,
+      "holm_p": 2.1191699613891672e-12
+    },
+    {
+      "feature": "time_proposal",
+      "title": "Конкретное время встречи",
+      "n_with": 128,
+      "deals_with": 87,
+      "rate_with": 0.6796875,
+      "ci95_with": [
+        0.5946341124452171,
+        0.7542697938939907
+      ],
+      "n_without": 148,
+      "deals_without": 25,
+      "rate_without": 0.16891891891891891,
+      "ci95_without": [
+        0.11711370401207138,
+        0.23747626923281284
+      ],
+      "phi": 0.5187153283059003,
+      "fisher_p": 2.808825208186007e-18,
+      "holm_p": 1.123530083274403e-16
+    },
+    {
+      "feature": "departure",
+      "title": "Покупатель выехал",
+      "n_with": 61,
+      "deals_with": 55,
+      "rate_with": 0.9016393442622951,
+      "ci95_with": [
+        0.8015539278317405,
+        0.9541354241845295
+      ],
+      "n_without": 215,
+      "deals_without": 57,
+      "rate_without": 0.2651162790697674,
+      "ci95_without": [
+        0.2106137104630238,
+        0.32786496471911564
+      ],
+      "phi": 0.5378576593564494,
+      "fisher_p": 8.300360576790186e-20,
+      "holm_p": 3.56915504801978e-18
+    },
+    {
+      "feature": "arrival",
+      "title": "Покупатель сообщил о приезде",
+      "n_with": 62,
+      "deals_with": 55,
+      "rate_with": 0.8870967741935484,
+      "ci95_with": [
+        0.7848025794735822,
+        0.9442213647060003
+      ],
+      "n_without": 214,
+      "deals_without": 57,
+      "rate_without": 0.26635514018691586,
+      "ci95_without": [
+        0.211629081058597,
+        0.3293214774743851
+      ],
+      "phi": 0.5275731335475815,
+      "fisher_p": 5.440098165470569e-19,
+      "holm_p": 2.284841229497639e-17
+    },
+    {
+      "feature": "seller_meeting",
+      "title": "Продавец выходит / спускается",
+      "n_with": 52,
+      "deals_with": 47,
+      "rate_with": 0.9038461538461539,
+      "ci95_with": [
+        0.7939036987986837,
+        0.9582256489474276
+      ],
+      "n_without": 224,
+      "deals_without": 65,
+      "rate_without": 0.29017857142857145,
+      "ci95_without": [
+        0.23467978164127615,
+        0.3527526352395524
+      ],
+      "phi": 0.4886837833496553,
+      "fisher_p": 1.4543474691552269e-16,
+      "holm_p": 5.3810856358743395e-15
+    },
+    {
+      "feature": "hard_cancel",
+      "title": "Явная отмена покупки или приезда",
+      "n_with": 29,
+      "deals_with": 7,
+      "rate_with": 0.2413793103448276,
+      "ci95_with": [
+        0.12218422442520088,
+        0.42107601617811335
+      ],
+      "n_without": 247,
+      "deals_without": 105,
+      "rate_without": 0.4251012145748988,
+      "ci95_without": [
+        0.36506018515117916,
+        0.48743628742575545
+      ],
+      "phi": -0.11473012806048999,
+      "fisher_p": 0.07158730032686454,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "thinking",
+      "title": "«Подумаю, спасибо»",
+      "n_with": 72,
+      "deals_with": 22,
+      "rate_with": 0.3055555555555556,
+      "ci95_with": [
+        0.21126630975195265,
+        0.4195424795911143
+      ],
+      "n_without": 204,
+      "deals_without": 90,
+      "rate_without": 0.4411764705882353,
+      "ci95_without": [
+        0.3747515508539653,
+        0.5097758185352915
+      ],
+      "phi": -0.12127661503060994,
+      "fisher_p": 0.0508705463906958,
+      "holm_p": 0.763058195860437
+    },
+    {
+      "feature": "expensive",
+      "title": "«Дорого, спасибо»",
+      "n_with": 68,
+      "deals_with": 21,
+      "rate_with": 0.3088235294117647,
+      "ci95_with": [
+        0.21172386467551985,
+        0.42636811693509546
+      ],
+      "n_without": 208,
+      "deals_without": 91,
+      "rate_without": 0.4375,
+      "ci95_without": [
+        0.3718212107860971,
+        0.5054454954349605
+      ],
+      "phi": -0.11291569937343889,
+      "fisher_p": 0.06565836110728021,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "bought_elsewhere",
+      "title": "«Уже купил в другом месте»",
+      "n_with": 61,
+      "deals_with": 22,
+      "rate_with": 0.36065573770491804,
+      "ci95_with": [
+        0.2517411151987451,
+        0.4860809463466307
+      ],
+      "n_without": 215,
+      "deals_without": 90,
+      "rate_without": 0.4186046511627907,
+      "ci95_without": [
+        0.35465645752831676,
+        0.4854104101090583
+      ],
+      "phi": -0.048966437603126675,
+      "fisher_p": 0.4619628588102179,
+      "holm_p": 1
+    },
+    {
+      "feature": "neutral_thanks",
+      "title": "«Понял, спасибо»",
+      "n_with": 74,
+      "deals_with": 24,
+      "rate_with": 0.32432432432432434,
+      "ci95_with": [
+        0.22864074907764337,
+        0.4373470112508166
+      ],
+      "n_without": 202,
+      "deals_without": 88,
+      "rate_without": 0.43564356435643564,
+      "ci95_without": [
+        0.36909724793202076,
+        0.5045919488461256
+      ],
+      "phi": -0.10042245679474793,
+      "fisher_p": 0.09932617548045683,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "plain_thanks",
+      "title": "«Спасибо» без пояснения",
+      "n_with": 7,
+      "deals_with": 7,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.6456695649333126,
+        1
+      ],
+      "n_without": 269,
+      "deals_without": 105,
+      "rate_without": 0.3903345724907063,
+      "ci95_without": [
+        0.33397418981017446,
+        0.4497830138970025
+      ],
+      "phi": 0.19520268753101433,
+      "fisher_p": 0.0016159080264900219,
+      "holm_p": 0.033934068556290456
+    },
+    {
+      "feature": "regret",
+      "title": "«Жаль, спасибо»",
+      "n_with": 5,
+      "deals_with": 5,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.5655175352168251,
+        1
+      ],
+      "n_without": 271,
+      "deals_without": 107,
+      "rate_without": 0.3948339483394834,
+      "ci95_without": [
+        0.338495323582529,
+        0.4541123847138141
+      ],
+      "phi": 0.1643664856106236,
+      "fisher_p": 0.010424615614377967,
+      "holm_p": 0.19806769667318136
+    },
+    {
+      "feature": "positive_thanks",
+      "title": "Позитивная благодарность",
+      "n_with": 16,
+      "deals_with": 16,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.8063923194655637,
+        1
+      ],
+      "n_without": 260,
+      "deals_without": 96,
+      "rate_without": 0.36923076923076925,
+      "ci95_without": [
+        0.3128717415970029,
+        0.4293977246804232
+      ],
+      "phi": 0.30018309431060564,
+      "fisher_p": 2.735292227229991e-07,
+      "holm_p": 7.658818236243975e-06
+    },
+    {
+      "feature": "reschedule",
+      "title": "Перенос встречи",
+      "n_with": 7,
+      "deals_with": 7,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.6456695649333126,
+        1
+      ],
+      "n_without": 269,
+      "deals_without": 105,
+      "rate_without": 0.3903345724907063,
+      "ci95_without": [
+        0.33397418981017446,
+        0.4497830138970025
+      ],
+      "phi": 0.19520268753101438,
+      "fisher_p": 0.0016159080264900219,
+      "holm_p": 0.033934068556290456
+    },
+    {
+      "feature": "late",
+      "title": "Предупреждение об опоздании",
+      "n_with": 4,
+      "deals_with": 4,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.5101091635454027,
+        1
+      ],
+      "n_without": 272,
+      "deals_without": 108,
+      "rate_without": 0.39705882352941174,
+      "ci95_without": [
+        0.34073376623457424,
+        0.45625106614190397
+      ],
+      "phi": 0.1467433591184899,
+      "fisher_p": 0.026254587473248214,
+      "holm_p": 0.47258257451846786
+    },
+    {
+      "feature": "payment_intent",
+      "title": "Обсуждение способа оплаты",
+      "n_with": 50,
+      "deals_with": 33,
+      "rate_with": 0.66,
+      "ci95_with": [
+        0.521538260502326,
+        0.7756305077749992
+      ],
+      "n_without": 226,
+      "deals_without": 79,
+      "rate_without": 0.3495575221238938,
+      "ci95_without": [
+        0.29037571113117766,
+        0.41376817853561765
+      ],
+      "phi": 0.2434946523218778,
+      "fisher_p": 0.00010104305942628123,
+      "holm_p": 0.002222947307378187
+    },
+    {
+      "feature": "seller_sold",
+      "title": "Продавец сообщает «Продано»",
+      "n_with": 32,
+      "deals_with": 18,
+      "rate_with": 0.5625,
+      "ci95_with": [
+        0.3932559113685198,
+        0.7183466888495963
+      ],
+      "n_without": 244,
+      "deals_without": 94,
+      "rate_without": 0.38524590163934425,
+      "ci95_without": [
+        0.3264112547387294,
+        0.4476378479962802
+      ],
+      "phi": 0.11556737596281631,
+      "fisher_p": 0.08349557456421097,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "seller_unavailable",
+      "title": "Продавец сообщает «Уже нет»",
+      "n_with": 11,
+      "deals_with": 7,
+      "rate_with": 0.6363636363636364,
+      "ci95_with": [
+        0.35380117450784887,
+        0.8483352890463243
+      ],
+      "n_without": 265,
+      "deals_without": 105,
+      "rate_without": 0.39622641509433965,
+      "ci95_without": [
+        0.3392237082821935,
+        0.4561947504582695
+      ],
+      "phi": 0.09566384339194692,
+      "fisher_p": 0.12752425377985716,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "intent_then_agreement",
+      "title": "Намерение купить → подтверждение продавца",
+      "n_with": 110,
+      "deals_with": 74,
+      "rate_with": 0.6727272727272727,
+      "ci95_with": [
+        0.5805088757294906,
+        0.7532886738947798
+      ],
+      "n_without": 166,
+      "deals_without": 38,
+      "rate_without": 0.2289156626506024,
+      "ci95_without": [
+        0.17156509637724146,
+        0.2985289511838122
+      ],
+      "phi": 0.4425049267465584,
+      "fisher_p": 2.959110355115766e-13,
+      "holm_p": 9.765064171882027e-12
+    },
+    {
+      "feature": "address_then_arrival",
+      "title": "Адрес продавца → приезд покупателя",
+      "n_with": 39,
+      "deals_with": 35,
+      "rate_with": 0.8974358974358975,
+      "ci95_with": [
+        0.7642114553714348,
+        0.9593866865533163
+      ],
+      "n_without": 237,
+      "deals_without": 77,
+      "rate_without": 0.32489451476793246,
+      "ci95_without": [
+        0.26847364994747763,
+        0.3869012991729172
+      ],
+      "phi": 0.4061462275046116,
+      "fisher_p": 8.79574815757759e-12,
+      "holm_p": 2.8146394104248286e-10
+    },
+    {
+      "feature": "intent_then_arrival",
+      "title": "Намерение купить → приезд",
+      "n_with": 60,
+      "deals_with": 53,
+      "rate_with": 0.8833333333333333,
+      "ci95_with": [
+        0.7782121197582914,
+        0.9423227935994396
+      ],
+      "n_without": 216,
+      "deals_without": 59,
+      "rate_without": 0.27314814814814814,
+      "ci95_without": [
+        0.21807885832941412,
+        0.33614535158210124
+      ],
+      "phi": 0.5125464436997721,
+      "fisher_p": 5.817489150745285e-18,
+      "holm_p": 2.2106458772832082e-16
+    },
+    {
+      "feature": "arrival_then_meeting",
+      "title": "Приезд → продавец выходит",
+      "n_with": 52,
+      "deals_with": 47,
+      "rate_with": 0.9038461538461539,
+      "ci95_with": [
+        0.7939036987986837,
+        0.9582256489474276
+      ],
+      "n_without": 224,
+      "deals_without": 65,
+      "rate_without": 0.29017857142857145,
+      "ci95_without": [
+        0.23467978164127615,
+        0.3527526352395524
+      ],
+      "phi": 0.4886837833496553,
+      "fisher_p": 1.4543474691552269e-16,
+      "holm_p": 5.3810856358743395e-15
+    },
+    {
+      "feature": "arrival_then_positive_thanks",
+      "title": "Приезд → позитивная благодарность",
+      "n_with": 11,
+      "deals_with": 11,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.7411670330319684,
+        1
+      ],
+      "n_without": 265,
+      "deals_without": 101,
+      "rate_without": 0.38113207547169814,
+      "ci95_without": [
+        0.32475112153783076,
+        0.44091002211033586
+      ],
+      "phi": 0.2465393906843889,
+      "fisher_p": 3.620734673346692e-05,
+      "holm_p": 0.000905183668336673
+    },
+    {
+      "feature": "intent_then_cancel",
+      "title": "Намерение купить → отмена",
+      "n_with": 28,
+      "deals_with": 7,
+      "rate_with": 0.25,
+      "ci95_with": [
+        0.12676494919293316,
+        0.4335567031899896
+      ],
+      "n_without": 248,
+      "deals_without": 105,
+      "rate_without": 0.42338709677419356,
+      "ci95_without": [
+        0.36352125311260824,
+        0.4855901673106066
+      ],
+      "phi": -0.10660822081748386,
+      "fisher_p": 0.103463177154584,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "reschedule_then_departure",
+      "title": "Перенос → покупатель выехал",
+      "n_with": 3,
+      "deals_with": 3,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.4385029682449546,
+        1
+      ],
+      "n_without": 273,
+      "deals_without": 109,
+      "rate_without": 0.3992673992673993,
+      "ci95_without": [
+        0.34295763716814864,
+        0.458372697405682
+      ],
+      "phi": 0.12685050967709,
+      "fisher_p": 0.0657569025706125,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "reschedule_then_arrival",
+      "title": "Перенос → покупатель приехал",
+      "n_with": 3,
+      "deals_with": 3,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.4385029682449546,
+        1
+      ],
+      "n_without": 273,
+      "deals_without": 109,
+      "rate_without": 0.3992673992673993,
+      "ci95_without": [
+        0.34295763716814864,
+        0.458372697405682
+      ],
+      "phi": 0.12685050967709,
+      "fisher_p": 0.0657569025706125,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "cancel_then_arrival",
+      "title": "Отмена → последующий приезд в том же чате",
+      "n_with": 0,
+      "deals_with": 0,
+      "rate_with": null,
+      "ci95_with": [
+        null,
+        null
+      ],
+      "n_without": 276,
+      "deals_without": 112,
+      "rate_without": 0.4057971014492754,
+      "ci95_without": [
+        0.34954313006709953,
+        0.4646373697804283
+      ],
+      "phi": null,
+      "fisher_p": null
+    },
+    {
+      "feature": "arrival_then_cancel",
+      "title": "Приезд → отказ от покупки в том же чате",
+      "n_with": 2,
+      "deals_with": 0,
+      "rate_with": 0.0,
+      "ci95_with": [
+        0,
+        0.6576197724933469
+      ],
+      "n_without": 274,
+      "deals_without": 112,
+      "rate_without": 0.40875912408759124,
+      "ci95_without": [
+        0.3522018489577013,
+        0.46783940690013076
+      ],
+      "phi": -0.07060359315871859,
+      "fisher_p": 0.5159947299077734,
+      "holm_p": 1
+    },
+    {
+      "feature": "intent_address_arrival",
+      "title": "Намерение купить → адрес → приезд",
+      "n_with": 38,
+      "deals_with": 34,
+      "rate_with": 0.8947368421052632,
+      "ci95_with": [
+        0.7586947827711269,
+        0.9582974265244647
+      ],
+      "n_without": 238,
+      "deals_without": 78,
+      "rate_without": 0.3277310924369748,
+      "ci95_without": [
+        0.2712462544559127,
+        0.38968863900750955
+      ],
+      "phi": 0.3978659785738424,
+      "fisher_p": 2.4140586248684406e-11,
+      "holm_p": 7.242175874605322e-10
+    },
+    {
+      "feature": "address_departure_arrival",
+      "title": "Адрес → выезд → приезд",
+      "n_with": 39,
+      "deals_with": 35,
+      "rate_with": 0.8974358974358975,
+      "ci95_with": [
+        0.7642114553714348,
+        0.9593866865533163
+      ],
+      "n_without": 237,
+      "deals_without": 77,
+      "rate_without": 0.32489451476793246,
+      "ci95_without": [
+        0.26847364994747763,
+        0.3869012991729172
+      ],
+      "phi": 0.4061462275046116,
+      "fisher_p": 8.79574815757759e-12,
+      "holm_p": 2.8146394104248286e-10
+    },
+    {
+      "feature": "intent_departure_arrival",
+      "title": "Намерение купить → выезд → приезд",
+      "n_with": 59,
+      "deals_with": 53,
+      "rate_with": 0.8983050847457628,
+      "ci95_with": [
+        0.795361863737675,
+        0.9525520275375955
+      ],
+      "n_without": 217,
+      "deals_without": 59,
+      "rate_without": 0.271889400921659,
+      "ci95_without": [
+        0.2170416185627683,
+        0.3346729891532576
+      ],
+      "phi": 0.5229829857766642,
+      "fisher_p": 9.252517186834341e-19,
+      "holm_p": 3.79353204660208e-17
+    },
+    {
+      "feature": "arrival_meeting_thanks",
+      "title": "Приезд → продавец выходит → благодарность",
+      "n_with": 10,
+      "deals_with": 10,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.7224672001371107,
+        0.9999999999999999
+      ],
+      "n_without": 266,
+      "deals_without": 102,
+      "rate_without": 0.38345864661654133,
+      "ci95_without": [
+        0.3270798335408315,
+        0.44315562148908616
+      ],
+      "phi": 0.23462381618992378,
+      "fisher_p": 9.442308069708043e-05,
+      "holm_p": 0.00217173085603285
+    },
+    {
+      "feature": "intent_agreement_cancel",
+      "title": "Намерение купить → подтверждение продавца → отмена",
+      "n_with": 24,
+      "deals_with": 6,
+      "rate_with": 0.25,
+      "ci95_with": [
+        0.11999366228595004,
+        0.44899444005154004
+      ],
+      "n_without": 252,
+      "deals_without": 106,
+      "rate_without": 0.42063492063492064,
+      "ci95_without": [
+        0.361323754938514,
+        0.4823294192406018
+      ],
+      "phi": -0.09791356664901277,
+      "fisher_p": 0.1290611902926362,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "all_negative_endings",
+      "title": "Все диалоги заканчиваются отказом / уходом",
+      "n_with": 10,
+      "deals_with": 3,
+      "rate_with": 0.3,
+      "ci95_with": [
+        0.10779126740630099,
+        0.6032218525388546
+      ],
+      "n_without": 266,
+      "deals_without": 109,
+      "rate_without": 0.40977443609022557,
+      "ci95_without": [
+        0.3523668443567162,
+        0.46975092727934903
+      ],
+      "phi": -0.041774484346010755,
+      "fisher_p": 0.7447218469398547,
+      "holm_p": 1
+    },
+    {
+      "feature": "any_negative_ending",
+      "title": "Хотя бы один диалог заканчивается отказом / уходом",
+      "n_with": 144,
+      "deals_with": 49,
+      "rate_with": 0.3402777777777778,
+      "ci95_with": [
+        0.2679409517116232,
+        0.4209149323757358
+      ],
+      "n_without": 132,
+      "deals_without": 63,
+      "rate_without": 0.4772727272727273,
+      "ci95_without": [
+        0.39391809314525594,
+        0.5619127698910446
+      ],
+      "phi": -0.13936118575874268,
+      "fisher_p": 0.02701966474975559,
+      "holm_p": 0.47258257451846786
+    },
+    {
+      "feature": "negative_and_other_arrival",
+      "title": "Отказ в одном чате и приезд в другом",
+      "n_with": 33,
+      "deals_with": 27,
+      "rate_with": 0.8181818181818182,
+      "ci95_with": [
+        0.6561176836533009,
+        0.9138923179105933
+      ],
+      "n_without": 243,
+      "deals_without": 85,
+      "rate_without": 0.3497942386831276,
+      "ci95_without": [
+        0.2925922322471265,
+        0.4116713855877232
+      ],
+      "phi": 0.30948139194076535,
+      "fisher_p": 5.531843060337233e-07,
+      "holm_p": 1.493597626291053e-05
+    },
+    {
+      "feature": "refusal_then_other_arrival",
+      "title": "Отказ → более поздний приезд в другом чате",
+      "n_with": 25,
+      "deals_with": 21,
+      "rate_with": 0.84,
+      "ci95_with": [
+        0.6534637839282114,
+        0.9359654854332355
+      ],
+      "n_without": 251,
+      "deals_without": 91,
+      "rate_without": 0.36254980079681276,
+      "ci95_without": [
+        0.3055625308089616,
+        0.42368089638179135
+      ],
+      "phi": 0.2790641244244121,
+      "fisher_p": 5.15828350574003e-06,
+      "holm_p": 0.00013411537114924076
+    },
+    {
+      "feature": "departure_without_arrival",
+      "title": "Есть выезд, нет сообщения о приезде в том же чате",
+      "n_with": 1,
+      "deals_with": 1,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.20654931437723745,
+        1
+      ],
+      "n_without": 275,
+      "deals_without": 111,
+      "rate_without": 0.4036363636363636,
+      "ci95_without": [
+        0.34736218934456653,
+        0.46256564482990215
+      ],
+      "phi": 0.07297037292405276,
+      "fisher_p": 0.4057971014492753,
+      "holm_p": 1
+    },
+    {
+      "feature": "arrival_without_positive_thanks",
+      "title": "Есть приезд, нет позитивной благодарности в том же чате",
+      "n_with": 51,
+      "deals_with": 44,
+      "rate_with": 0.8627450980392157,
+      "ci95_with": [
+        0.7427830774241833,
+        0.9318889826494312
+      ],
+      "n_without": 225,
+      "deals_without": 68,
+      "rate_without": 0.3022222222222222,
+      "ci95_without": [
+        0.24595165389844442,
+        0.3651328040548898
+      ],
+      "phi": 0.4430357306187677,
+      "fisher_p": 1.9149169523059937e-13,
+      "holm_p": 6.510717637840378e-12
+    },
+    {
+      "feature": "intent_cancel_without_arrival",
+      "title": "Намерение → отмена без последующего приезда в том же чате",
+      "n_with": 28,
+      "deals_with": 7,
+      "rate_with": 0.25,
+      "ci95_with": [
+        0.12676494919293316,
+        0.4335567031899896
+      ],
+      "n_without": 248,
+      "deals_without": 105,
+      "rate_without": 0.42338709677419356,
+      "ci95_without": [
+        0.36352125311260824,
+        0.4855901673106066
+      ],
+      "phi": -0.10660822081748386,
+      "fisher_p": 0.103463177154584,
+      "holm_p": 0.919217055501923
+    },
+    {
+      "feature": "reschedule_without_departure_or_arrival",
+      "title": "Перенос без последующего выезда или приезда",
+      "n_with": 4,
+      "deals_with": 4,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.5101091635454027,
+        1
+      ],
+      "n_without": 272,
+      "deals_without": 108,
+      "rate_without": 0.39705882352941174,
+      "ci95_without": [
+        0.34073376623457424,
+        0.45625106614190397
+      ],
+      "phi": 0.1467433591184899,
+      "fisher_p": 0.026254587473248214,
+      "holm_p": 0.47258257451846786
+    }
+  ],
+  "exclusive_maximum_stages": [
+    {
+      "stage": 1,
+      "title": "Только интерес / общие вопросы",
+      "n": 116,
+      "deals": 18,
+      "rate": 0.15517241379310345,
+      "ci95": [
+        0.10046608139198115,
+        0.23198530240087312
+      ]
+    },
+    {
+      "stage": 2,
+      "title": "Адрес / намерение / согласование",
+      "n": 93,
+      "deals": 34,
+      "rate": 0.3655913978494624,
+      "ci95": [
+        0.274857021642714,
+        0.4669890812099031
+      ]
+    },
+    {
+      "stage": 3,
+      "title": "Покупатель выехал",
+      "n": 0,
+      "deals": 0,
+      "rate": null,
+      "ci95": [
+        null,
+        null
+      ]
+    },
+    {
+      "stage": 4,
+      "title": "Покупатель приехал",
+      "n": 51,
+      "deals": 44,
+      "rate": 0.8627450980392157,
+      "ci95": [
+        0.7427830774241833,
+        0.9318889826494312
+      ]
+    },
+    {
+      "stage": 5,
+      "title": "Позитивная благодарность",
+      "n": 16,
+      "deals": 16,
+      "rate": 1.0,
+      "ci95": [
+        0.8063923194655637,
+        1
+      ]
+    }
+  ],
+  "multiple_buyers": [
+    {
+      "group": "Нет отказов в концах чатов",
+      "n": 132,
+      "deals": 63,
+      "rate": 0.4772727272727273,
+      "ci95": [
+        0.39391809314525594,
+        0.5619127698910446
+      ]
+    },
+    {
+      "group": "Отказом закончилась часть чатов",
+      "n": 134,
+      "deals": 46,
+      "rate": 0.34328358208955223,
+      "ci95": [
+        0.2682672592868976,
+        0.42703486273551866
+      ]
+    },
+    {
+      "group": "Отказом закончились все чаты",
+      "n": 10,
+      "deals": 3,
+      "rate": 0.3,
+      "ci95": [
+        0.10779126740630099,
+        0.6032218525388546
+      ]
+    },
+    {
+      "group": "Отказ и приезд в другом чате",
+      "n": 33,
+      "deals": 27,
+      "rate": 0.8181818181818182,
+      "ci95": [
+        0.6561176836533009,
+        0.9138923179105933
+      ]
+    }
+  ],
+  "chat_count_strata": [
+    {
+      "chat_count_group": "1 чат",
+      "has_negative_ending": 0,
+      "n": 32,
+      "deals": 17,
+      "rate": 0.53125,
+      "ci95": [
+        0.3644951711897464,
+        0.6913061289193116
+      ]
+    },
+    {
+      "chat_count_group": "1 чат",
+      "has_negative_ending": 1,
+      "n": 8,
+      "deals": 2,
+      "rate": 0.25,
+      "ci95": [
+        0.071479212752109,
+        0.5907245696898311
+      ]
+    },
+    {
+      "chat_count_group": "2–4 чата",
+      "has_negative_ending": 0,
+      "n": 81,
+      "deals": 36,
+      "rate": 0.4444444444444444,
+      "ci95": [
+        0.3411955250345785,
+        0.5527242622356897
+      ]
+    },
+    {
+      "chat_count_group": "2–4 чата",
+      "has_negative_ending": 1,
+      "n": 39,
+      "deals": 13,
+      "rate": 0.3333333333333333,
+      "ci95": [
+        0.20632956189598373,
+        0.4902260560065401
+      ]
+    },
+    {
+      "chat_count_group": "5+ чатов",
+      "has_negative_ending": 0,
+      "n": 19,
+      "deals": 10,
+      "rate": 0.5263157894736842,
+      "ci95": [
+        0.3170780924511316,
+        0.7267019483882042
+      ]
+    },
+    {
+      "chat_count_group": "5+ чатов",
+      "has_negative_ending": 1,
+      "n": 97,
+      "deals": 34,
+      "rate": 0.35051546391752575,
+      "ci95": [
+        0.26291093968524726,
+        0.4495089286987989
+      ]
+    }
+  ],
+  "conditional_comparisons": [
+    {
+      "feature": "intent_then_arrival",
+      "title": "Намерение купить → приезд",
+      "n_with": 60,
+      "deals_with": 53,
+      "rate_with": 0.8833333333333333,
+      "ci95_with": [
+        0.7782121197582914,
+        0.9423227935994396
+      ],
+      "n_without": 76,
+      "deals_without": 37,
+      "rate_without": 0.4868421052631579,
+      "ci95_without": [
+        0.3778372877915117,
+        0.5971130697102026
+      ],
+      "phi": 0.4161173597551343,
+      "fisher_p": 1.2155026118105073e-06,
+      "base_feature": "intent",
+      "base_n": 136,
+      "holm_p": 7.293015670863044e-06
+    },
+    {
+      "feature": "intent_then_agreement",
+      "title": "Намерение купить → подтверждение продавца",
+      "n_with": 110,
+      "deals_with": 74,
+      "rate_with": 0.6727272727272727,
+      "ci95_with": [
+        0.5805088757294906,
+        0.7532886738947798
+      ],
+      "n_without": 26,
+      "deals_without": 16,
+      "rate_without": 0.6153846153846154,
+      "ci95_without": [
+        0.4253485008511553,
+        0.7757140556428721
+      ],
+      "phi": 0.04766072681192063,
+      "fisher_p": 0.6466865510675419,
+      "base_feature": "intent",
+      "base_n": 136,
+      "holm_p": 1
+    },
+    {
+      "feature": "intent_then_cancel",
+      "title": "Намерение купить → отмена",
+      "n_with": 28,
+      "deals_with": 7,
+      "rate_with": 0.25,
+      "ci95_with": [
+        0.12676494919293316,
+        0.4335567031899896
+      ],
+      "n_without": 108,
+      "deals_without": 83,
+      "rate_without": 0.7685185185185185,
+      "ci95_without": [
+        0.6805848684457456,
+        0.8380063642829552
+      ],
+      "phi": -0.4431543272251943,
+      "fisher_p": 6.310508410646341e-07,
+      "base_feature": "intent",
+      "base_n": 136,
+      "holm_p": 4.4173558874524384e-06
+    },
+    {
+      "feature": "arrival_then_positive_thanks",
+      "title": "Приезд → позитивная благодарность",
+      "n_with": 11,
+      "deals_with": 11,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.7411670330319684,
+        1
+      ],
+      "n_without": 51,
+      "deals_without": 44,
+      "rate_without": 0.8627450980392157,
+      "ci95_without": [
+        0.7427830774241833,
+        0.9318889826494312
+      ],
+      "phi": 0.16568337391590277,
+      "fisher_p": 0.3344755572630019,
+      "base_feature": "arrival",
+      "base_n": 62,
+      "holm_p": 1
+    },
+    {
+      "feature": "arrival_then_meeting",
+      "title": "Приезд → продавец выходит",
+      "n_with": 52,
+      "deals_with": 47,
+      "rate_with": 0.9038461538461539,
+      "ci95_with": [
+        0.7939036987986837,
+        0.9582256489474276
+      ],
+      "n_without": 10,
+      "deals_without": 8,
+      "rate_without": 0.8,
+      "ci95_without": [
+        0.49016247153664183,
+        0.9433178485456247
+      ],
+      "phi": 0.12068734219227202,
+      "fisher_p": 0.31400488062379145,
+      "base_feature": "arrival",
+      "base_n": 62,
+      "holm_p": 1
+    },
+    {
+      "feature": "address_then_arrival",
+      "title": "Адрес продавца → приезд покупателя",
+      "n_with": 39,
+      "deals_with": 35,
+      "rate_with": 0.8974358974358975,
+      "ci95_with": [
+        0.7642114553714348,
+        0.9593866865533163
+      ],
+      "n_without": 93,
+      "deals_without": 35,
+      "rate_without": 0.3763440860215054,
+      "ci95_without": [
+        0.284634567575601,
+        0.4778638470488067
+      ],
+      "phi": 0.4763686378891163,
+      "fisher_p": 2.640654104378086e-08,
+      "base_feature": "seller_address",
+      "base_n": 132,
+      "holm_p": 2.1125232835024687e-07
+    },
+    {
+      "feature": "reschedule_then_arrival",
+      "title": "Перенос → покупатель приехал",
+      "n_with": 3,
+      "deals_with": 3,
+      "rate_with": 1.0,
+      "ci95_with": [
+        0.4385029682449546,
+        1
+      ],
+      "n_without": 4,
+      "deals_without": 4,
+      "rate_without": 1.0,
+      "ci95_without": [
+        0.5101091635454027,
+        1
+      ],
+      "phi": null,
+      "fisher_p": 1.0,
+      "base_feature": "reschedule",
+      "base_n": 7,
+      "holm_p": 1
+    },
+    {
+      "feature": "arrival_then_cancel",
+      "title": "Приезд → отказ от покупки в том же чате",
+      "n_with": 2,
+      "deals_with": 0,
+      "rate_with": 0.0,
+      "ci95_with": [
+        0,
+        0.6576197724933469
+      ],
+      "n_without": 60,
+      "deals_without": 55,
+      "rate_without": 0.9166666666666666,
+      "ci95_without": [
+        0.8193105798166558,
+        0.9638795433982692
+      ],
+      "phi": -0.511766315719159,
+      "fisher_p": 0.011105235325224748,
+      "base_feature": "arrival",
+      "base_n": 62,
+      "holm_p": 0.05552617662612374
+    }
+  ],
+  "feature_redundancy": [
+    {
+      "feature_a": "intent",
+      "feature_b": "seller_address",
+      "phi": 0.63772099930648,
+      "both": 109,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "time_proposal",
+      "phi": 0.9290257135695581,
+      "both": 127,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "departure",
+      "phi": 0.5054991582088146,
+      "both": 59,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "arrival",
+      "phi": 0.5113844187677534,
+      "both": 60,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "seller_meeting",
+      "phi": 0.4517798218021368,
+      "both": 50,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "positive_thanks",
+      "phi": 0.2516911128538168,
+      "both": 16,
+      "n": 276
+    },
+    {
+      "feature_a": "intent",
+      "feature_b": "hard_cancel",
+      "phi": 0.3476522832172927,
+      "both": 29,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "time_proposal",
+      "phi": 0.5931711638190147,
+      "both": 102,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "departure",
+      "phi": 0.25916912706069073,
+      "both": 44,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "arrival",
+      "phi": 0.2667380723822217,
+      "both": 45,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "seller_meeting",
+      "phi": 0.24355345589990274,
+      "both": 38,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "positive_thanks",
+      "phi": 0.228062076211852,
+      "both": 15,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_address",
+      "feature_b": "hard_cancel",
+      "phi": 0.3342326865422219,
+      "both": 28,
+      "n": 276
+    },
+    {
+      "feature_a": "time_proposal",
+      "feature_b": "departure",
+      "phi": 0.5027180478118103,
+      "both": 57,
+      "n": 276
+    },
+    {
+      "feature_a": "time_proposal",
+      "feature_b": "arrival",
+      "phi": 0.5091462850120694,
+      "both": 58,
+      "n": 276
+    },
+    {
+      "feature_a": "time_proposal",
+      "feature_b": "seller_meeting",
+      "phi": 0.44376768632896124,
+      "both": 48,
+      "n": 276
+    },
+    {
+      "feature_a": "time_proposal",
+      "feature_b": "positive_thanks",
+      "phi": 0.23565636389139924,
+      "both": 15,
+      "n": 276
+    },
+    {
+      "feature_a": "time_proposal",
+      "feature_b": "hard_cancel",
+      "phi": 0.32106153970803725,
+      "both": 27,
+      "n": 276
+    },
+    {
+      "feature_a": "departure",
+      "feature_b": "arrival",
+      "phi": 0.9895932617524871,
+      "both": 61,
+      "n": 276
+    },
+    {
+      "feature_a": "departure",
+      "feature_b": "seller_meeting",
+      "phi": 0.9045487443545255,
+      "both": 52,
+      "n": 276
+    },
+    {
+      "feature_a": "departure",
+      "feature_b": "positive_thanks",
+      "phi": 0.2788922253118473,
+      "both": 11,
+      "n": 276
+    },
+    {
+      "feature_a": "departure",
+      "feature_b": "hard_cancel",
+      "phi": 0.016817288763664187,
+      "both": 7,
+      "n": 276
+    },
+    {
+      "feature_a": "arrival",
+      "feature_b": "seller_meeting",
+      "phi": 0.8951353423399119,
+      "both": 52,
+      "n": 276
+    },
+    {
+      "feature_a": "arrival",
+      "feature_b": "positive_thanks",
+      "phi": 0.27512591171017986,
+      "both": 11,
+      "n": 276
+    },
+    {
+      "feature_a": "arrival",
+      "feature_b": "hard_cancel",
+      "phi": 0.013745311657321568,
+      "both": 7,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_meeting",
+      "feature_b": "positive_thanks",
+      "phi": 0.2769712450476815,
+      "both": 10,
+      "n": 276
+    },
+    {
+      "feature_a": "seller_meeting",
+      "feature_b": "hard_cancel",
+      "phi": 0.046418670775013084,
+      "both": 7,
+      "n": 276
+    },
+    {
+      "feature_a": "positive_thanks",
+      "feature_b": "hard_cancel",
+      "phi": -0.034440044851850024,
+      "both": 1,
+      "n": 276
+    }
+  ],
+  "timing": [
+    {
+      "timing": "intent_to_arrival",
+      "title": "Намерение купить → приезд",
+      "n": 60,
+      "spearman_r": 0.10942224209191273,
+      "p": 0.4052653160272248,
+      "0": {
+        "n": 7,
+        "median_hours": 23.189166666666665,
+        "q25_hours": 15.635694444444443,
+        "q75_hours": 24.19236111111111
+      },
+      "1": {
+        "n": 53,
+        "median_hours": 24.786944444444444,
+        "q25_hours": 17.214444444444446,
+        "q75_hours": 38.893055555555556
+      },
+      "holm_p": 0.8105306320544496
+    },
+    {
+      "timing": "address_to_arrival",
+      "title": "Адрес → приезд",
+      "n": 39,
+      "spearman_r": 0.31539448982270807,
+      "p": 0.05048925488402742,
+      "0": {
+        "n": 4,
+        "median_hours": 5.618194444444445,
+        "q25_hours": 3.4909027777777775,
+        "q75_hours": 7.043402777777778
+      },
+      "1": {
+        "n": 35,
+        "median_hours": 21.41,
+        "q25_hours": 6.42375,
+        "q75_hours": 31.455
+      },
+      "holm_p": 0.20195701953610967
+    },
+    {
+      "timing": "arrival_to_seller_meeting",
+      "title": "Приезд → продавец выходит",
+      "n": 52,
+      "spearman_r": 0.24560530373628983,
+      "p": 0.07925525000092011,
+      "0": {
+        "n": 5,
+        "median_hours": 0.019444444444444445,
+        "q25_hours": 0.01861111111111111,
+        "q75_hours": 0.021111111111111112
+      },
+      "1": {
+        "n": 47,
+        "median_hours": 0.029722222222222223,
+        "q25_hours": 0.020694444444444446,
+        "q75_hours": 0.2038888888888889
+      },
+      "holm_p": 0.23776575000276035
+    },
+    {
+      "timing": "arrival_to_close",
+      "title": "Приезд → закрытие объявления",
+      "n": 62,
+      "spearman_r": -0.311845287275535,
+      "p": 0.01361102047660144,
+      "0": {
+        "n": 7,
+        "median_hours": 449.99888888888887,
+        "q25_hours": 259.6061111111111,
+        "q75_hours": 573.7556944444444
+      },
+      "1": {
+        "n": 55,
+        "median_hours": 30.356944444444444,
+        "q25_hours": 13.365,
+        "q75_hours": 277.36541666666665
+      },
+      "holm_p": 0.0680551023830072
+    },
+    {
+      "timing": "intent_to_close",
+      "title": "Намерение купить → закрытие",
+      "n": 136,
+      "spearman_r": -0.2205050193809995,
+      "p": 0.009891320988600438,
+      "0": {
+        "n": 46,
+        "median_hours": 190.88708333333335,
+        "q25_hours": 56.59645833333333,
+        "q75_hours": 492.2811111111111
+      },
+      "1": {
+        "n": 90,
+        "median_hours": 64.50611111111112,
+        "q25_hours": 39.33694444444444,
+        "q75_hours": 259.27451388888886
+      },
+      "holm_p": 0.059347925931602624
+    },
+    {
+      "timing": "cancel_to_close",
+      "title": "Отмена → закрытие",
+      "n": 29,
+      "spearman_r": 0.1348399724926484,
+      "p": 0.48555881833696807,
+      "0": {
+        "n": 22,
+        "median_hours": 226.96319444444444,
+        "q25_hours": 29.003055555555555,
+        "q75_hours": 420.5528472222222
+      },
+      "1": {
+        "n": 7,
+        "median_hours": 158.39027777777778,
+        "q25_hours": 123.88791666666667,
+        "q75_hours": 524.0836111111112
+      },
+      "holm_p": 0.8105306320544496
+    },
+    {
+      "timing": "positive_thanks_to_close",
+      "title": "Благодарность → закрытие",
+      "n": 16,
+      "spearman_r": null,
+      "p": null,
+      "0": {
+        "n": 0,
+        "median_hours": null,
+        "q25_hours": null,
+        "q75_hours": null
+      },
+      "1": {
+        "n": 16,
+        "median_hours": 382.15527777777777,
+        "q25_hours": 19.867569444444445,
+        "q75_hours": 625.1509027777778
+      }
+    }
+  ],
+  "timing_bins": [
+    {
+      "timing": "arrival_to_close",
+      "interval": "Менее часа",
+      "n": 1,
+      "deals": 1,
+      "rate": 1.0,
+      "ci95": [
+        0.20654931437723745,
+        1
+      ]
+    },
+    {
+      "timing": "arrival_to_close",
+      "interval": "1–24 часа",
+      "n": 24,
+      "deals": 24,
+      "rate": 1.0,
+      "ci95": [
+        0.8620237953250198,
+        1
+      ]
+    },
+    {
+      "timing": "arrival_to_close",
+      "interval": "От суток",
+      "n": 37,
+      "deals": 30,
+      "rate": 0.8108108108108109,
+      "ci95": [
+        0.6579530307016159,
+        0.9052002126968799
+      ]
+    },
+    {
+      "timing": "intent_to_close",
+      "interval": "Менее часа",
+      "n": 1,
+      "deals": 0,
+      "rate": 0.0,
+      "ci95": [
+        0,
+        0.7934506856227626
+      ]
+    },
+    {
+      "timing": "intent_to_close",
+      "interval": "1–24 часа",
+      "n": 16,
+      "deals": 11,
+      "rate": 0.6875,
+      "ci95": [
+        0.44404355834740666,
+        0.8583535614521796
+      ]
+    },
+    {
+      "timing": "intent_to_close",
+      "interval": "От суток",
+      "n": 119,
+      "deals": 79,
+      "rate": 0.6638655462184874,
+      "ci95": [
+        0.5750484568385636,
+        0.7424339336703805
+      ]
+    }
+  ],
+  "timing_by_close_type": [
+    {
+      "timing": "arrival_to_close",
+      "close_type": "истёк срок",
+      "is_deal": 0,
+      "n": 6,
+      "median_hours": 499.01138888888886
+    },
+    {
+      "timing": "arrival_to_close",
+      "close_type": "истёк срок",
+      "is_deal": 1,
+      "n": 14,
+      "median_hours": 586.1181944444445
+    },
+    {
+      "timing": "arrival_to_close",
+      "close_type": "снято продавцом",
+      "is_deal": 0,
+      "n": 1,
+      "median_hours": 47.13
+    },
+    {
+      "timing": "arrival_to_close",
+      "close_type": "снято продавцом",
+      "is_deal": 1,
+      "n": 41,
+      "median_hours": 17.718333333333334
+    },
+    {
+      "timing": "intent_to_close",
+      "close_type": "истёк срок",
+      "is_deal": 0,
+      "n": 33,
+      "median_hours": 357.1761111111111
+    },
+    {
+      "timing": "intent_to_close",
+      "close_type": "истёк срок",
+      "is_deal": 1,
+      "n": 22,
+      "median_hours": 594.6209722222222
+    },
+    {
+      "timing": "intent_to_close",
+      "close_type": "снято продавцом",
+      "is_deal": 0,
+      "n": 13,
+      "median_hours": 96.87611111111111
+    },
+    {
+      "timing": "intent_to_close",
+      "close_type": "снято продавцом",
+      "is_deal": 1,
+      "n": 68,
+      "median_hours": 45.801944444444445
+    }
+  ],
+  "external_review": {
+    "marked_chats": 557,
+    "marked_listings": 110,
+    "known_deals_without_chat": 4,
+    "by_chat_explanation": {
+      "no_arrival_or_completion_in_visible_chats": 202,
+      "another_chat_arrival": 169,
+      "own_chat_arrival": 41,
+      "another_chat_positive_thanks": 145
+    },
+    "flagged_listings_without_arrival_or_positive_thanks": 49,
+    "missing_visible_with_phone_events": 30,
+    "missing_visible_with_phone_request": 2,
+    "missing_visible_with_phone_after_last_chat": 12,
+    "missing_visible_seller_types": {
+      "private": 43,
+      "business": 6
+    },
+    "missing_visible_close_types": {
+      "снято продавцом": 40,
+      "истёк срок": 9
+    },
+    "missing_visible_surveys": {
+      "NO_SURVEY": 26,
+      "Продал на Авито": 16,
+      "Продал в другом месте": 4,
+      "Другая причина": 3
+    },
+    "no_chat_with_phone_events": 4,
+    "marked_chat_endings": {
+      "information_without_ack": 211,
+      "pending_question": 140,
+      "pending_arrangement": 31,
+      "neutral_exit": 27,
+      "arrival_unconfirmed_purchase": 42,
+      "negative": 101,
+      "empty_tail": 5
+    },
+    "marked_chats_with_phone_request": 6,
+    "marked_listings_with_phone_request": 6,
+    "evidence_message_counts": {
+      "channel_mention": 0,
+      "contact_or_link": 0,
+      "phone_call_request": 6,
+      "phone_call_claim": 0,
+      "vague_communication": 0
+    },
+    "label_use_warning": "The diagnostic mark is assigned using is_deal=1 and cannot be used to predict is_deal or claim a chat-level transaction."
+  },
+  "coverage": [
+    {
+      "feature": "intent",
+      "title": "Намерение купить",
+      "chats_with_event": 8333,
+      "listings_with_event": 6989
+    },
+    {
+      "feature": "address_request",
+      "title": "Просьба прислать адрес",
+      "chats_with_event": 6686,
+      "listings_with_event": 5793
+    },
+    {
+      "feature": "seller_address",
+      "title": "Продавец сообщает место встречи",
+      "chats_with_event": 9867,
+      "listings_with_event": 6982
+    },
+    {
+      "feature": "seller_agreement",
+      "title": "Продавец подтверждает договорённость",
+      "chats_with_event": 6026,
+      "listings_with_event": 5298
+    },
+    {
+      "feature": "time_proposal",
+      "title": "Конкретное время встречи",
+      "chats_with_event": 7879,
+      "listings_with_event": 6684
+    },
+    {
+      "feature": "departure",
+      "title": "Покупатель выехал",
+      "chats_with_event": 3352,
+      "listings_with_event": 3277
+    },
+    {
+      "feature": "arrival",
+      "title": "Покупатель сообщил о приезде",
+      "chats_with_event": 3383,
+      "listings_with_event": 3305
+    },
+    {
+      "feature": "seller_meeting",
+      "title": "Продавец выходит / спускается",
+      "chats_with_event": 2666,
+      "listings_with_event": 2616
+    },
+    {
+      "feature": "hard_cancel",
+      "title": "Явная отмена покупки или приезда",
+      "chats_with_event": 1717,
+      "listings_with_event": 1505
+    },
+    {
+      "feature": "thinking",
+      "title": "«Подумаю, спасибо»",
+      "chats_with_event": 4892,
+      "listings_with_event": 3432
+    },
+    {
+      "feature": "expensive",
+      "title": "«Дорого, спасибо»",
+      "chats_with_event": 4718,
+      "listings_with_event": 3329
+    },
+    {
+      "feature": "bought_elsewhere",
+      "title": "«Уже купил в другом месте»",
+      "chats_with_event": 4721,
+      "listings_with_event": 3344
+    },
+    {
+      "feature": "neutral_thanks",
+      "title": "«Понял, спасибо»",
+      "chats_with_event": 5223,
+      "listings_with_event": 3680
+    },
+    {
+      "feature": "plain_thanks",
+      "title": "«Спасибо» без пояснения",
+      "chats_with_event": 307,
+      "listings_with_event": 307
+    },
+    {
+      "feature": "regret",
+      "title": "«Жаль, спасибо»",
+      "chats_with_event": 463,
+      "listings_with_event": 396
+    },
+    {
+      "feature": "positive_thanks",
+      "title": "Позитивная благодарность",
+      "chats_with_event": 733,
+      "listings_with_event": 733
+    },
+    {
+      "feature": "reschedule",
+      "title": "Перенос встречи",
+      "chats_with_event": 157,
+      "listings_with_event": 157
+    },
+    {
+      "feature": "late",
+      "title": "Предупреждение об опоздании",
+      "chats_with_event": 80,
+      "listings_with_event": 80
+    },
+    {
+      "feature": "payment_intent",
+      "title": "Обсуждение способа оплаты",
+      "chats_with_event": 2456,
+      "listings_with_event": 2310
+    },
+    {
+      "feature": "seller_sold",
+      "title": "Продавец сообщает «Продано»",
+      "chats_with_event": 2504,
+      "listings_with_event": 1486
+    },
+    {
+      "feature": "seller_unavailable",
+      "title": "Продавец сообщает «Уже нет»",
+      "chats_with_event": 789,
+      "listings_with_event": 624
+    }
+  ],
+  "templates": {
+    "intent": [
+      "Беру",
+      "Забираю",
+      "Хорошо договорились",
+      "Отложите для меня пожалуйста"
+    ],
+    "address_request": [
+      "Скиньте адрес пожалуйста",
+      "Куда подъехать"
+    ],
+    "seller_agreement": [
+      "Договорились",
+      "Хорошо жду",
+      "Подходит жду",
+      "Хорошо отложу",
+      "Отложу для вас"
+    ],
+    "arrival": [
+      "Подъехал",
+      "Подъехал у подъезда",
+      "Я на месте"
+    ],
+    "seller_meeting": [
+      "Выхожу",
+      "Спускаюсь",
+      "Сейчас выйду"
+    ],
+    "hard_cancel": [
+      "Не смогу приехать извините",
+      "Извините передумал",
+      "Извините планы поменялись не приеду",
+      "Всё-таки не возьму извините"
+    ],
+    "thinking": [
+      "Подумаю спасибо"
+    ],
+    "expensive": [
+      "Дорого спасибо"
+    ],
+    "bought_elsewhere": [
+      "Уже купил в другом месте"
+    ],
+    "neutral_thanks": [
+      "Понял спасибо"
+    ],
+    "plain_thanks": [
+      "Спасибо"
+    ],
+    "regret": [
+      "Жаль спасибо"
+    ],
+    "positive_thanks": [
+      "Спасибо всё отлично",
+      "Всё супер спасибо"
+    ],
+    "reschedule": [
+      "Планы поменялись давайте в другой день",
+      "Не получается приехать можно перенести",
+      "Извините не смогу в это время давайте перенесём"
+    ],
+    "late": [
+      "Извините опаздываю буду через 10 минут"
+    ],
+    "payment_intent": [
+      "Переводом можно",
+      "Оплачу переводом при встрече"
+    ],
+    "seller_sold": [
+      "Продано",
+      "Уже продано",
+      "Извините уже продал"
+    ],
+    "seller_unavailable": [
+      "Уже нет извините"
+    ]
+  },
+  "limitations": [
+    "These are exploratory associations from 300 known listing outcomes, not held-out performance.",
+    "Messages are evaluated between corrected published_at and closed_at for the main analysis.",
+    "External-continuation review uses the complete supplied chat, including messages after closing.",
+    "An outcome belongs to a listing and cannot identify which buyer completed a transaction.",
+    "A missing final purchase confirmation is not proof of abandonment or external communication.",
+    "A phone view is not proof of a phone call; a call request is not a completed call.",
+    "Rules cover explicit observed formulations and one-character typos, not all semantic variants.",
+    "Ordered paths are within one chat and need not be adjacent messages; interruptions are retained.",
+    "Several hypothesized paths have small samples; Holm corrections include all estimable feature tests.",
+    "Interval estimates give one observation per listing, selecting its latest completed relevant pair.",
+    "Correlation of a time interval is conditional on both required events being observed."
+  ]
+}
